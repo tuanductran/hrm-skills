@@ -1,0 +1,45 @@
+name: Content proposal
+description: Propose a new topic, capability, workflow, task, or repository improvement.
+title: "feat: "
+labels:
+  - enhancement
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Proposed area
+      options:
+        - skills/
+        - works/
+        - tasks/
+        - docs/
+        - Repository tooling
+    validations:
+      required: true
+  - type: input
+    id: topic
+    attributes:
+      label: Proposed topic or capability
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What gap should this proposal address?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+      description: What should an agent or contributor be able to do?
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References and evidence
+      description: Include authoritative sources where possible.
+    validations:
+      required: false
