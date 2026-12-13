@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and support
+    url: https://github.com/tuanductran/hrm-skills/blob/main/SUPPORT.md
+    about: Read the support guide before opening a discussion.
+  - name: Contribution guidelines
+    url: https://github.com/tuanductran/hrm-skills/blob/main/CONTRIBUTING.md
+    about: Review contribution requirements and content standards.
