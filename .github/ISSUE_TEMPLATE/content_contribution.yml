@@ -1,0 +1,46 @@
+name: Contribute existing content
+description: Submit or discuss an existing Skills, Works, or Tasks contribution.
+title: "feat: "
+labels:
+  - contribution
+body:
+  - type: dropdown
+    id: contribution_type
+    attributes:
+      label: Contribution type
+      options:
+        - Skill
+        - Work
+        - Task
+        - Documentation
+        - Taxonomy or metadata
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and intended users
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and attribution
+      description: Identify authoritative references and third-party material or licensing constraints.
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Proposed outline
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Contributor checks
+      options:
+        - label: I have reviewed CONTRIBUTING.md.
+          required: true
+        - label: I will not include confidential or personal information.
+          required: true
