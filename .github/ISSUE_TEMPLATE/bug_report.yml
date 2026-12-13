@@ -1,0 +1,49 @@
+name: Content issue
+description: Report inaccurate, outdated, unclear, or broken HR content.
+title: "fix: "
+labels:
+  - content
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for issues with existing Skills, Works, Tasks, or documentation. Do not include confidential employee or candidate information.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - skills/
+        - works/
+        - tasks/
+        - docs/
+        - Repository tooling
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: File path or URL
+      placeholder: e.g. skills/talent-acquisition/SKILL.md
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is incorrect or needs improvement?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or authoritative references
+      description: Link sources and include publication or access dates where relevant.
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: Suggested correction
+    validations:
+      required: false
