@@ -33,4 +33,4 @@ Project maintainers may edit or remove inappropriate content, close discussions,
 
 This Code of Conduct is adapted from the Contributor Covenant, version 2.1.
 
-https://www.contributor-covenant.org/version/2/1/code_of_conduct/
+[Contributor Covenant version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)

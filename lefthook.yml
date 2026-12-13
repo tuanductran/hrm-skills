@@ -1,0 +1,13 @@
+min_version: 1.0.0
+
+pre-commit:
+  parallel: true
+  commands:
+    markdownlint:
+      glob: "**/*.md"
+      run: bun run lint:md
+
+pre-push:
+  commands:
+    check:
+      run: bun run check

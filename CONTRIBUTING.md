@@ -77,7 +77,10 @@ Keep each pull request focused. Explain the motivation, summarize changes, ident
 
 Before submitting:
 
-- Check Markdown formatting and lint results.
+- Run `bun run check` to validate Markdown formatting and TypeScript tooling.
+- Use `bun run lint:md:fix` to apply safe Markdown formatting fixes.
+- Lefthook runs Markdownlint before commits and the full check before pushes.
+- For user-facing changes, create a release note with `bun run changeset`.
 - Verify internal links and external references.
 - Check spelling, headings, lists, tables, and code fences.
 - Confirm that examples do not expose real personal or confidential data.

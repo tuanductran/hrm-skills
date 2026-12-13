@@ -1,0 +1,25 @@
+{
+  "name": "hrm-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A comprehensive collection of Markdown-only Agent Skills covering Human Resource Management.",
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "scripts": {
+    "check": "bun run lint:md && bun run typecheck",
+    "lint:md": "markdownlint-cli2",
+    "lint:md:fix": "markdownlint-cli2 --fix",
+    "typecheck": "tsc --noEmit",
+    "prepare": "lefthook install",
+    "changeset": "changeset",
+    "version": "changeset version && bun install",
+    "release": "changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@types/bun": "^1.4.5",
+    "lefthook": "^2.3.2",
+    "markdownlint-cli2": "^0.24.2",
+    "typescript": "^7.0.2"
+  }
+}
