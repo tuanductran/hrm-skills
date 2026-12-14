@@ -3,6 +3,9 @@
  *
  * This is structural validation only. It deliberately does not claim to assess
  * substantive HR advice, legal accuracy, source freshness, or content quality.
+ * The frontmatter reader supports the repository's scalar and one-level
+ * mapping conventions; Markdown link extraction is best-effort, not a full
+ * Markdown parser.
  */
 import { readdir, readFile, stat } from "node:fs/promises";
 import { extname, join, relative, resolve, sep } from "node:path";
@@ -95,6 +98,7 @@ function parseScalar(raw: string): unknown {
   if (value === "null" || value === "~") return null;
   return value;
 }
+
 function hasText(value: unknown): value is string {
   return typeof value === "string" && value.trim().length > 0;
 }
@@ -159,7 +163,7 @@ async function main(): Promise<void> {
         add(file, "Requires a non-empty source_skill.");
         continue;
       }
-      const source = resolve(join(root, relative(root, file), "..", frontmatter.source_skill));
+      const source = resolve(resolve(root, relative(root, file), ".."), frontmatter.source_skill);
       if (!fileSet.has(source)) add(file, `source_skill does not resolve: ${frontmatter.source_skill}`);
     }
   }
@@ -167,15 +171,19 @@ async function main(): Promise<void> {
   for (const file of markdownFiles) {
     const content = await readFile(file, "utf8");
     for (const target of extractMarkdownTargets(content)) {
-      if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(target)) continue;
-      if (target.startsWith("#")) continue;
+      if (/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(target) || target.startsWith("#")) continue;
       const local = target.startsWith("/") ? resolve(root, target.slice(1)) : resolveLocalTarget(file, target);
       const candidates = [local, `${local}.md`, `${local}.mdx`, join(local, "README.md"), join(local, "SKILL.md")];
       let found = false;
       for (const candidate of candidates) {
         try {
-          if ((await stat(candidate)).isFile()) { found = true; break; }
-        } catch { /* try the next conventional Markdown target */ }
+          if ((await stat(candidate)).isFile()) {
+            found = true;
+            break;
+          }
+        } catch {
+          // Try the next conventional Markdown target.
+        }
       }
       if (!found) add(file, `Broken local Markdown link: ${target}`);
     }
