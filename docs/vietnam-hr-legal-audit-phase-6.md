@@ -131,19 +131,19 @@ ILO background: the ILO explains that grassroots trade unions and legally establ
 
 ### Primary/official sources
 
-- Official Gazette, Labor Code 18/VBHN-VPQH, 28 February 2026: https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf
-- Ministry of Justice National Legal Database, Decree 145/2020/NĐ-CP: https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13
-- Government record, Decree 129/2025/NĐ-CP: https://vanban.chinhphu.vn/?classid=1&docid=213920&pageid=27160&typegroupid=4
-- Official Gazette, Decree 129/2025/NĐ-CP: https://congbao.chinhphu.vn/tai-ve-van-ban-so-129-2025-nd-cp-45076-56755
-- Government full text, Trade Union Law 50/2024/QH15: https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm
-- Government legal record, Law 52/2026/QH16: https://bcy.gov.vn/?p_steering=221140&pageid=27218
-- Government-hosted Law 52/2026/QH16 signed-text PDF: https://dms.gov.vn/documents/20182/22561/_VB_1796615895350_VB_Lu%E1%BA%ADt-52-2026-QH16%2BS%E1%BB%ACA%2B%C4%90%E1%BB%94I%2C%2BB%E1%BB%8E%2BSUNG%2BM%E1%BB%98T%2BS%E1%BB%90%2B%C4%90I%E1%BB%80U%2BC%E1%BB%A6A.pdf/c0f598d8-767b-07dc-4588-5df29619d601
+- Official Gazette, Labor Code 18/VBHN-VPQH, 28 February 2026: <https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf>
+- Ministry of Justice National Legal Database, Decree 145/2020/NĐ-CP: <https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13>
+- Government record, Decree 129/2025/NĐ-CP: <https://vanban.chinhphu.vn/?classid=1&docid=213920&pageid=27160&typegroupid=4>
+- Official Gazette, Decree 129/2025/NĐ-CP: <https://congbao.chinhphu.vn/tai-ve-van-ban-so-129-2025-nd-cp-45076-56755>
+- Government full text, Trade Union Law 50/2024/QH15: <https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm>
+- Government legal record, Law 52/2026/QH16: <https://bcy.gov.vn/?p_steering=221140&pageid=27218>
+- Government-hosted Law 52/2026/QH16 signed-text PDF: <https://dms.gov.vn/documents/20182/22561/_VB_1796615895350_VB_Lu%E1%BA%ADt-52-2026-QH16%2BS%E1%BB%ACA%2B%C4%90%E1%BB%94I%2C%2BB%E1%BB%8E%2BSUNG%2BM%E1%BB%98T%2BS%E1%BB%90%2B%C4%90I%E1%BB%80U%2BC%E1%BB%A6A.pdf/c0f598d8-767b-07dc-4588-5df29619d601>
 
 ### Independent cross-checks
 
-- ILO, *Collective Bargaining in Viet Nam* (15 August 2019): https://www.ilo.org/publications/collective-bargaining-viet-nam
-- ILO, *Worker's representative organizations at the grassroots level* (explainer): https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40ilo-hanoi/documents/publication/wcms_814647.pdf
-- ILO International Labour Standards application overview, Viet Nam workplace dialogue: https://wwwex.ilo.org/dyn/irlex_en/f?p=14100%3A2100%3A0%3A%3ANO%3A%3AP2100_COUNTRYLIST%2CP2100_NODELIST%3AVNM%2C105089%3B225308%3B225311%3B225314%3B225323%3B225347%3B225350%3B225359
+- ILO, *Collective Bargaining in Viet Nam* (15 August 2019): <https://www.ilo.org/publications/collective-bargaining-viet-nam>
+- ILO, *Worker's representative organizations at the grassroots level* (explainer): <https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40asia/%40ro-bangkok/%40ilo-hanoi/documents/publication/wcms_814647.pdf>
+- ILO International Labour Standards application overview, Viet Nam workplace dialogue: <https://wwwex.ilo.org/dyn/irlex_en/f?p=14100%3A2100%3A0%3A%3ANO%3A%3AP2100_COUNTRYLIST%2CP2100_NODELIST%3AVNM%2C105089%3B225308%3B225311%3B225314%3B225323%3B225347%3B225350%3B225359>
 
 ## Open verification items
 
