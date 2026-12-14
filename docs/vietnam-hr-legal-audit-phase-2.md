@@ -47,7 +47,7 @@ The former onboarding statement that SI and PIT registration were both universal
 
 **Updated:**
 
- `skills/hr-vietnam-context/SKILL.md` version 1.0.4
+- `skills/hr-vietnam-context/SKILL.md` version 1.0.4
 - `skills/hr-onboarding/SKILL.md` version 1.0.3
 - `skills/hr-payroll/SKILL.md` version 1.0.2
 
@@ -75,6 +75,7 @@ The signed 60-page decree was inspected. It expressly sets work forms and job ca
 **Important:** the precise application deadlines, processing period, and transition handling for pending applications and previously issued permits need article-by-article review before the repo publishes numerical timelines. This phase deliberately does not copy deadlines from secondary summaries.
 
 **Updated:**
+
 - `skills/hr-vietnam-context/SKILL.md` version 1.0.4
 - `tasks/vietnam-work-permit-checklist.md` with current-decree routing, evidence requirements and transition checks
 - `works/vietnam-onboarding-compliance.md` with date-sensitive legal gates
