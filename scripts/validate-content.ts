@@ -6,7 +6,6 @@
  */
 import { readdir, readFile, stat } from "node:fs/promises";
 import { extname, join, relative, resolve, sep } from "node:path";
-import { parseDocument } from "yaml";
 
 type Issue = { file: string; message: string };
 
