@@ -40,9 +40,9 @@ Prepare a compliant workplace-dialogue process for an annual dialogue, a party-r
 
 - Labor Code No. 45/2019/QH14, consolidated by 18/VBHN-VPQH (12 February 2026): Articles 63–64 and applicable cross-referenced provisions.
 - Decree No. 145/2020/NĐ-CP: Articles 37–41, subject to current partial-effect status.
-- Official Gazette, consolidated Labor Code 18/VBHN-VPQH: https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf
-- Ministry of Justice National Legal Database, Decree 145 full text: https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13
-- Decree 145 Official Gazette copy (Articles 37–41): https://ntu.edu.vn/uploads/57/Doc/632/145_2020_nd-cp_459400.pdf.pdf
+- Official Gazette, consolidated Labor Code 18/VBHN-VPQH: <https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf>
+- Ministry of Justice National Legal Database, Decree 145 full text: <https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13>
+- Decree 145 Official Gazette copy (Articles 37–41): <https://ntu.edu.vn/uploads/57/Doc/632/145_2020_nd-cp_459400.pdf.pdf>
 
 ## Completion criteria
 
