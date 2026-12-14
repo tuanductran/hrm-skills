@@ -3,7 +3,7 @@ name: hr-payroll
 description: "Help HR operations specialists, payroll administrators, and compensation teams understand, design, and run payroll processing, compliance, and payroll-related HR operations. Use when asked to set up a payroll process, run a payroll compliance audit, design a payroll calendar, handle a payroll discrepancy, build a payroll onboarding checklist, calculate overtime and statutory deductions, design a multi-country payroll process, or any payroll administration, compliance, and operations task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # HR payroll
@@ -142,8 +142,8 @@ Do not apply a current rule retroactively merely because payroll is processed to
 
 - Social insurance: Law No. 41/2024/QH15, effective 1 July 2025, and Decree No. 158/2025/NĐ-CP, effective 1 July 2025.
 - Unemployment insurance: Law No. 74/2025/QH15, effective 1 January 2026, plus current implementing instruments.
-- Personal income tax: Law No. 109/2025/QH15, effective 1 July 2026, plus current implementing instruments.
-- Trade-union funding: Law No. 50/2024/QH15, effective 1 July 2025, and current instruments. Verify the precise liable entity, base, rate and exceptions before calculation.
+- Personal income tax: Law No. 109/2025/QH15 as amended by Law No. 09/2026/QH16, with Decree No. 253/2026/NĐ-CP and Circular No. 87/2026/TT-BTC (issued 30 June 2026; effective 1 July 2026). Verify residency status, income category and transition rules for each payroll period.
+- Trade-union funding: consolidated text 90/VBHN-VPQH dated 22 August 2025, incorporating Law No. 50/2024/QH15 as amended by Law No. 97/2025/QH15. Article 29(1)(b) sets 2% of the wage fund used as the basis for compulsory-SI contributions for the listed liable employers; Article 30 allows possible relief in specified cases. Verify employer coverage and relief procedure before calculation.
 - Foreign-worker social-insurance coverage: check Article 2 of Law No. 41/2024/QH15 and its exceptions for foreign workers. Do not infer it solely from work-permit status.
 - Health insurance and other employment-related contributions: verify their own governing law and effective version. Do not assume they share the same registration period or contribution rules as social insurance.
 
@@ -152,7 +152,7 @@ Do not apply a current rule retroactively merely because payroll is processed to
 - Article 28 of Law No. 41/2024/QH15 provides a 30-day period for the social-insurance registration obligations governed by that article. Confirm the exact trigger date, responsible party and worker category from the full text.
 - This 30-day period must not be presented as a blanket deadline for health insurance, unemployment insurance or PIT. Identify and cite each separate obligation.
 - From 1 January 2026, use Law No. 74/2025/QH15 for unemployment-insurance questions and verify current implementing rules.
-- From 1 July 2026, use Law No. 109/2025/QH15 for personal-income-tax questions and verify current implementing rules. For earlier periods, use the rules applicable to the earlier tax period.
+- For PIT, use Law No. 109/2025/QH15 as amended by Law No. 09/2026/QH16 with Decree 253/2026/NĐ-CP and Circular 87/2026/TT-BTC. Decree 253 Article 8 defines salary/wage income components and Article 46 addresses resident individuals. Decree 253/Circular 87 became effective 1 July 2026 but specify 2026-tax-year application for certain resident salary/wage rules. Do not extend that rule automatically to non-resident taxpayers or unrelated income.
 - Do not calculate contribution rates, caps or salary bases from memory. Cite the dated primary provision and state each employer and employee component separately.
 
 ## Payroll processing and calendars
@@ -251,3 +251,25 @@ The period immediately following a pay run is when discrepancies surface and eit
 - Compliance monitoring should run continuously alongside processing, not only at audit time; catching statutory changes early reduces correction volume significantly more than reacting after a filing deadline.
 - Discrepancy data is most useful when paired with root cause tracking — a recurring error often traces back to a system configuration or approval workflow issue, not an individual mistake alone.
 - The period right after any payroll system migration deserves a dedicated stabilization review; without one, manual workarounds often quietly re-emerge and erode the intended process.
+
+
+## Vietnam payroll legal currency addendum — 14 December 2026
+
+### Trade-union funding
+
+The official consolidated text [90/VBHN-VPQH (22 August 2025)](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/90-vbhn-vpqh.pdf) records the Trade Union Law amendments in Law No. 97/2025/QH15 effective 1 July 2025. Article 29(1)(b) specifies 2% of the wage fund used as the basis for compulsory social-insurance contributions for the listed employer categories. This is an employer funding obligation and should not be modeled as an employee deduction. Article 30 provides potential exemption for qualifying dissolution/bankruptcy, reduction for qualifying economic hardship or force majeure, and suspension up to 12 months where operational suspension causes inability to pay. A suspension may carry a catch-up requirement. Confirm the relevant employer category, implementing procedure and supporting evidence before posting an amount.
+
+Official references: [Government legal record for Law 50/2024/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=212478), [Government full text](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm), and [Government Article 30 explanation](https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-mien-giam-tam-dung-dong-kinh-phi-cong-doan-119241216121905197.htm).
+
+### PIT implementation instruments
+
+The PIT source set comprises [Law 109/2025/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=216495), [Decree 253/2026/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=218684), and [Circular 87/2026/TT-BTC](https://vanban.chinhphu.vn/?pageid=27160&docid=218772), with Law 109 amended by Law No. 09/2026/QH16. Decree 253 and Circular 87 were issued 30 June 2026 and took effect 1 July 2026. Decree 253 Article 8 describes salary/wage income inclusions and Article 46 addresses the taxable income of resident individuals, insurance deductions and timing. Apply the 2026 tax-year transition only to the taxpayer and income categories covered by the instruments; do not conflate residents and non-residents.
+
+### Insurance rate matrix remains gated
+
+Do not add a single combined SHUI percentage or one salary cap as an unqualified payroll default. The contribution treatment depends on statutory coverage, nationality/contract category, the wage-base components, regional minimums or reference salary, the applicable occupational accident rate and the relevant period. This audit found inconsistent secondary breakdowns and did not complete a full article-by-article primary-source audit of the current SI/HI/UI matrix. In particular, Law 74/2025/QH15 provides for UI contribution rates up to 1% for each side, while the applicable actual rate is set under implementing rules. Verify each statutory component and current implementation before configuring payroll.
+
+### Social-insurance amendment watch
+
+Law No. 53/2026/QH16 amending the Social Insurance Law takes effect 1 March 2027, not 14 December 2026. Do not apply its new provisions to payroll or benefit decisions before the effective date. Its Article 2(2) contains a transition for benefit applications already received but unresolved before 1 March 2027. The source text used in this audit was obtained from a third-party legal repository and corroborated by a Government policy summary; an official standalone Government legal-record URL was not resolved, so confirm official publication metadata before using it in a live legal opinion.
+
