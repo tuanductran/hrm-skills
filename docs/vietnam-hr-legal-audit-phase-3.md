@@ -23,6 +23,7 @@
 The consolidated instrument includes amendments made by Law No. 97/2025/QH15 effective 1 July 2025. Article 29(1)(b) states that trade-union funding is paid at **2% of the wage fund used as the basis for compulsory social-insurance contributions** by the employer categories specified in the clause, including enterprises, public service units not receiving 100% of their funding from the state budget, cooperatives, cooperative unions and other covered labor-using organizations.
 
 Article 29(2) delegates the method, timing and handling of non-payment/late payment to Government rules. Article 30 states potential relief:
+
 - qualifying dissolution or bankruptcy: consideration of exemption from unpaid union funding;
 - economic hardship or force majeure: consideration of a reduced contribution;
 - business suspension causing inability to pay: consideration of suspension for no more than 12 months, followed by resumption and catch-up payment within the statutory period.
@@ -37,6 +38,7 @@ Article 29(2) delegates the method, timing and handling of non-payment/late paym
 ### 2. PIT implementation chain extends beyond Law 109
 
 Official Government records establish:
+
 - [Law 109/2025/QH15](https://vanban.chinhphu.vn/?pageid=27160&docid=216495), effective 1 July 2026.
 - [Decree 253/2026/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=218684), issued 30 June 2026, effective 1 July 2026; signed PDF: [253m-ndcp.signed.pdf](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/253m-ndcp.signed.pdf).
 - [Circular 87/2026/TT-BTC](https://vanban.chinhphu.vn/?pageid=27160&docid=218772), issued 30 June 2026, effective 1 July 2026; signed PDF: [87-btc.signed.pdf](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/87-btc.signed.pdf).
@@ -69,6 +71,7 @@ Official primary sources:
 The decree was issued 20 October 2026, effective 5 December 2026, and replaces Decree 219/2025/NĐ-CP. The signed PDF was inspected and confirms the scope, work forms/position criteria, provincial competent authority, and Article 6 document legalization framework. Foreign documents other than passports are generally subject to consular legalization unless an applicable exception applies.
 
 The full decree contains five chapters and 37 articles:
+
 - Articles 8–18: work-permit exemption confirmation process;
 - Articles 19–30: work permit grant/re-grant/extension;
 - Articles 31–34: revocation;
@@ -87,6 +90,7 @@ Article 8 exemptions must be distinguished from exemption confirmation: an exemp
 The research found current secondary summaries that disagree in their insurance-component breakdowns. Law No. 74/2025/QH15 states UI contribution ceilings of up to 1% for employees and employers; the actual rate depends on implementing Government rules. SI, HI and UI coverage, salary components, caps, exemptions and reporting are category- and period-dependent.
 
 The phase did **not** certify a complete primary-text matrix for:
+
 - SI/HI/UI rates separately for employer and employee;
 - foreign-worker versus Vietnamese-worker applicability;
 - current salary components and ceilings;
