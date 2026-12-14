@@ -49,9 +49,9 @@ Collect only minimum necessary personal data. Restrict access to medical, pregna
 ### 4. Manage working time, rest and leave
 
 - Audit normal hours, shift breaks, rest between shifts, weekly rest, public holidays, annual leave and overtime against Labor Code Articles 98 and 105–115.
-- Retain written overtime consent, monthly/annual totals and any required notice for the 300-hour regime.
+- Retain written overtime consent and monthly/annual totals. For the 300-hour regime, notify the competent provincial labor authority under Labor Code Article 107(4); for the high-tech-park cases in Decree 145 Article 62(4), inserted by Decree 10/2024 Article 49(3), also notify the high-tech park management board using the timing/form in Decree 145 Article 62(2)–(3). Verify each applicable recipient.
 - Reconcile annual leave with Decree 145 Article 66, including partial-month treatment and seniority increments.
-- Include unused leave in exit settlement where Article 113(3) applies.
+- Include unused leave in exit settlement where Labor Code Article 113(3) applies. Use the wage basis in Decree 145 Article 67(3): contractual wage of the month immediately preceding termination or job loss.
 
 ### 5. Triage an employee-relations allegation
 
