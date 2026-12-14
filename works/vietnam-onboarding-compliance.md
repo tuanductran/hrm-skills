@@ -82,7 +82,6 @@ Use `hr-vietnam-context` to work through the scenario in stages rather than requ
 
 Replace placeholders with the organization's role names, policies, employee segments, timeline and review requirements. For legal, payroll, tax, benefits, immigration or employee-relations decisions, use the skill output as preparation for qualified internal or external review.
 
-
 ## Phase 3 statutory onboarding controls — 14 December 2026
 
 ### Trade-union funding
