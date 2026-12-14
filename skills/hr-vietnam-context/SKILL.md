@@ -3,7 +3,7 @@ name: hr-vietnam-context
 description: "Vietnam-specific HR guidance covering the Labor Code, social insurance, health insurance, unemployment insurance, personal income tax, foreign-worker management, trade-union obligations, employee data protection, and workplace practices. Use for Vietnam employment contracts, onboarding, discipline, termination, statutory benefits, payroll compliance, work permits, and employee data handling. Verify the legal instruments in force on the relevant action date before giving conclusions."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.4"
+  version: "1.0.5"
 ---
 
 # HR Vietnam context
@@ -34,9 +34,9 @@ Vietnam-specific HR guidance for employment relationships, statutory insurance, 
 
 - Unemployment insurance: Law No. 74/2025/QH15 on Employment, effective 1 January 2026, and applicable implementing instruments. Do not carry forward the 2013 Employment Law framework without checking.
 
-- Personal income tax: Law No. 109/2025/QH15, effective 1 July 2026, and its implementing instruments. For periods before its effective date, identify the prior legislation and transitional rules applicable to the tax year/transaction.
+- Personal income tax: Law No. 109/2025/QH15 (effective 1 July 2026), as amended by Law No. 09/2026/QH16, with Decree No. 253/2026/NĐ-CP and Circular No. 87/2026/TT-BTC (both issued 30 June 2026 and effective 1 July 2026). Apply each instrument’s own transitional rule: Decree 253/Circular 87 distinguish the 1 July effective date from specified salary/wage rules of resident individuals applying to the 2026 tax year. Do not generalize that tax-year rule to non-residents or other income.
 
-- Trade unions: Law No. 50/2024/QH15, effective 1 July 2025, and current implementing instruments. Check the exact statutory contribution base, liable entities, and exceptions before stating a percentage or amount.
+- Trade unions: use the consolidated text 90/VBHN-VPQH dated 22 August 2025 for Law No. 50/2024/QH15 as amended by Law No. 97/2025/QH15 (effective 1 July 2025). Article 29(1)(b) specifies 2% of the wage fund used as the basis for compulsory social-insurance contributions, for the liable entities listed there; Article 30 sets possible exemption, reduction and suspension cases. Verify scope and the formal relief procedure before applying it to a particular employer.
 
 - Personal data: Law No. 91/2025/QH15 and Decree No. 356/2025/NĐ-CP, both effective 1 January 2026.
 
@@ -56,7 +56,7 @@ Vietnam-specific HR guidance for employment relationships, statutory insurance, 
 
 - For unemployment insurance, use Law No. 74/2025/QH15 from 1 January 2026 and verify its current implementing instruments.
 
-- For personal income tax, use Law No. 109/2025/QH15 from 1 July 2026; do not apply it retroactively to earlier pay periods unless a transition clause expressly requires it.
+- For personal income tax, use Law No. 109/2025/QH15 as amended by Law No. 09/2026/QH16, together with Decree No. 253/2026/NĐ-CP and Circular No. 87/2026/TT-BTC. The latter two are dated 30 June 2026 and effective 1 July 2026. Check the exact transition clause for the income type, residency status and tax year; specified salary/wage rules for resident individuals are stated to apply from the 2026 tax year.
 
 ## Foreign workers and work permits
 
@@ -182,10 +182,36 @@ Official primary references:
 
 - Do not use Decree 219/2025/NĐ-CP as the default current foreign-worker decree for actions from 5 December 2026. Check Decree 393/2026/NĐ-CP and transition rules.
 
-- Do not state the former 15-day work-permit application period or 60–90-day processing timelines as current without verifying the new decree.
+- Do not state the former 15-day work-permit application period or 60–90-day processing timelines as current without verifying the new decree. Secondary commentary identifies Article 23 of Decree 393 as requiring filing at least 10 working days and no more than 60 days before the planned work start, with 10 working days for a complete dossier decision; because the corresponding signed-PDF article text was not fully extracted in this audit, treat these numbers as a provisional cross-check and verify Article 23 directly before case use.
 
-- Never infer trade-union fee liability from whether an enterprise has established an internal union chapter; verify the statutory basis, calculation base and exceptions.
+- Never infer trade-union fee liability from whether an enterprise has established an internal union chapter. Under consolidated text 90/VBHN-VPQH, Article 29(1)(b) provides a 2% rate on the wage fund used as the compulsory-SI contribution base and lists the liable employer entities; Article 30 provides possible relief for qualifying dissolution/bankruptcy, economic hardship/force majeure, and suspension of operations. Check the current detailed procedure and eligibility evidence before granting relief.
 
 - Keep statutory obligations separate from recommended lead times, internal policies and cultural practices.
 
 - For legal questions, show the as-of date and cite the exact primary-source provision. If primary-source verification is incomplete, mark the answer "chưa xác minh đầy đủ" and do not present it as settled legal advice.
+
+
+## Phase 3 legal currency update — 14 December 2026
+
+### Trade-union funding
+
+Use the consolidated official text [90/VBHN-VPQH (22 August 2025)](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/90-vbhn-vpqh.pdf), which consolidates the Trade Union Law and records amendments made by Law No. 97/2025/QH15 effective 1 July 2025. Article 29(1)(b) sets the employer funding contribution at 2% of the wage fund used as the basis for compulsory social-insurance contributions and specifies the liable categories of enterprises, non-100%-state-funded public service units, cooperatives, cooperative unions and other labor-using organizations covered by the provision. Article 30 provides potential exemption for unpaid amounts in dissolution/bankruptcy cases, reduction for qualifying economic hardship or force majeure, and suspension up to 12 months for qualifying business suspension/inability to pay. The post-suspension catch-up deadline and administrative process must be checked against applicable implementing rules before advising an individual employer.
+
+Official cross-checks: [Law 50/2024/QH15 record](https://vanban.chinhphu.vn/?pageid=27160&docid=212478), [Government full text](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm), and [Government explanation of Article 30 relief](https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-mien-giam-tam-dung-dong-kinh-phi-cong-doan-119241216121905197.htm).
+
+### PIT implementation layer
+
+The current instrument set is not only Law No. 109/2025/QH15. The Government legal portal identifies [Decree No. 253/2026/NĐ-CP](https://vanban.chinhphu.vn/?pageid=27160&docid=218684) and [Circular No. 87/2026/TT-BTC](https://vanban.chinhphu.vn/?pageid=27160&docid=218772), both dated 30 June 2026 and effective 1 July 2026. Their signed texts cite Law No. 109/2025/QH15 as amended by Law No. 09/2026/QH16. Decree 253's Article 8 specifies salary/wage income components, while Article 46 governs PIT on salary/wage income of resident individuals, including permitted insurance deductions and tax-year timing. Apply the effective-date and tax-year rules according to taxpayer residency and income category; do not assume a rule expressly covering resident salary/wage income automatically applies to non-residents. See the [signed Decree 253 PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/253m-ndcp.signed.pdf) and [signed Circular 87 PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/87-btc.signed.pdf).
+
+### Social-insurance amendment coming into force in 2027
+
+[Law No. 53/2026/QH16](https://cdn.thuvienphapluat.vn/uploads/phapluat/2022-2/NVP/Luat-53-2026-QH16.pdf), passed by the 16th National Assembly on 21 November 2026, takes effect on 1 March 2027 under Article 2(1). Article 2(2) provides a transition for social-insurance benefit applications already received but unresolved before that date. A Government policy summary was published on 12 December 2026: [Government summary](https://xaydungchinhsach.chinhphu.vn/nhung-diem-moi-cua-luat-so-53-2026-qh16-sua-doi-bo-sung-mot-so-dieu-cua-luat-bao-hiem-xa-hoi-119261212082414988.htm). The signed text was read from a third-party legal repository; this research did not resolve a corresponding standalone Government legal-portal record because the search returned a different Resolution with the same number. Reconfirm official promulgation metadata before using it as a controlling citation. It is an upcoming amendment, not the operative rule for dates before 1 March 2027.
+
+### Foreign-worker decree — article routing
+
+Decree No. 393/2026/NĐ-CP has five chapters and 37 articles: Articles 8–18 deal with grant, re-grant and extension of work-permit exemption certificates; Articles 19–30 deal with work permits; Articles 31–34 deal with revocation; Articles 35–37 contain implementation provisions. Article 8 must be checked for the relevant exemption, including whether the case still requires an exemption confirmation. The signed Government PDF confirms the framework, job categories, provincial authority and document legalization rules. Secondary commentary identifies Article 23 filing/decision windows and Articles 22/30 permit duration/extension caps, but those numerical time limits remain a cross-check, not a certified repo rule, until the exact signed-PDF provisions are separately reviewed. [Government record](https://chinhphu.vn/?pageid=27160&docid=220059&classid=0) · [signed PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/393_2026_nd-cp_20102026-signed.signed.pdf) · [LuatVietnam article-level overview (22 October 2026)](https://english.luatvietnam.vn/legal-updates/decree-no-393-2026-nd-cp-on-foreign-workers-working-in-vietnam-issued-892-114284-article.html).
+
+### Payroll rate and salary-base boundary
+
+This phase did not complete primary-text verification of the full current SI/HI/UI rate and salary-base matrix for every worker category. Some secondary sources disagree in their breakdowns, and UI under Law No. 74/2025/QH15 allows rates up to 1% for employees and employers, with the actual rate governed by implementing rules. Keep hard-coded rate/cap tables out of the skill until the applicable current provisions for nationality, worker category, salary component and payroll period are checked. The 30-day period in Article 28 of Law 41/2024/QH15 remains specific to the SI registration obligation governed by that article; it is not a universal HI/UI/PIT deadline.
+
