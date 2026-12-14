@@ -117,9 +117,9 @@ Coordinate workplace dialogue, employee representation, collective bargaining, C
 
 ## Source register
 
-- Labor Code, 18/VBHN-VPQH (12 February 2026): https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf
-- Decree 145/2020/NĐ-CP, Ministry of Justice National Legal Database: https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13
-- Decree 129/2025/NĐ-CP, Official Gazette: https://congbao.chinhphu.vn/tai-ve-van-ban-so-129-2025-nd-cp-45076-56755
-- Law 50/2024/QH15, Government full text: https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm
-- Law 52/2026/QH16, Government record: https://bcy.gov.vn/?p_steering=221140&pageid=27218
-- ILO, *Collective Bargaining in Viet Nam* (15 August 2019): https://www.ilo.org/publications/collective-bargaining-viet-nam
+- Labor Code, 18/VBHN-VPQH (12 February 2026): <https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf>
+- Decree 145/2020/NĐ-CP, Ministry of Justice National Legal Database: <https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13>
+- Decree 129/2025/NĐ-CP, Official Gazette: <https://congbao.chinhphu.vn/tai-ve-van-ban-so-129-2025-nd-cp-45076-56755>
+- Law 50/2024/QH15, Government full text: <https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm>
+- Law 52/2026/QH16, Government record: <https://bcy.gov.vn/?p_steering=221140&pageid=27218>
+- ILO, *Collective Bargaining in Viet Nam* (15 August 2019): <https://www.ilo.org/publications/collective-bargaining-viet-nam>
