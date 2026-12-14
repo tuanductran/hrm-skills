@@ -252,7 +252,6 @@ The period immediately following a pay run is when discrepancies surface and eit
 - Discrepancy data is most useful when paired with root cause tracking — a recurring error often traces back to a system configuration or approval workflow issue, not an individual mistake alone.
 - The period right after any payroll system migration deserves a dedicated stabilization review; without one, manual workarounds often quietly re-emerge and erode the intended process.
 
-
 ## Vietnam payroll legal currency addendum — 14 December 2026
 
 ### Trade-union funding
