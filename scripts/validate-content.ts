@@ -75,7 +75,7 @@ function extractMarkdownTargets(content: string): string[] {
 }
 
 async function main(): Promise<void> {
-  const allFiles = await walk(root);
+  const allFiles = (await walk(root)).filter((file) => !file.includes(`${sep}node_modules${sep}`));
   const fileSet = new Set(allFiles.map((file) => resolve(file)));
   markdownFiles.push(...allFiles.filter((file) => [".md", ".mdx"].includes(extname(file).toLowerCase())));
 
