@@ -2,86 +2,211 @@
 
 ## Repository purpose
 
-`hrm-skills` is a Markdown-first HRM knowledge library. It organizes reusable HR capabilities, multi-stage HR workflows, and focused HR actions into three top-level areas:
+`hrm-skills` is a Markdown-first library of Agent Skills for Human Resource Management (HRM). The repository currently contains three content collections:
 
-- `skills/` contains domain-specific HRM capabilities. Each skill package must contain a `SKILL.md` file at its root.
-- `works/` contains end-to-end workflows that coordinate multiple HR stages, owners, decisions, and quality gates.
-- `tasks/` contains bounded HR actions with explicit objectives, inputs, instructions, and completion criteria.
+- `skills/hr-*/SKILL.md` — reusable HRM domain knowledge and agent capabilities.
+- `works/*.md` — multi-stage HRM workflows that combine skills into repeatable processes.
+- `tasks/*.md` — bounded HRM actions with explicit objectives, inputs, instructions, and completion criteria.
 
-This repository is for Human Resource Management. Do not add specialist technical-role hiring libraries that belong in a separate repository.
+The current repository contains existing Skills, Works, and Tasks. Inspect and reuse them before proposing new content. Do not assume these directories are empty.
 
-## Working rules
+The authored knowledge product is Markdown. Bun, Node-compatible tooling, and limited TypeScript are permitted only for repository maintenance, Markdown linting, typechecking, and release management. Do not introduce application runtimes or programming-language implementations as HRM content.
 
-1. Explore the relevant existing skill, work, and task files before creating or changing content.
-2. Prefer extending an existing package over creating a near-duplicate package.
-3. Keep content practical, evidence-based, neutral, inclusive, and suitable for HR professionals and managers.
-4. Separate facts, assumptions, recommendations, examples, and decisions.
-5. Do not include personal, confidential, proprietary, or fabricated employee information.
-6. For employment law, payroll, benefits, immigration, or compliance content, identify the jurisdiction and effective date, cite authoritative sources when available, and avoid presenting guidance as legal advice.
-7. Vietnam-specific matters should use `skills/hr-vietnam-context/SKILL.md` and must be checked against current Vietnamese requirements.
-8. Do not create `content/`, `examples/`, or `prompts/` subdirectories inside skill packages. Put the reusable guidance in `SKILL.md`; put multi-stage procedures in `works/`; put bounded actions in `tasks/`.
-9. Do not copy external material mechanically. Adapt terminology, structure, ownership, inputs, outputs, quality gates, and review criteria to this HRM repository.
-10. Keep links relative, verify them after edits, and avoid links to files that are not tracked in the repository.
+This file is the canonical entry point for human contributors and AI agents. Follow it together with [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Skill package standard
+## Repository layout
 
-Every `skills/<name>/SKILL.md` should:
+| Path | Purpose |
+| --- | --- |
+| `skills/hr-*/SKILL.md` | Source of truth for individual HRM Agent Skills |
+| `works/*.md` | Multi-stage HRM workflows |
+| `tasks/*.md` | Focused HRM tasks and deliverables |
+| `.claude-plugin/marketplace.json` | Claude Code marketplace metadata for the Skill collection |
+| `.github/` | Pull request templates, issue forms, and repository automation |
+| `.changeset/` | Changesets for version-managed tooling or release changes |
+| `package.json` | Bun scripts and development dependencies |
+| `.markdownlint-cli2.mjs` | Markdown lint configuration |
 
-- Use YAML frontmatter with `name` and a clear `description`.
-- Explain when the skill should be loaded and what decisions or deliverables it supports.
-- State relevant limitations, jurisdictional boundaries, privacy considerations, and escalation points.
-- Use actionable headings and concise lists rather than generic marketing language.
-- Link only to repository files that exist.
+Do not create new top-level content directories without first discussing the taxonomy in an issue.
 
-Use lowercase kebab-case for package directory names, normally with an `hr-` prefix. Keep one coherent HR domain per package.
+## Branch and pull request workflow
 
-## Work standard
+- Do not commit directly to `main`.
+- Create a focused branch for each change.
+- Open pull requests against `main`.
+- Keep each pull request reviewable and limited to one coherent change.
+- Do not merge, release, or publish unless explicitly authorized.
 
-A work in `works/` should normally include:
+Use Conventional Commit-style branch names where practical:
 
-- YAML frontmatter with `type: work`, `domain`, and `source_skill`.
+- `feat/add-workforce-planning-skill`
+- `fix/update-vietnam-labor-guidance`
+- `docs/improve-contribution-guide`
+- `chore/update-markdown-tooling`
+
+Use Conventional Commit-style pull request titles, for example:
+
+- `feat(skills): add workforce planning guidance`
+- `feat(works): document employee onboarding workflow`
+- `feat(tasks): add interview scorecard task`
+- `fix(skills): correct HR terminology`
+- `docs: clarify contribution standards`
+- `chore: update Markdown tooling`
+
+## Core working rules
+
+1. Inspect the existing collection and relevant files before adding or editing content.
+2. Prefer improving an existing Skill, Work, or Task over creating a duplicate.
+3. Preserve the distinction between the three content types:
+   - Skills explain reusable knowledge, methods, principles, and agent capabilities.
+   - Works describe an end-to-end or multi-stage process, including sequence, roles, decisions, handoffs, and quality gates.
+   - Tasks describe one bounded action or deliverable that can be completed and reviewed independently.
+4. Keep content practical, evidence-based, precise, neutral, and inclusive.
+5. Separate verified facts, assumptions, recommendations, examples, and unresolved questions.
+6. Do not include real employee, candidate, customer, or other personal data; confidential business information; credentials; or proprietary material.
+7. Do not fabricate citations, regulations, statistics, benchmarks, or case studies.
+8. Respect copyright and third-party licenses. Attribute sources and synthesize rather than copying substantial external text.
+9. Keep internal links relative and verify that every linked repository path exists.
+10. Avoid adding unnecessary code, generated artifacts, caches, or unrelated formatting changes.
+
+## Skill authoring standard
+
+Each Skill is a directory under `skills/` containing a root `SKILL.md`, for example `skills/hr-recruiting/SKILL.md`.
+
+The existing Skill frontmatter uses this shape:
+
+```yaml
+---
+name: hr-recruiting
+description: "Explain what the Skill does and when an agent should use it."
+metadata:
+  author: Tuan Duc Tran
+  version: "1.0.0"
+---
+```
+
+When authoring or updating Skills:
+
+- Keep `name` stable, unique, and consistent with the directory name.
+- Write a descriptive, trigger-oriented `description` that explains the domain and when to use the Skill.
+- Preserve the established `metadata.author` and semantic `metadata.version` conventions where applicable.
+- Cover one coherent HRM domain or capability.
+- Provide actionable guidance, methods, decision criteria, and useful examples.
+- State limitations, jurisdictional boundaries, privacy considerations, and escalation points when relevant.
+- Avoid duplicating content already covered by another Skill, Work, or Task.
+- Keep supporting material in Markdown and link it from the Skill when needed.
+
+Do not impose a new frontmatter schema on existing Skills without reviewing the current collection and discussing migration first.
+
+## Work authoring standard
+
+Existing Works are Markdown files directly under `works/` and use frontmatter such as:
+
+```yaml
+---
+type: work
+domain: recruiting
+source_skill: ../skills/hr-recruiting/SKILL.md
+---
+```
+
+A Work should describe a multi-stage process and normally include:
+
 - Purpose and scope.
 - Required inputs and expected outputs.
-- Ordered stages with owners, decisions, and handoffs.
-- Quality gates covering evidence, fairness, privacy, legal review, and employee impact where relevant.
-- Clear follow-up measures and review timing.
+- Ordered stages, responsibilities, decisions, and handoffs.
+- Quality gates and risk checks.
+- Relevant Skills and Tasks through valid relative links.
+- Completion criteria and follow-up where appropriate.
 
-A work is not a policy and must be adapted to the organization's operating model and jurisdiction.
+Preserve the existing `type`, `domain`, and `source_skill` conventions. A Work is an adaptable process guide, not a substitute for an organization's approved policy.
 
-## Task standard
+## Task authoring standard
 
-A task in `tasks/` should normally include:
+Existing Tasks are Markdown files directly under `tasks/` and use frontmatter such as:
 
-- YAML frontmatter with `type: task`, `domain`, and `source_skill`.
-- A single bounded objective.
-- Required inputs and decision owner.
-- Numbered instructions that produce a usable artifact.
-- Completion criteria and next action.
-- Appropriate privacy, fairness, legal, and employee-impact checks.
+```yaml
+---
+type: task
+domain: recruiting
+source_skill: ../skills/hr-recruiting/SKILL.md
+---
+```
 
-A task should be small enough to review and complete independently. Link it to the most relevant skill rather than duplicating that skill's full guidance.
+A Task should describe one bounded action or deliverable and normally include:
 
-## Validation
+- Objective.
+- Inputs and constraints.
+- Clear, ordered instructions.
+- Expected output or deliverable.
+- Completion criteria.
+- Relevant Skill references and next actions.
 
-Run the following commands from the repository root before submitting changes:
+Preserve the existing `type`, `domain`, and `source_skill` conventions. Keep Tasks independently reviewable and avoid copying full Skill guidance into them.
+
+## Evidence, jurisdiction, and HR safeguards
+
+- Prefer primary sources: legislation, regulators, official government guidance, recognized standards bodies, and original research.
+- Include source titles, URLs, issuing organizations, and publication or effective dates when available.
+- Treat employment law, payroll, benefits, immigration, occupational safety, and compliance as jurisdiction-specific and time-sensitive.
+- Vietnam-specific guidance must identify its Vietnam scope and be checked against current official Vietnamese sources before being treated as current.
+- Do not infer legal requirements from another jurisdiction.
+- Flag uncertainty, conflicting sources, and missing evidence rather than inventing an answer.
+- Use fictional or anonymized examples.
+- Avoid discriminatory criteria and unsupported inferences about protected or sensitive characteristics.
+- Recommend qualified HR, legal, or compliance review when professional judgment is required.
+
+## Tooling and validation
+
+Use Bun from the repository root. The current scripts are defined in `package.json`:
+
+| Command | Purpose |
+| --- | --- |
+| `bun install --frozen-lockfile` | Install dependencies from the lockfile |
+| `bun run lint:md` | Lint Markdown with markdownlint-cli2 |
+| `bun run lint:md:fix` | Apply automatic Markdown lint fixes; review the resulting diff |
+| `bun run typecheck` | Run TypeScript typechecking for repository tooling |
+| `bun run check` | Run Markdown lint and TypeScript typechecking |
+| `bun run changeset` | Create a Changeset for a version-managed change |
+| `bun run version` | Apply Changesets versioning and update the lockfile |
+| `bun run release` | Publish packages through Changesets; do not run unless explicitly authorized |
+
+For ordinary Markdown content changes, run:
 
 ```bash
 bun install --frozen-lockfile
+bun run lint:md
+```
+
+For changes to TypeScript tooling or package configuration, also run:
+
+```bash
+bun run typecheck
 bun run check
 ```
 
-`bun run check` runs Markdownlint across the repository and strict TypeScript typechecking. Also verify internal relative links and confirm that no `content/`, `examples/`, or `prompts/` directories were introduced:
+Do not claim a command passed unless it was actually run and its output was inspected. Do not run release or publish commands without explicit authorization. Add a Changeset only when the repository's release policy requires one for the change.
 
-```bash
-find skills -type d \( -name content -o -name examples -o -name prompts \)
-git diff --check
-```
+## Claude Code marketplace metadata
 
-Use `bun run lint:md:fix` only for safe formatting fixes, then review the resulting diff. Run `bun run changeset` for user-facing library changes.
+The `.claude-plugin/marketplace.json` file describes the existing Skill collection for Claude Code marketplace compatibility.
 
-## Change hygiene
+- Keep the marketplace Skill list synchronized with actual directories under `skills/`.
+- Each listed path must resolve to a directory containing `SKILL.md`.
+- Use Skill directory names and frontmatter as the source of truth; do not invent entries.
+- When adding, removing, or renaming Skills, update the manifest in the same change and verify JSON syntax and every referenced path.
+- Do not claim that a marketplace entry is currently published or discoverable merely because the manifest exists. Follow current Anthropic distribution guidance.
 
-- Keep changes focused and explain content decisions in the pull request.
-- Use Conventional Commit titles such as `feat(skills): add workforce planning guidance` or `docs: clarify HRM workflow conventions`.
-- Do not commit generated caches, local archives, credentials, or dependency directories.
-- Do not commit or push unless the task explicitly authorizes it.
+## Final review checklist
+
+Before requesting review:
+
+- [ ] The change reuses existing content where appropriate and introduces no avoidable duplicates.
+- [ ] Markdown lint passes.
+- [ ] Relevant TypeScript typechecking passes when tooling is changed.
+- [ ] Frontmatter and JSON are valid.
+- [ ] Internal links and Skill references resolve.
+- [ ] Sources, jurisdiction, and effective dates are clear where needed.
+- [ ] No personal, confidential, or proprietary information is included.
+- [ ] The pull request title follows the Conventional Commit format.
+- [ ] The final diff contains only intended changes.
