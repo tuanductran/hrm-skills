@@ -3,7 +3,7 @@ name: hr-payroll
 description: "Help HR operations specialists, payroll administrators, and compensation teams understand, design, and run payroll processing, compliance, and payroll-related HR operations. Use when asked to set up a payroll process, run a payroll compliance audit, design a payroll calendar, handle a payroll discrepancy, build a payroll onboarding checklist, calculate overtime and statutory deductions, design a multi-country payroll process, or any payroll administration, compliance, and operations task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.3"
+  version: "1.0.4"
 ---
 
 # HR payroll
@@ -140,12 +140,14 @@ Do not apply a current rule retroactively merely because payroll is processed to
 
 ## Vietnam statutory framework to check
 
-- Social insurance: Law No. 41/2024/QH15, effective 1 July 2025, and Decree No. 158/2025/NĐ-CP, effective 1 July 2025.
-- Unemployment insurance: Law No. 74/2025/QH15, effective 1 January 2026, plus current implementing instruments.
+- Social insurance: Law No. 41/2024/QH15 and Decree No. 158/2025/NĐ-CP, effective 1 July 2025, plus later amendments. For ordinary covered employees, the employer SI contribution is 17% (3% sickness/maternity and 14% retirement/survivors) and the employee SI contribution is 8%, subject to the statutory category and wage-base tests.
+- Health insurance: Law No. 51/2024/QH15 and Decree No. 188/2025/NĐ-CP. For ordinary covered employees, the rate is 4.5% of the monthly salary used as the compulsory-SI base: 3% employer and 1.5% employee. Check exceptions and category-specific rules.
+- Unemployment insurance: Law No. 74/2025/QH15, effective 1 January 2026. For ordinary covered Vietnamese employees, apply 1% for the employer and 1% for the employee under current operational instructions; the statutory rate is up to 1% for each side. The Law's insured-worker definition is Vietnamese-citizen-specific; do not deduct UI from foreign workers.
+- Occupational accident and disease fund: apply the rate in force for the payroll month. Decree No. 424/2026/NĐ-CP takes effect 1 February 2027: 0.3% employer contribution on the SI wage fund from 1 February through 31 December 2027, then 0.5% from 1 January 2028. Article 3 has a narrow 0%/12-month relief for qualifying converted/new enterprises with 1–10 compulsory-SI employees; verify all eligibility conditions before applying it. The rate change concerns only this fund, not other SI, HI or UI.
 - Personal income tax: Law No. 109/2025/QH15 as amended by Law No. 09/2026/QH16, with Decree No. 253/2026/NĐ-CP and Circular No. 87/2026/TT-BTC (issued 30 June 2026; effective 1 July 2026). Verify residency status, income category and transition rules for each payroll period.
-- Trade-union funding: consolidated text 90/VBHN-VPQH dated 22 August 2025, incorporating Law No. 50/2024/QH15 as amended by Law No. 97/2025/QH15. Article 29(1)(b) sets 2% of the wage fund used as the basis for compulsory-SI contributions for the listed liable employers; Article 30 allows possible relief in specified cases. Verify employer coverage and relief procedure before calculation.
-- Foreign-worker social-insurance coverage: check Article 2 of Law No. 41/2024/QH15 and its exceptions for foreign workers. Do not infer it solely from work-permit status.
-- Health insurance and other employment-related contributions: verify their own governing law and effective version. Do not assume they share the same registration period or contribution rules as social insurance.
+- Trade-union funding: consolidated text 90/VBHN-VPQH dated 22 August 2025, incorporating Law No. 50/2024/QH15 as amended by Law No. 97/2025/QH15. Article 29(1)(b) sets 2% of the wage fund used as the basis for compulsory-SI contributions for the listed liable employers; Article 30 allows possible relief in specified cases. This is a separate employer liability, not an employee deduction.
+- Foreign-worker social-insurance coverage: check Article 2 of Law No. 41/2024/QH15 and its exceptions for foreign workers. Do not infer it solely from work-permit status. Covered foreign workers generally have SI and HI obligations but no UI obligation under Law 74's citizen-specific worker definition.
+- SI and HI wage bases/caps: identify the employee category and pay components first. For SI, Law 41 Article 31 uses job/title salary, salary allowances and agreed stable/regular additional amounts for non-state employees, with the statutory floor and ceiling tied to the reference level. UI uses a distinct base and cap of up to 20 times the regional minimum monthly wage. Do not use one cap across SI/HI/UI.
 
 ## Vietnam registration and filing safeguards
 
@@ -271,3 +273,26 @@ Do not add a single combined SHUI percentage or one salary cap as an unqualified
 ### Social-insurance amendment watch
 
 Law No. 53/2026/QH16 amending the Social Insurance Law takes effect 1 March 2027, not 14 December 2026. Do not apply its new provisions to payroll or benefit decisions before the effective date. Its Article 2(2) contains a transition for benefit applications already received but unresolved before 1 March 2027. The source text used in this audit was obtained from a third-party legal repository and corroborated by a Government policy summary; an official standalone Government legal-record URL was not resolved, so confirm official publication metadata before using it in a live legal opinion.
+
+## Vietnam statutory contribution matrix — ordinary covered employees
+
+Use this only as a starting matrix for an ordinary employee with a covered employment relationship. Confirm the statutory coverage test, wage base, ceiling, exceptions and payroll month before calculating a specific payslip.
+
+| Fund | Employer | Employee | Key scope / base |
+|---|---:|---:|---|
+| Social insurance (SI) | 17% | 8% | Law 41/2024; SI base under Article 31; category-specific coverage |
+| Health insurance (HI) | 3% | 1.5% | 4.5% total under Decree 188/2025, calculated on the applicable SI wage base |
+| Unemployment insurance (UI) | 1% | 1% | Covered Vietnamese employees only; distinct UI wage base and regional-minimum-wage cap |
+| Occupational accident/disease (OAI/OD) | 0.5% through 31 Jan 2027; 0.3% from 1 Feb–31 Dec 2027; 0.5% from 1 Jan 2028 | 0% | Employer-only fund; Decree 424/2026 Article 3; narrow eligibility-based temporary relief can apply |
+
+For an ordinary covered Vietnamese employee, the indicative employer total across these four funds is 21.5% through 31 January 2027, 21.3% from 1 February through 31 December 2027, and 21.5% from 1 January 2028. The indicative employee deduction is 10.5%. These are not universal rates for every employee/employer category, and they exclude separate employer trade-union funding and PIT.
+
+For a foreign employee meeting the compulsory-SI test in Law 41 Article 2(2), UI is not included under the citizen-specific worker category in Law 74. The ordinary employer total across SI, HI and OAI/OD is therefore 20.5% through 31 January 2027, 20.3% during 2027 from 1 February, and 20.5% from 1 January 2028; the employee-side SI/HI total is 9.5%. Verify treaty, intra-corporate transfer, retirement-age and other statutory exceptions before applying this illustration.
+
+### Payroll-period transition: Decree 424/2026/NĐ-CP
+
+The decree was issued on 27 November 2026 and takes effect on 1 February 2027. Article 3 changes the employer OAI/OD fund contribution to 0.3% of the wage fund used as the compulsory-SI base for the period 1 February–31 December 2027 and 0.5% from 1 January 2028. A narrow 0% contribution for 12 months is available to qualifying enterprises newly established from cooperatives or converted from household businesses, with 1–10 employees subject to compulsory SI and establishment/conversion within the decree's specified period ending 31 December 2030. If employee count exceeds 10 during the relief period, the standard rate applies from that month. This relief is not a general SME exemption and does not waive other insurance or trade-union liabilities.
+
+### Contribution deadlines are separate from rates
+
+Article 28 of Law 41/2024/QH15 provides a 30-day period for the SI registration obligations covered by that article. Do not apply this as a universal HI/UI/PIT filing deadline. Determine each registration, declaration, remittance and finalization obligation from its own current instrument and trigger event.
