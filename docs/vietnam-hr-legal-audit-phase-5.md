@@ -19,9 +19,10 @@
 The Government legal-document portal records **18/VBHN-VPQH**, issued by the Office of the National Assembly on **12 February 2026**, with an attached consolidated Labor Code PDF. The Official Gazette records the same consolidated text in Gazette No. 131 dated 28 February 2026. This is a consolidated instrument, not a new Labor Code replacing Law No. 45/2019/QH14. The text's preamble lists the amendments incorporated into this consolidation. The audit did not establish a complete later amendment search after the consolidation date; check later laws before any action dated after this audit.
 
 Primary references:
-- Government legal record: https://chinhphu.vn/?classid=0&docid=217002&pageid=27160
-- Official Gazette record: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm
-- Official Gazette PDF: https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf
+
+- Government legal record: <https://chinhphu.vn/?classid=0&docid=217002&pageid=27160>
+- Official Gazette record: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm>
+- Official Gazette PDF: <https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf>
 
 The 88-page Official Gazette PDF was opened and text-searched for Articles 35–48, 98, 105–115 and 117–128. A page screenshot was successfully inspected for the page containing Article 122. Other attempted page screenshots were not accessible through the current viewer; the audit therefore does not claim that every relevant PDF page was image-verified.
 
@@ -66,9 +67,10 @@ The five-working-day hearing notice is in **Decree 145 Article 70**, not Labor C
 The Ministry of Justice National Legal Database marks Decree 145/2020/NĐ-CP as **partially effective** and lists later instruments in its relationship metadata, including Decrees 35/2022/NĐ-CP, 10/2024/NĐ-CP and 129/2025/NĐ-CP. The 2024 changes include provisions relating to high-tech-park employment/labor reporting and overtime-related reporting; they do not justify treating every provision of Decree 145 as amended in the same way. This audit checked Articles 7, 66, 69 and 70 in the available legal text and did not identify a direct amendment to Article 70. Do not infer from that limited check that no other relevant implementation change exists. Verify the current provision and actual provincial authority for the case.
 
 Primary/official:
-- Decree 145 Government record: https://vanban.chinhphu.vn/default.aspx?docid=201967&pageid=27160
-- National Legal Database full text: https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13
-- National Legal Database status/attributes: https://vbpl.moj.gov.vn/bolaodong/Pages/vbpq-thuoctinh.aspx?ItemID=152668&Keyword=&dvid=318
+
+- Decree 145 Government record: <https://vanban.chinhphu.vn/default.aspx?docid=201967&pageid=27160>
+- National Legal Database full text: <https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13>
+- National Legal Database status/attributes: <https://vbpl.moj.gov.vn/bolaodong/Pages/vbpq-thuoctinh.aspx?ItemID=152668&Keyword=&dvid=318>
 
 ## 3. Termination, notice and employee protections
 
@@ -82,8 +84,9 @@ Labor Code Articles 34–48 distinguish contract expiry/other statutory events, 
 - Decree 145 Article 7 applies special notice to its listed occupations: flight crew; specified aircraft maintenance, repair, flight dispatch/operations roles; enterprise managers as defined by the referenced laws; specified seafarers; and other cases provided by law. For those categories, the notice is at least 120 days for indefinite-term or fixed-term contracts of at least 12 months, or at least one-quarter of the contract term for fixed-term contracts under 12 months. Do not apply this to every manager or aviation employee without matching the exact Article 7 list.
 
 Government cross-check:
-- The Ministry of Home Affairs answer published 16 November 2026 explains that the ordinary employee notice is 45 days for an indefinite-term contract and refers special occupations to Decree 145 Article 7. It expressly notes the facts supplied were insufficient to establish that the special category applied: https://baochinhphu.vn/thoi-han-bao-truoc-khi-don-phuong-cham-dut-hop-dong-lao-dong-102261113112235632.htm
-- Secondary article text for the precise special-occupation list and durations: https://vanban.org/van-ban/nghi-dinh-145-2020-nd-cp-bo-luat-lao-dong-dieu-kien-lao-dong-quan-he-lao-dong/dieu-7
+
+- The Ministry of Home Affairs answer published 16 November 2026 explains that the ordinary employee notice is 45 days for an indefinite-term contract and refers special occupations to Decree 145 Article 7. It expressly notes the facts supplied were insufficient to establish that the special category applied: <https://baochinhphu.vn/thoi-han-bao-truoc-khi-don-phuong-cham-dut-hop-dong-lao-dong-102261113112235632.htm>
+- Secondary article text for the precise special-occupation list and durations: <https://vanban.org/van-ban/nghi-dinh-145-2020-nd-cp-bo-luat-lao-dong-dieu-kien-lao-dong-quan-he-lao-dong/dieu-7>
 
 ### Workforce reduction
 
@@ -110,8 +113,9 @@ Government cross-check:
 - Decree 145 Article 66 sets pro-rated annual leave for employees working less than 12 months in a year: (annual entitlement plus seniority days, if any) / 12 × actual months worked. A partial month counts as one month where working days plus paid leave equal at least 50% of the month's normal working days.
 
 Government/Ministry of Home Affairs interpretation:
-- On 22 March 2026, the Government portal published the Ministry's answer that the Article 66(1) formula applies to all cases where an employee works less than 12 months in the year, without distinguishing the reason for the shorter period (e.g. joining or leaving): https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm
-- The 21 August 2025 Government answer explains the 50% partial-month rule under Article 66(2): https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-phep-the-nao-102250819114245382.htm
+
+- On 22 March 2026, the Government portal published the Ministry's answer that the Article 66(1) formula applies to all cases where an employee works less than 12 months in the year, without distinguishing the reason for the shorter period (e.g. joining or leaving): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm>
+- The 21 August 2025 Government answer explains the 50% partial-month rule under Article 66(2): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-phep-the-nao-102250819114245382.htm>
 
 ## Repository artifacts updated in Phase 5
 
@@ -129,21 +133,21 @@ Government/Ministry of Home Affairs interpretation:
 
 ### Official/primary sources
 
-- Government record, 18/VBHN-VPQH: https://chinhphu.vn/?classid=0&docid=217002&pageid=27160
-- Official Gazette record, 18/VBHN-VPQH: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm
-- Official Gazette PDF, 18/VBHN-VPQH: https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf
-- Ministry of Justice National Legal Database, Decree 145 full text: https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13
-- Ministry of Justice National Legal Database, Decree 145 status: https://vbpl.moj.gov.vn/bolaodong/Pages/vbpq-thuoctinh.aspx?ItemID=152668&Keyword=&dvid=318
-- Government record, Decree 145: https://vanban.chinhphu.vn/default.aspx?docid=201967&pageid=27160
-- Government explanation on special notice (16 November 2026): https://baochinhphu.vn/thoi-han-bao-truoc-khi-don-phuong-cham-dut-hop-dong-lao-dong-102261113112235632.htm
-- Government explanation on leave under 12 months (22 March 2026): https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm
-- Government explanation on partial-month annual leave (21 August 2025): https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-phep-the-nao-102250819114245382.htm
+- Government record, 18/VBHN-VPQH: <https://chinhphu.vn/?classid=0&docid=217002&pageid=27160>
+- Official Gazette record, 18/VBHN-VPQH: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm>
+- Official Gazette PDF, 18/VBHN-VPQH: <https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf>
+- Ministry of Justice National Legal Database, Decree 145 full text: <https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13>
+- Ministry of Justice National Legal Database, Decree 145 status: <https://vbpl.moj.gov.vn/bolaodong/Pages/vbpq-thuoctinh.aspx?ItemID=152668&Keyword=&dvid=318>
+- Government record, Decree 145: <https://vanban.chinhphu.vn/default.aspx?docid=201967&pageid=27160>
+- Government explanation on special notice (16 November 2026): <https://baochinhphu.vn/thoi-han-bao-truoc-khi-don-phuong-cham-dut-hop-dong-lao-dong-102261113112235632.htm>
+- Government explanation on leave under 12 months (22 March 2026): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm>
+- Government explanation on partial-month annual leave (21 August 2025): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-phep-the-nao-102250819114245382.htm>
 
 ### Independent secondary cross-checks
 
-- Vanban.org, Decree 145 Article 7 full text and special-occupation notice: https://vanban.org/van-ban/nghi-dinh-145-2020-nd-cp-bo-luat-lao-dong-dieu-kien-lao-dong-quan-he-lao-dong/dieu-7
-- LawPlayer, Decree 145 text: https://lawplayer.com/vn/act/vn-vbpl-152668
-- LexData, Decree 145 status and related amendment list (updated 28 September 2026): https://lexdata.vn/van-ban-phap-luat/nghi-dinh-145-2020-nd-cp/
+- Vanban.org, Decree 145 Article 7 full text and special-occupation notice: <https://vanban.org/van-ban/nghi-dinh-145-2020-nd-cp-bo-luat-lao-dong-dieu-kien-lao-dong-quan-he-lao-dong/dieu-7>
+- LawPlayer, Decree 145 text: <https://lawplayer.com/vn/act/vn-vbpl-152668>
+- LexData, Decree 145 status and related amendment list (updated 28 September 2026): <https://lexdata.vn/van-ban-phap-luat/nghi-dinh-145-2020-nd-cp/>
 
 ## Open verification items
 
