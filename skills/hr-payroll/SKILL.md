@@ -3,7 +3,7 @@ name: hr-payroll
 description: "Help HR operations specialists, payroll administrators, and compensation teams understand, design, and run payroll processing, compliance, and payroll-related HR operations. Use when asked to set up a payroll process, run a payroll compliance audit, design a payroll calendar, handle a payroll discrepancy, build a payroll onboarding checklist, calculate overtime and statutory deductions, design a multi-country payroll process, or any payroll administration, compliance, and operations task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # HR payroll
@@ -126,6 +126,45 @@ Focuses on:
 - advising the executive team on payroll risk and compliance exposure
 - building internal payroll capability and audit readiness across regions
 
+## Jurisdiction and period control
+
+Before calculating Vietnam payroll, record:
+
+- Payroll period and actual payment date.
+- Employee category, nationality, contract type and contract duration.
+- Work location and work-permit/exemption status where relevant.
+- Tax residency facts and the applicable tax year.
+- Each applicable contribution and deduction as a separate line item.
+
+Do not apply a current rule retroactively merely because payroll is processed today. For each period, identify the governing instrument, effective date, relevant article and any transition rule.
+
+## Vietnam statutory framework to check
+
+- Social insurance: Law No. 41/2024/QH15, effective 1 July 2025, and Decree No. 158/2025/NĐ-CP, effective 1 July 2025.
+- Unemployment insurance: Law No. 74/2025/QH15, effective 1 January 2026, plus current implementing instruments.
+- Personal income tax: Law No. 109/2025/QH15, effective 1 July 2026, plus current implementing instruments.
+- Trade-union funding: Law No. 50/2024/QH15, effective 1 July 2025, and current instruments. Verify the precise liable entity, base, rate and exceptions before calculation.
+- Foreign-worker social-insurance coverage: check Article 2 of Law No. 41/2024/QH15 and its exceptions for foreign workers. Do not infer it solely from work-permit status.
+- Health insurance and other employment-related contributions: verify their own governing law and effective version. Do not assume they share the same registration period or contribution rules as social insurance.
+
+## Vietnam registration and filing safeguards
+
+- Article 28 of Law No. 41/2024/QH15 provides a 30-day period for the social-insurance registration obligations governed by that article. Confirm the exact trigger date, responsible party and worker category from the full text.
+- This 30-day period must not be presented as a blanket deadline for health insurance, unemployment insurance or PIT. Identify and cite each separate obligation.
+- From 1 January 2026, use Law No. 74/2025/QH15 for unemployment-insurance questions and verify current implementing rules.
+- From 1 July 2026, use Law No. 109/2025/QH15 for personal-income-tax questions and verify current implementing rules. For earlier periods, use the rules applicable to the earlier tax period.
+- Do not calculate contribution rates, caps or salary bases from memory. Cite the dated primary provision and state each employer and employee component separately.
+
+## Payroll processing and calendars
+
+1. Establish input and approval cutoffs.
+2. Validate employee master data, attendance, leave, overtime, variable pay and one-off adjustments.
+3. Calculate each statutory contribution and tax item using the correct jurisdiction and period.
+4. Reconcile gross-to-net, employer liability, deductions and payment files.
+5. Obtain authorized approvals and preserve a change/audit trail.
+6. Reconcile payment confirmations and statutory filings.
+7. Review discrepancies and document corrective actions.
+
 ## Key prompts
 
 ### Payroll processing and calendars
@@ -138,7 +177,7 @@ Focuses on:
 
 ### Compliance and statutory calculations
 
-1. "Build a [payroll compliance checklist] for [running payroll in Vietnam] covering [social insurance, health insurance, unemployment insurance, and personal income tax]."
+1. "Build a [payroll compliance checklist] for [running payroll in Vietnam] covering social insurance, health insurance, unemployment insurance, personal income tax and trade-union funding, with a separate legal citation for each."
 2. "Design a [statutory deduction calculation guide] for [overtime pay] under [local labor law requirements]."
 3. "What are the most common [payroll compliance risks] during [rapid headcount growth], and how do I address them before an audit?"
 4. "Help me design a [payroll compliance audit plan] with [the right scope, sample size, and timeline] for [a year-end review]."

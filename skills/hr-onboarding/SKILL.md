@@ -3,7 +3,7 @@ name: hr-onboarding
 description: "Help HR managers with employee onboarding and offboarding. Use when asked to create an onboarding plan, design orientation programs, build a buddy system, write onboarding checklists, conduct exit interviews, manage knowledge transfer, create offboarding processes, or any employee onboarding or offboarding task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # HR onboarding and offboarding
@@ -39,8 +39,8 @@ Comprehensive onboarding and offboarding support — from designing onboarding p
 1. "What pre-boarding activities can I send new hires before their start date to build excitement and reduce first-day anxiety?"
 2. "How can I create an engaging pre-boarding communication sequence for new employees?"
 3. "What information should new hires receive before their first day to be prepared and set up for success?"
-4. "Create a pre-boarding compliance checklist for [country] covering tax registration, social insurance enrollment, and work permit verification."
-5. "What are the mandatory enrollment and registration steps for a new hire in [country], and what deadlines apply?"
+4. "Create a pre-boarding compliance checklist for [country] covering tax registration, social insurance enrollment, unemployment insurance and work permit verification."
+5. "What are the mandatory enrollment and registration steps for a new hire in [country], and what legal deadlines apply to each obligation?"
 
 ### Orientation, culture, and manager onboarding
 
@@ -84,5 +84,8 @@ Comprehensive onboarding and offboarding support — from designing onboarding p
 - Assign a buddy or mentor where appropriate to support peer connection and early integration.
 - Gather feedback at 30, 60, and 90 days to continuously improve the onboarding experience.
 - Treat offboarding as seriously as onboarding — positive exits can create alumni advocates and protect the employer brand.
-- For Vietnam, do not apply one universal 30-day deadline to social insurance, health insurance, unemployment insurance, and personal income tax registration. Verify each obligation separately against the law and implementing instrument in force on the employment and filing dates, including worker-category exceptions. Record the source provision and deadline in the checklist; mark it unverified where primary sources have not been checked.
-- For employee personal data in Vietnam, use Law No. 91/2025/QH15 and current implementing instruments from 1 January 2026; apply the express transition rules for qualifying pre-effective-date processing rather than treating Decree No. 13/2023/ND-CP as the sole current framework.
+- For Vietnam, Law No. 41/2024/QH15, Article 28 sets a 30-day registration period for the social-insurance registration obligations in that article. Verify its starting event and worker category. Do not extend this period to health insurance, unemployment insurance or PIT without separate primary-source support.
+- For Vietnam unemployment insurance, apply Law No. 74/2025/QH15 from 1 January 2026 and check its current implementing instruments.
+- For Vietnam personal income tax, apply Law No. 109/2025/QH15 from 1 July 2026 and check its implementing instruments. For earlier tax periods, identify the former rules and transition provisions.
+- For employee personal data in Vietnam, use Law No. 91/2025/QH15 and Decree No. 356/2025/NĐ-CP from 1 January 2026; apply the limited transition rules for qualifying pre-effective-date processing.
+- For foreign-worker onboarding actions from 5 December 2026, use Decree No. 393/2026/NĐ-CP, not the replaced Decree No. 219/2025/NĐ-CP. Check transition rules for applications and permits from before that date.
