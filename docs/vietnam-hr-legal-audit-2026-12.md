@@ -6,7 +6,7 @@ This review is a focused, primary-source-led audit of Vietnam-specific claims fo
 
 ## Verified primary source
 
-**Law No. 91/2025/QH15 — Personal Data Protection Law**
+### Law No. 91/2025/QH15 — Personal Data Protection Law
 
 - Issuer: National Assembly of Viet Nam.
 - Issued: 26 June 2025.
@@ -32,6 +32,7 @@ Article 39 does **not** say that every Decree 13 obligation or every existing HR
 The old version listed Decree 13/2023/ND-CP as the applicable data-protection framework without explaining the new law's commencement or transition.
 
 Updated to version 1.0.3:
+
 - Add Law 91/2025/QH15 (effective 1 January 2026) and identify Decree 356/2025/ND-CP as an implementing instrument to check where applicable.
 - Add an HR data lifecycle checklist covering purpose, data roles, rights, sensitive data, processors, retention, security, incidents, and cross-border transfers.
 - Explain Article 39's limited transition provisions without claiming blanket grandfathering.
@@ -43,6 +44,7 @@ Updated to version 1.0.3:
 The old version asserted that Vietnam social-insurance enrollment and PIT registration universally had to be completed within 30 days of hire.
 
 Updated to version 1.0.2:
+
 - Remove the unsupported universal deadline.
 - Require the agent to verify each SI/HI/UI/PIT obligation separately by worker category, filing date, and implementing instrument.
 - Add a reference to the personal-data framework effective 1 January 2026.
