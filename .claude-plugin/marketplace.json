@@ -1,0 +1,12 @@
+{
+  "name": "hrm-skills",
+  "owner": {
+    "name": "tuanductran",
+    "url": "https://github.com/tuanductran"
+  },
+  "metadata": {
+    "description": "Markdown-first Agent Skills for Human Resource Management, organized around reusable capabilities, workflows, and tasks.",
+    "version": "0.1.0"
+  },
+  "plugins": []
+}
