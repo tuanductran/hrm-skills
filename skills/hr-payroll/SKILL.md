@@ -129,6 +129,7 @@ Focuses on:
 ## Jurisdiction and period control
 
 Before calculating Vietnam payroll, record:
+
 - Payroll period and actual payment date.
 - Employee category, nationality, contract type and contract duration.
 - Work location and work-permit/exemption status where relevant.
