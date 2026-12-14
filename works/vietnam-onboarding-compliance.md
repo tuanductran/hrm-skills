@@ -48,7 +48,7 @@ Collect only the minimum personal and sensitive data necessary. Restrict access 
 - Personal income tax: use Law No. 109/2025/QH15 as amended by Law No. 09/2026/QH16, plus Decree No. 253/2026/NĐ-CP and Circular No. 87/2026/TT-BTC (both effective 1 July 2026). Check residency, income category and the stated 2026 tax-year transition for resident salary/wage income; do not apply it automatically to non-residents.
 - Personal data: use Law No. 91/2025/QH15 and Decree No. 356/2025/NĐ-CP from 1 January 2026, with Article 39 transition rules applied only to qualifying legacy processing.
 - Foreign workers: use Decree No. 393/2026/NĐ-CP for actions from 5 December 2026. Apply Article 35 to pre-effective permits and applications: existing permits continue to expiry; applications filed before that date continue under Decree 219; new action after expiry generally uses Decree 393 subject to Article 35 exceptions.
-- Labor discipline: check Article 122 of the Labor Code and Article 70 of Decree No. 145/2020/NĐ-CP (including later amendments) for the five-working-day advance-notice procedure.
+- Labor discipline: use the [Vietnam labor-discipline checklist](../tasks/vietnam-labor-discipline-checklist.md). Apply Labor Code Articles 117–128 and Decree 145 Article 70; ensure mandatory participants receive the detailed hearing notice at least 5 working days before the meeting. Verify internal-rule validity, each provision's current status and competent authority before action.
 - Trade-union funding: consolidated text 90/VBHN-VPQH (22 August 2025), Article 29(1)(b), specifies 2% of the wage fund used as the compulsory-SI contribution base for the listed liable employer categories; Article 30 provides possible exemption/reduction/suspension in qualifying cases. Verify eligibility and implementing procedures before posting an amount.
 - Occupational accident and disease fund: Decree No. 424/2026/NĐ-CP takes effect 1 February 2027. Its Article 3 sets the employer rate at 0.3% of the compulsory-SI wage fund for 1 February–31 December 2027, then 0.5% from 1 January 2028, with a narrowly defined temporary 0% relief for certain qualifying 1–10 employee new/converted enterprises. Do not treat this as an exemption from other insurance funds.
 
@@ -129,3 +129,15 @@ Decree 188/2025/NĐ-CP sets the ordinary HI rate at 4.5% of the relevant monthly
 ### Social Insurance Law amendment watch
 
 Law 53/2026/QH16 is scheduled to take effect 1 March 2027. Article 2(2) transition references the Social Insurance Law as amended by Laws 73/2025, 84/2025, 113/2025 and 142/2025 for qualifying unresolved dossiers. The law text was obtained from a third-party legal repository and cross-checked with Government reporting; official standalone legal record resolution remains an open issue.
+
+
+## Phase 5 — employee-relations and working-condition controls
+
+Use the Vietnam-specific procedures for actions that go beyond onboarding:
+
+- [Vietnam labor-discipline checklist](../tasks/vietnam-labor-discipline-checklist.md) — valid internal labor regulations, evidence, limitation periods, protected periods, hearing notice and decision.
+- [Vietnam employment-termination checklist](../tasks/vietnam-employment-termination-checklist.md) — termination route, grounds, notice, workforce reduction, settlement, leave and allowances.
+- [Vietnam working-time and leave audit](../tasks/vietnam-working-time-leave-audit.md) — working hours, overtime, rest, holidays and annual leave.
+- [Vietnam labor-relations compliance workflow](vietnam-labor-relations-compliance.md) — end-to-end governance and escalation.
+
+The current consolidated Labor Code reference and evidence limitations are recorded in [Phase 5 legal audit](../docs/vietnam-hr-legal-audit-phase-5.md). These are operational frameworks, not case-specific legal opinions.
