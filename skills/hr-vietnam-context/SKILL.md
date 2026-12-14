@@ -190,7 +190,6 @@ Official primary references:
 
 - For legal questions, show the as-of date and cite the exact primary-source provision. If primary-source verification is incomplete, mark the answer "chưa xác minh đầy đủ" and do not present it as settled legal advice.
 
-
 ## Phase 3 legal currency update — 14 December 2026
 
 ### Trade-union funding
