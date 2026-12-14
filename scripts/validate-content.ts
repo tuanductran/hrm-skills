@@ -40,20 +40,62 @@ function parseFrontmatter(file: string, content: string): Record<string, unknown
     add(file, "Missing YAML frontmatter closing delimiter.");
     return null;
   }
+
   const source = content.slice(4, closing);
-  const document = parseDocument(source, { uniqueKeys: true });
-  if (document.errors.length > 0) {
-    for (const error of document.errors) add(file, `Invalid YAML frontmatter: ${error.message}`);
-    return null;
+  const result: Record<string, unknown> = {};
+  let currentSection: string | null = null;
+
+  for (const [index, line] of source.split("\n").entries()) {
+    if (!line.trim() || line.trimStart().startsWith("#")) continue;
+
+    const nested = line.match(/^  ([A-Za-z0-9_-]+):\s*(.*)$/);
+    if (nested && currentSection) {
+      const section = result[currentSection];
+      if (section === null || typeof section !== "object" || Array.isArray(section)) {
+        add(file, \`Frontmatter line \${index + 1}: nested value must belong to a mapping.\`);
+        continue;
+      }
+      (section as Record<string, unknown>)[nested[1]!] = parseScalar(nested[2] ?? "");
+      continue;
+    }
+
+    const field = line.match(/^([A-Za-z0-9_-]+):(?:\s+(.*))?$/);
+    if (!field) {
+      add(file, \`Unsupported frontmatter syntax on line \${index + 1}; expected a top-level scalar or one-level mapping.\`);
+      currentSection = null;
+      continue;
+    }
+
+    const key = field[1]!;
+    if (Object.hasOwn(result, key)) {
+      add(file, \`Duplicate frontmatter key: \${key}\`);
+      currentSection = null;
+      continue;
+    }
+
+    const raw = field[2] ?? "";
+    if (raw.trim() === "") {
+      result[key] = {};
+      currentSection = key;
+    } else {
+      result[key] = parseScalar(raw);
+      currentSection = null;
+    }
   }
-  const value: unknown = document.toJS();
-  if (value === null || typeof value !== "object" || Array.isArray(value)) {
-    add(file, "Frontmatter must be a YAML mapping.");
-    return null;
-  }
-  return value as Record<string, unknown>;
+
+  return result;
 }
 
+function parseScalar(raw: string): unknown {
+  const value = raw.trim();
+  if ((value.startsWith('"') && value.endsWith('"')) || (value.startsWith("'") && value.endsWith("'"))) {
+    return value.slice(1, -1);
+  }
+  if (value === "true") return true;
+  if (value === "false") return false;
+  if (value === "null" || value === "~") return null;
+  return value;
+}
 function hasText(value: unknown): value is string {
   return typeof value === "string" && value.trim().length > 0;
 }
