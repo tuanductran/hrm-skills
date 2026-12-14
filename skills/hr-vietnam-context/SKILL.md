@@ -39,6 +39,7 @@ For HR data such as CVs, identity documents, contact details, payroll, bank deta
 7. Do not describe Decree No. 13/2023/ND-CP as the sole current general framework after 1 January 2026. Cite it where relevant to historical processing or the express transition provisions, and check Law No. 91/2025/QH15 and current implementing instruments for present obligations.
 
 Official primary reference:
+
 - [Law No. 91/2025/QH15 — Personal Data Protection Law](https://vanban.chinhphu.vn/?pageid=27160&docid=214590&classid=1) (issued 26 June 2025; effective 1 January 2026; see especially Articles 1–8, 21–23, 33, 37–39 as relevant to the question).
 
 ## Supported tasks
