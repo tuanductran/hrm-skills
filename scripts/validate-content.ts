@@ -126,6 +126,7 @@ async function main(): Promise<void> {
     const content = await readFile(file, "utf8");
     for (const target of extractMarkdownTargets(content)) {
       if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(target)) continue;
+      if (target.startsWith("#")) continue;
       const local = target.startsWith("/") ? resolve(root, target.slice(1)) : resolveLocalTarget(file, target);
       const candidates = [local, `${local}.md`, `${local}.mdx`, join(local, "README.md"), join(local, "SKILL.md")];
       let found = false;
