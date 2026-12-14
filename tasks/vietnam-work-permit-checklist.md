@@ -28,7 +28,15 @@ Collect only the minimum personal and sensitive information necessary. Store pas
 4. Identify whether the person needs a work permit or a formal confirmation of exemption. Cite the exact current article.
 5. Confirm the competent provincial authority based on the employer's registered presence and actual work arrangement, including any delegated authority.
 6. Build the application checklist from the current decree, including document validity, translation, certification/legalization and the exceptions to legalization.
-7. Route exemption cases through Articles 8–18 and work-permit cases through Articles 19–30 of Decree 393. Confirm whether an exemption case requires a formal exemption certificate; exemption from a permit is not necessarily the same as having no notification or confirmation duty. For the filing window, secondary article-level commentary attributes a 10-to-60-working-day-before-start window and a 10-working-day decision period for complete permit dossiers to Article 23. Treat those figures as provisional until Article 23 is checked directly in the signed PDF for the exact case. Do not reuse older 15-day or 60–90-day timeframes. Verify extension, reissuance, revocation, employer reporting and transition under the signed articles.
+7. Route exemption cases through Articles 8–18 and work-permit cases through Articles 19–30 of Decree 393. Confirm whether an exemption case requires a formal exemption certificate; exemption from a permit is not necessarily the same as having no notification or confirmation duty. Apply the verified periods below, distinguishing calendar days from working days:
+   - Exemption-certificate application, Article 10: file 10–60 days before expected work start; complete dossier decision within 5 working days; refusal notice within 3 working days.
+   - Exemption-certificate extension, Article 17: file 10 working days to 90 days before expiry; complete dossier decision within 5 working days; extension once, up to 2 years.
+   - Exemption-certificate re-grant, Article 14: complete dossier decision within 3 working days.
+   - Work-permit application, Article 23: file 10–60 days before expected work start (calendar days); complete dossier decision within 10 working days; refusal notice within 3 working days.
+   - Work-permit re-grant, Article 26: complete dossier decision within 3 working days.
+   - Work-permit extension, Article 29: file 10–90 days before expiry; complete dossier decision within 5 working days; extension once, maximum 2 years under Article 30.
+   - Certain regular workplace changes require notification at least 3 working days beforehand under Articles 10 and 23.
+   Do not convert “days” into “working days”. Verify the exact trigger and the case category from the signed provision.
 8. If an application was filed before 5 December 2026 or a permit was issued under the former decree, assess the express transition clause before changing, replacing or re-filing documents.
 9. Coordinate employment contract, payroll, social/health/unemployment insurance and PIT as separate workstreams. Do not infer that work-permit status automatically determines contribution obligations.
 10. Record unresolved interpretations and escalate them to qualified Vietnamese counsel before the employee starts work.
@@ -74,4 +82,16 @@ Secondary source [LuatVietnam, 22 October 2026](https://english.luatvietnam.vn/l
 - Article 22: a permit validity period not exceeding two years.
 - Article 30: extension not exceeding two years.
 
-**Verification boundary:** The Article 23/22/30 numerical provisions were not fully extracted from the corresponding pages of the signed PDF during this phase. Keep these as source-discovered provisional checks, not as certified statutory instructions; a future article-level primary-source review must verify the precise trigger, calculation of working days, extension eligibility and transition for pending cases. The controlling primary documents are the [Government record](https://chinhphu.vn/?pageid=27160&docid=220059&classid=0) and [signed PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/393_2026_nd-cp_20102026-signed.signed.pdf).
+**Verification:** The article-level English text of the signed Decree 393 PDF was read via a mirrored copy and cross-checked against the Government record and independent legal commentary. The numeric windows in this checklist now distinguish calendar days from working days. For a live case, confirm the Vietnamese signed text, filing trigger and any provincial delegated procedure. Primary documents: [Government legal record](https://vanban.chinhphu.vn/?docid=220059&pageid=27160) and [signed PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/393_2026_nd-cp_20102026-signed.signed.pdf).
+
+
+## Article 35 transition checklist
+
+Before selecting a filing route, obtain the date the original dossier was accepted and the issue/expiry date of any permit or exemption certificate.
+
+- A permit or exemption certificate granted, re-granted or extended under Decree 219/2025/NĐ-CP continues until its expiry; do not replace it solely because Decree 393 took effect.
+- An application for grant, re-grant or extension accepted before 5 December 2026 continues to be processed under Decree 219/2025/NĐ-CP.
+- When an old document expires, subsequent new/re-grant/extension procedures generally follow Decree 393, subject to the specific Article 35 cases.
+- Check Article 35's special treatment for certain intra-corporate transferred technical workers, still-effective provincial delegations, and extension applications filed under Resolution 24/2026/NQ-CP before the new decree took effect.
+
+Record the evidence supporting the applicable transition route in the case file. Do not assume the new decree applies retroactively or that every old permit must be reissued.
