@@ -8,44 +8,57 @@ source_skill: ../skills/hr-vietnam-context/SKILL.md
 
 ## Objective
 
-Track work authorization, onboarding, tax and insurance dependencies with current-law verification.
+Track work authorization, onboarding, tax and insurance dependencies against the law effective on the relevant action date.
 
 ## Inputs
 
-- Business or employee context and the decision to support.
-- Relevant records, policies, role expectations or data sources.
-- Decision owner, affected stakeholders and deadline.
+- Employer legal name, registered office, actual work location and hiring entity.
+- Employee nationality, passport validity, proposed job title, duties, work form and expected work dates.
+- Education, professional qualification, relevant experience, health certificate and criminal-record evidence, as applicable.
+- Existing work permit or exemption confirmation, application receipt and dates if a process is already underway.
+- Decision owner, intended start date and internal review deadline.
+
+Collect only the minimum personal and sensitive information necessary. Store passport, health and criminal-record data with restricted access.
 
 ## Instructions
 
-1. Clarify the question and the decision this task must enable.
-2. Gather only the minimum necessary personal or sensitive data.
-3. Apply the relevant HRM skill and distinguish evidence from assumptions.
-4. Produce the requested artifact with owners, dates and review criteria.
-5. Record risks, unresolved questions and the next follow-up point.
+1. Establish the intended work-start date and determine which decree applies. For actions from 5 December 2026, start with Decree No. 393/2026/NĐ-CP; for earlier actions, check Decree No. 219/2025/NĐ-CP and its transition rules.
+2. Classify the work form and job position under the current decree. Do not assume a short-term activity is exempt; assess whether it involves employment, remuneration or one of the specifically listed exemption cases.
+3. Verify the proposed classification as manager, executive, expert or technical worker against the current criteria and supporting evidence.
+4. Identify whether the person needs a work permit or a formal confirmation of exemption. Cite the exact current article.
+5. Confirm the competent provincial authority based on the employer's registered presence and actual work arrangement, including any delegated authority.
+6. Build the application checklist from the current decree, including document validity, translation, certification/legalization and the exceptions to legalization.
+7. Verify filing windows, processing periods, forms, renewals, reissuance, revocation and reporting duties from the exact current articles.
+8. If an application was filed before 5 December 2026 or a permit was issued under the former decree, assess the express transition clause before changing, replacing or re-filing documents.
+9. Coordinate employment contract, payroll, social/health/unemployment insurance and PIT as separate workstreams. Do not infer that work-permit status automatically determines contribution obligations.
+10. Record unresolved interpretations and escalate them to qualified Vietnamese counsel before the employee starts work.
+
+## Output
+
+Provide a case-specific checklist with:
+- legal basis and the as-of date for each item;
+- permit or exemption route and role classification;
+- evidence/document list and responsibility owner;
+- filing and decision deadlines supported by the current article;
+- transition assessment where relevant;
+- separate payroll and data-protection onboarding gates;
+- unresolved issues and approval owner.
 
 ## Completion criteria
 
-- The output is usable by the named decision owner.
-- Criteria and calculations are explicit enough to be reviewed.
-- Privacy, fairness, legal and employee-impact checks are documented where relevant.
-- The next action and accountable owner are clear.
+- The permit/exemption conclusion is tied to the worker's facts and the current governing decree.
+- Each statutory time limit has an article/clause citation and a clear trigger date.
+- No old deadline or requirement is reused without checking the current instrument.
+- Personal-data handling and document access are recorded.
+- The employer has a documented decision before work begins.
 
 ## Source adaptation
 
-Use the linked HRM skill as the guidance source. The original prompt path is intentionally omitted.
+Use `hr-vietnam-context` as the guidance source. Treat it as a research and execution framework, not as a substitute for primary law.
 
-Use the linked HRM skill as guidance, not as a script; tailor the task to the organization's jurisdiction, policy and operating context.
+## Prompt starters from the source
 
-### Prompt starters from the source
-
-## Vietnam HR compliance prompts
-
-Use these prompts when navigating Vietnam Labor Code regulations, managing mandatory social insurance, drafting employment contracts, and handling workplace compliance.
-
-- "Draft an employment contract checklist verifying mandatory clauses under the Vietnam Labor Code, including probation limits, job descriptions, and working hours."
-- "Create a Vietnam statutory social, health, and unemployment insurance calculation guide outlining employer versus employee contribution ratios."
-- "Write an employee onboarding compliance workflow for foreign workers in Vietnam detailing work permit application steps, TRC rules, and document legalization."
-- "Draft an internal labor regulations template compliant with Vietnam Ministry of Labor regulations covering working conditions, discipline, and leave policies."
-- "Create a Vietnam lunar new year bonus policy guide explaining statutory Tet bonus traditions, tax implications, and payout timelines."
-- "Draft a mutual employment termination agreement template under Vietnam Labor Code requirements covering severance allowance calculations and release terms."
+- "Prepare a foreign-worker permit or exemption checklist under Decree 393/2026/NĐ-CP for an employee who will work in [province] from [date]."
+- "Assess whether this application filed before 5 December 2026 is handled under Decree 219/2025/NĐ-CP or the transition rules in Decree 393/2026/NĐ-CP."
+- "Check the current manager, executive, expert or technical-worker criteria and map each requirement to the employee's evidence."
+- "Build an expatriate onboarding checklist covering work authorization, residence, payroll, tax, insurance and employee data."
