@@ -275,10 +275,10 @@ Use [18/VBHN-VPQH dated 12 February 2026](https://chinhphu.vn/?classid=0&docid=2
 
 ### Phase 5 work products
 
-- [Vietnam labor-discipline checklist](../tasks/vietnam-labor-discipline-checklist.md)
-- [Vietnam employment-termination checklist](../tasks/vietnam-employment-termination-checklist.md)
-- [Vietnam working-time and leave audit](../tasks/vietnam-working-time-leave-audit.md)
-- [Vietnam labor-relations compliance workflow](../works/vietnam-labor-relations-compliance.md)
+- [Vietnam labor-discipline checklist](../../tasks/vietnam-labor-discipline-checklist.md)
+- [Vietnam employment-termination checklist](../../tasks/vietnam-employment-termination-checklist.md)
+- [Vietnam working-time and leave audit](../../tasks/vietnam-working-time-leave-audit.md)
+- [Vietnam labor-relations compliance workflow](../../works/vietnam-labor-relations-compliance.md)
 - [Phase 5 legal audit](../../docs/vietnam-hr-legal-audit-phase-5.md)
 
 ## Phase 4 statutory change watch — 14 December 2026
