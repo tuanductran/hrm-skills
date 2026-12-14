@@ -40,10 +40,10 @@ Determine whether a proposed disciplinary response is legally available and whet
 
 - Labor Code No. 45/2019/QH14, consolidated by 18/VBHN-VPQH (12 February 2026): Articles 18(3), 117–128.
 - Decree No. 145/2020/NĐ-CP: Articles 69–70, subject to current partial-effect status.
-- Government consolidated-text record: https://chinhphu.vn/?classid=0&docid=217002&pageid=27160
-- Official Gazette consolidated text: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm
-- Ministry of Justice National Legal Database, Decree 145 full text: https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13
-- Ministry of Justice National Legal Database, Decree 145 status: https://vbpl.moj.gov.vn/bolaodong/Pages/vbpq-thuoctinh.aspx?ItemID=152668&Keyword=&dvid=318
+- Government consolidated-text record: <https://chinhphu.vn/?classid=0&docid=217002&pageid=27160>
+- Official Gazette consolidated text: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm>
+- Ministry of Justice National Legal Database, Decree 145 full text: <https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13>
+- Ministry of Justice National Legal Database, Decree 145 status: <https://vbpl.moj.gov.vn/bolaodong/Pages/vbpq-thuoctinh.aspx?ItemID=152668&Keyword=&dvid=318>
 
 ## Completion criteria
 
