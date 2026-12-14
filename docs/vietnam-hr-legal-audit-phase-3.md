@@ -20,7 +20,7 @@
 
 **Primary source read:** [90/VBHN-VPQH consolidated text, 22 August 2025](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/90-vbhn-vpqh.pdf).
 
-The consolidated instrument includes amendments made by Law No. 97/2025/QH15 effective 1 July 2025. Article 29(1)(b) states that trade-union funding is paid at **2% of the wage fund used as the basis for compulsory social-insurance contributions** by the employer categories specified in the clause, including enterprises, public service units not receiving 100% of their funding from the state budget, cooperatives, cooperative unions and other covered labor-using organizations.
+The consolidated instrument/ includes amendments made by Law No. 97/2025/QH15 effective 1 July 2025. Article 29(1)(b) states that trade-union funding is paid at **2% of the wage fund used as the basis for compulsory social-insurance contributions** by the employer categories specified in the clause, including enterprises, public service units not receiving 100% of their funding from the state budget, cooperatives, cooperative unions and other covered labor-using organizations.
 
 Article 29(2) delegates the method, timing and handling of non-payment/late payment to Government rules. Article 30 states potential relief:
 
