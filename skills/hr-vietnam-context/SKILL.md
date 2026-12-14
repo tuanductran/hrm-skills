@@ -84,7 +84,6 @@ Do not convert a period expressed as “days” into “working days”, or vice
 - A new extension/re-grant after an existing document expires is generally subject to Decree 393, subject to the Article 35 exceptions (including specified intra-corporate technical-worker and previously delegated-authority cases).
 - Do not require automatic replacement or re-filing merely because Decree 393 took effect.
 
-
 - Check whether the individual falls within a work-permit-required category or an exemption/confirmation category under the new decree and the Labor Code.
 
 - Determine the correct work form, role category, employer, province/competent authority, proposed work period, and any international treaty or special-case rule.
@@ -237,7 +236,6 @@ Decree No. 393/2026/NĐ-CP has five chapters and 37 articles: Articles 8–18 de
 
 This phase did not complete primary-text verification of the full current SI/HI/UI rate and salary-base matrix for every worker category. Some secondary sources disagree in their breakdowns, and UI under Law No. 74/2025/QH15 allows rates up to 1% for employees and employers, with the actual rate governed by implementing rules. Keep hard-coded rate/cap tables out of the skill until the applicable current provisions for nationality, worker category, salary component and payroll period are checked. The 30-day period in Article 28 of Law 41/2024/QH15 remains specific to the SI registration obligation governed by that article; it is not a universal HI/UI/PIT deadline.
 
-
 ## Phase 4 statutory change watch — 14 December 2026
 
 ### Occupational accident and disease fund from 1 February 2027
@@ -256,4 +254,3 @@ Primary references: [Government legal record for Decree 424/2026/NĐ-CP](https:/
 ### 2027 SI amendment and contribution-period control
 
 Law No. 53/2026/QH16 takes effect on 1 March 2027. Its Article 2(2) refers to the Social Insurance Law as amended by Laws No. 73/2025/QH15, 84/2025/QH15, 113/2025/QH15 and 142/2025/QH15 for the specified unresolved benefit dossiers. This corrects the narrower amendment list used in phase 3. The signed law text was found in a third-party legal repository and cross-checked against Government policy reporting; an unambiguous standalone official legal-record URL was not resolved. Treat this as a dated legal watch item and confirm official promulgation metadata before case-specific reliance.
-
