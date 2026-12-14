@@ -1,4 +1,5 @@
 # Vietnam HR legal currency audit — phase 2
+
 **Research date:** 14 December 2026
 
 ## Executive scope
