@@ -84,7 +84,6 @@ Secondary source [LuatVietnam, 22 October 2026](https://english.luatvietnam.vn/l
 
 **Verification:** The article-level English text of the signed Decree 393 PDF was read via a mirrored copy and cross-checked against the Government record and independent legal commentary. The numeric windows in this checklist now distinguish calendar days from working days. For a live case, confirm the Vietnamese signed text, filing trigger and any provincial delegated procedure. Primary documents: [Government legal record](https://vanban.chinhphu.vn/?docid=220059&pageid=27160) and [signed PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/393_2026_nd-cp_20102026-signed.signed.pdf).
 
-
 ## Article 35 transition checklist
 
 Before selecting a filing route, obtain the date the original dossier was accepted and the issue/expiry date of any permit or exemption certificate.
