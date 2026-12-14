@@ -87,11 +87,13 @@ Official primary references:
 
 ## Key prompts
 
+
 ### Employment contracts and probation
 - "Compare definite-term and indefinite-term contracts under the Vietnamese Labor Code, including current renewal limits."
 - "What are the statutory probation duration caps and minimum salary rules for this role?"
 - "Draft a Vietnam employment contract checklist for a [role] with [employment type] and [salary] VND."
 - "What notice period applies to this termination scenario and contract type?"
+
 
 ### Insurance, payroll, and leave
 - "Create a new-hire checklist for mandatory social, health, unemployment insurance and PIT registration, separately citing each deadline and current legal instrument."
@@ -99,20 +101,24 @@ Official primary references:
 - "List statutory leave entitlements and cite the provisions currently in force for [date]."
 - "Calculate maternity/paternity, sickness, severance or job-loss entitlements from these facts."
 
+
 ### Discipline and termination
 - "Build a labor-discipline procedure checklist and verify every notice, meeting, participant and record requirement against the current Labor Code and implementing decree."
 - "Assess whether these facts support unilateral termination under the current law, including notice and required documentation."
 - "Compare mutual separation, unilateral termination and contract expiry, with current notice and payment obligations."
+
 
 ### Foreign workers
 - "Apply Decree 393/2026/NĐ-CP to this foreign-worker case and identify permit/exemption route, evidence, deadline and competent authority."
 - "Check whether a work-permit application filed before 5 December 2026 remains under the former decree's transition rules."
 - "Create an expatriate onboarding checklist covering work authorization, residence, payroll, tax, insurance and employee-data handling."
 
+
 ### Employee data protection
 - "Map the HR data lifecycle for recruitment, employment, payroll, performance and offboarding under Law 91/2025/QH15 and applicable implementing instruments."
 - "Assess whether the company may continue a pre-2026 HR-data processing activity under Article 39 transition rules, based on the consent/agreement and filing history."
 - "Create an employee privacy notice and data-subject request workflow, identifying assumptions requiring Vietnamese legal review."
+
 
 ### Trade union and workplace practice
 - "Verify the employer's current trade-union fee obligations and calculation base under Law 50/2024/QH15 and applicable implementing instruments."
