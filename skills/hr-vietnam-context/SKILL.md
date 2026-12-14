@@ -1,84 +1,103 @@
 ---
 name: hr-vietnam-context
-description: "Vietnam-specific HR guidance covering Labor Code 2019 compliance, Social Insurance (SI/HI/UI) enrollment, PIT registration, work permit and visa management for foreign employees, 2% trade union contributions, and Vietnamese workplace culture. Use when setting up employment contracts, handling labor discipline or termination, calculating statutory leave and severance, or managing teams in Vietnam."
+description: "Vietnam-specific HR guidance covering Labor Code 2019, social insurance, health insurance, unemployment insurance, PIT, foreign-worker management, trade-union obligations, and workplace practices. Use for Vietnam employment contracts, onboarding, discipline, termination, statutory benefits, payroll compliance, and employee data handling. Verify current effective legislation and local implementing instruments before giving legal conclusions."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # HR Vietnam context
 
-Guidance on Vietnam employment law, statutory social insurance, work permit regulations, and cultural practices for managing workforces in Vietnam. Use alongside core HR skills to adapt corporate policies to Vietnamese labor regulations and local norms.
+Vietnam-specific HR guidance for employment relationships, statutory insurance, payroll, foreign-worker administration, employee data, and workplace practices. Use alongside core HR skills. Treat this skill as an operational research starting point, not a substitute for checking the current consolidated legal text and implementing instruments.
+
+## Legal currency and source hierarchy
+
+- Determine the date the HR action will occur and check the law in force on that date.
+- Prefer primary Vietnamese legal sources: the National Assembly, Government, Ministry of Home Affairs, Ministry of Finance, Ministry of Public Security, Vietnam Social Security, and official legal-document database at [vanban.chinhphu.vn](https://vanban.chinhphu.vn/).
+- Record the instrument number, issuing authority, issue date, effective date, relevant article/clause, and any replacement or transitional provision.
+- Distinguish enacted law from draft bills, explanatory news, professional commentary, and internal company policy.
+- Do not rely on a remembered deadline, contribution rate, salary cap, form, or procedural step without checking the version effective on the relevant date.
+- Where sources conflict or an implementing instrument is unclear, state the uncertainty and escalate for Vietnamese legal review rather than inventing a rule.
+
+## Core legal framework to check
+
+- Labor Code: Law No. 45/2019/QH14 and current implementing instruments.
+- Social Insurance: Law No. 41/2024/QH15 and current implementing instruments, including applicable decrees and circulars.
+- Personal data: Law No. 91/2025/QH15, effective 1 January 2026, and its implementing instruments, including Decree No. 356/2025/ND-CP where applicable.
+- Employment, unemployment insurance, health insurance, tax, trade-union, work-permit and immigration instruments applicable to the particular question. Confirm current laws and decrees rather than assuming the list above is exhaustive.
+
+## Employee personal-data handling
+
+For HR data such as CVs, identity documents, contact details, payroll, bank details, attendance, performance records, health information, biometrics, and disciplinary records:
+
+1. Identify the organization’s role in deciding the purposes and means of processing and the roles of any processors or other recipients.
+2. Document the specific, clear purpose and limit collection, access, use, disclosure, retention, and transfer to what is permitted and necessary.
+3. Explain applicable data-subject rights and provide a process for receiving and responding to requests.
+4. Review legal basis, notice/consent requirements, sensitive-data safeguards, security controls, processor contracts, retention/deletion, incident handling, and cross-border transfers against the law and implementing rules currently in force.
+5. Do not assume employee consent is automatically valid merely because it appears in an employment contract or onboarding form; assess the applicable legal requirements and the actual processing context.
+6. For processing already underway before 1 January 2026, apply the transition rules in Article 39 of Law No. 91/2025/QH15 where their conditions are met. In particular, pre-effective-date processing based on prior data-subject consent or agreement under Decree No. 13/2023/ND-CP may continue without obtaining consent or agreement again; impact-assessment dossiers received by the competent authority before the effective date may continue to be used, with subsequent updates governed by the new law. Do not generalize these transition provisions to all processing activities or all obligations.
+7. Do not describe Decree No. 13/2023/ND-CP as the sole current general framework after 1 January 2026. Cite it where relevant to historical processing or the express transition provisions, and check Law No. 91/2025/QH15 and current implementing instruments for present obligations.
+
+Official primary reference:
+- [Law No. 91/2025/QH15 — Personal Data Protection Law](https://vanban.chinhphu.vn/?pageid=27160&docid=214590&classid=1) (issued 26 June 2025; effective 1 January 2026; see especially Articles 1–8, 21–23, 33, 37–39 as relevant to the question).
 
 ## Supported tasks
 
-- Applying the Vietnam Labor Code (Law No. 45/2019/QH14) to local employment relationships
-- Managing Social Insurance (SI), Health Insurance (HI), and Unemployment Insurance (UI) enrollment and reporting
-- Handling personal income tax (PIT) registration, tax code issuing, and payroll tax compliance
-- Securing work permits, work permit exemptions, and Temporary Residence Cards (TRC) for foreign employees
-- Drafting definite-term and indefinite-term employment contracts under Vietnamese law
-- Executing statutory disciplinary procedures, performance termination, and severance pay calculations
-- Managing mandatory trade union fee contributions (2%) and worker representative council engagement
-- Administering statutory leave entitlements, including annual leave accrual, maternity/paternity leave, and Tet holidays
-- Adapting performance reviews and management communication for Vietnamese workplace culture
-- Complying with Vietnam data protection regulations (Decree 13/2023/ND-CP) and cybersecurity requirements
+- Explain employment-contract types, execution requirements, probation, and contract changes under the Labor Code.
+- Prepare onboarding and offboarding checklists covering required employment records and applicable insurance/tax registration.
+- Explain statutory insurance coverage, contribution rates, wage bases, ceilings, reporting, and payment processes after checking current official rules.
+- Calculate statutory leave, maternity/paternity entitlements, severance, and job-loss allowances using the applicable law and verified inputs.
+- Prepare a labor-discipline or termination process checklist with the exact current legal grounds, notice, participant, meeting, record, and decision requirements verified from primary sources.
+- Review employee-data collection, access, retention, vendor processing, and cross-border transfers against the current personal-data framework.
+- Outline work-permit and exemption processes for foreign workers using the current decree, implementing circulars, and official authority guidance.
+- Explain trade-union organization and employer contribution obligations using the current law and applicable guidance.
+- Adapt HR communications and management practices to Vietnamese workplace context without treating cultural generalizations as legal requirements.
 
 ## Key prompts
 
-### Vietnam Labor Code fundamentals
+### Employment contracts and probation
 
-- "Explain the differences between definite-term and indefinite-term contracts under Vietnam's Labor Code, including maximum renewal limits."
-- "What are the statutory probation duration caps and minimum salary rules under the Vietnam Labor Code?"
-- "Draft a Vietnam-compliant employment contract for a [full-time / part-time] [role title] with a monthly salary of [amount] VND."
-- "Calculate severance pay (trợ cấp thôi việc) and job loss allowance (trợ cấp mất việc làm) obligations under the Vietnam Labor Code."
-- "What notice periods are required for employee resignation and employer-initiated termination based on contract type in Vietnam?"
+- "Compare definite-term and indefinite-term contracts under the Vietnamese Labor Code, including current renewal limits."
+- "What are the statutory probation duration caps and minimum salary rules for this role?"
+- "Draft a Vietnam employment contract checklist for a [role] with [employment type] and [salary] VND."
+- "What notice period applies to this termination scenario and contract type?"
 
-### Social insurance, benefits, and leave compliance
+### Insurance, payroll, and leave
 
-- "Create a new-hire compliance checklist for Vietnam covering SI, HI, UI enrollment and tax registration within 30 days of employment."
-- "How are Social Insurance (SI), Health Insurance (HI), and Unemployment Insurance (UI) contribution rates and monthly caps calculated for employers and employees in Vietnam?"
-- "What are the rules for registering personal income tax (PIT) dependents and Health Insurance coverage in Vietnam?"
-- "List all statutory leave entitlements under Vietnam law, including annual leave accrual, maternity and paternity leave, sick leave, and public holidays."
-- "How does annual leave accrual increase based on employee seniority under the Vietnam Labor Code?"
-- "Outline statutory maternity leave entitlements in Vietnam, including the 6-month leave period, Social Insurance allowances, and daily breastfeeding breaks."
-- "Draft a leave policy addendum that aligns [company name] internal leave benefits with the Vietnam Labor Code."
+- "Create a new-hire checklist for mandatory social, health, and unemployment insurance and PIT registration, with deadlines verified against current official sources."
+- "Calculate employer and employee insurance contributions using the current statutory wage base, rates, and ceilings."
+- "List statutory leave entitlements and cite the currently effective legal provisions."
+- "Calculate statutory maternity/paternity, sickness, severance, or job-loss entitlements from these facts."
 
-### Disciplinary procedures and termination
+### Discipline and termination
 
-- "Outline the statutory steps for conducting a labor discipline hearing in Vietnam, including advance notice, trade union attendance, and meeting minutes."
-- "What documentation must HR prepare before terminating an employee for failing to complete assigned work under Article 36 of the Vietnam Labor Code?"
-- "Draft a labor discipline meeting agenda and minutes template compliant with Vietnamese legal requirements."
-- "Compare employer unilateral termination, mutual agreement separation, and contract expiration under Vietnamese law, detailing required notice and payouts."
-- "What are the legal grounds for summary dismissal (sa thải) in Vietnam, and what evidence standards apply?"
+- "Build a labor-discipline procedure checklist and verify each notice, meeting, participant, and record requirement against the current Labor Code and implementing decree."
+- "Assess whether these facts support unilateral termination under the current law, including notice and required documentation."
+- "Compare mutual separation, unilateral termination, and contract expiry, with current notice and payment obligations."
 
-### Work permits and foreign worker management
+### Foreign workers
 
-- "List the required documentation for a foreign worker permit application in Vietnam, including employer and employee responsibilities."
-- "What criteria qualify a foreign employee for a work permit exemption in Vietnam, and how is an exemption certificate obtained?"
-- "Draft a labor demand explanation letter (giai trinh nhu cau su dung lao dong nuoc ngoai) for hiring a foreign [role title] in the [industry] sector."
-- "What are the operational limitations of working under a business visa (DN1/DN2) versus obtaining a work permit and Temporary Residence Card (TRC) in Vietnam?"
-- "Create an expat onboarding checklist for foreign staff joining our [city / location] office, covering work permits, PIT tax registration, SI contributions, and relocation."
+- "List the current work-permit and exemption requirements for this foreign-worker category."
+- "Verify the current employer notification, recruitment, and application sequence for a foreign worker in Vietnam."
+- "Create an expatriate onboarding checklist covering work authorization, residence, payroll, tax, and insurance."
 
-### Trade union and collective labor
+### Employee data protection
 
-- "Explain an employer's obligations regarding trade union formation and the mandatory 2% trade union fee in Vietnam."
-- "What mandatory provisions and registration steps are required for a Collective Labor Agreement (Thỏa ước lao động tập thể) in Vietnam?"
-- "How should HR structure workplace dialogue and collective bargaining with employee representative organizations under the Vietnam Labor Code?"
-- "Draft an employee communication explaining worker rights to join trade unions and participate in workplace dialogue under Vietnamese law."
+- "Map the HR data lifecycle for recruitment, employment, payroll, performance, and offboarding under Law 91/2025/QH15 and applicable implementing instruments."
+- "Assess whether the company may continue a pre-2026 HR-data processing activity under Article 39 transition rules, based on the consent/agreement and filing history."
+- "Create an employee privacy notice and data-subject request workflow, identifying all assumptions that require Vietnamese legal review."
 
-### Cultural norms and local HR practices
+### Trade union and workplace practice
 
-- "What key cultural dynamics should foreign managers understand when leading Vietnamese teams, including indirect communication, hierarchy, and Tet traditions?"
-- "How can HR coach managers to conduct effective performance reviews with Vietnamese employees who may hesitate to voice disagreement directly?"
-- "Draft a 13th-month salary and Tet bonus policy for [company name] that defines eligibility, prorated calculations, and payment timelines."
-- "How should a 13th-month bonus be drafted in employment contracts to clarify its discretionary versus contractual nature under Vietnamese law?"
-- "Create a management guide for foreign leaders on team motivation, decision-making dynamics, and employee retention strategies in Vietnam."
+- "Verify the employer's current trade-union fee obligations and calculation base using primary legal sources."
+- "Prepare a workplace dialogue and collective bargaining checklist under current Vietnamese law."
+- "Develop manager guidance for performance conversations and employee communications in Vietnam."
 
-## Tips
+## Operational safeguards
 
-- **Always formalize employment in writing.** Verbal agreements are legally invalid for contract terms of one month or longer. Every employment relationship must be executed via a written or recognized electronic contract on or before the employee's first working day.
-- **Observe the 30-day statutory enrollment window.** Social Insurance (SI), Health Insurance (HI), Unemployment Insurance (UI), and Personal Income Tax (PIT) registrations must be completed within 30 days of contract execution. Late filings result in mandatory back contributions and administrative penalties.
-- **Follow statutory disciplinary procedures strictly.** Labor discipline and unilateral terminations require exact compliance with Article 122 of the Labor Code (5 working days advance written notice, mandatory trade union/worker representative participation, signed minutes, and formal written decision). Procedural errors render terminations illegal regardless of cause.
-- **Remit the mandatory 2% Trade Union fee.** Registered employers in Vietnam must pay a monthly trade union fee equal to 2% of the total payroll used for social insurance. This fee is obligatory whether or not a local trade union chapter has been formed at the company.
-- **Account for foreign worker pre-approval timelines.** Work permit applications require submitting a foreign labor demand explanation (giai trinh nhu cau su dung lao dong nuoc ngoai) and posting local job announcements at least 15 days prior to submission. Plan the full immigration process 60–90 days ahead of the anticipated start date.
-- **Structure Tet bonus policies and communication clearly.** While a 13th-month salary is not strictly mandated by statutory law unless included in contracts or company policy, paying a Tet bonus before Lunar New Year is a crucial cultural norm. Define calculation formulas clearly and pair policy rollouts with indirect-feedback-friendly 1-on-1 manager check-ins.
+- Never state that SI/HI/UI/PIT registration universally shares a single 30-day deadline unless each relevant registration is independently verified for the worker category and effective date.
+- Never attribute a five-working-day disciplinary notice requirement to Article 122 without checking the currently applicable procedural article and implementing decree. Cite the exact governing provision.
+- Never state a 15-day foreign-worker job-posting period or a 60–90-day processing timeline as a universal current rule without checking current instruments, exceptions, and local processing practice.
+- Never infer that trade-union fee liability depends on whether an enterprise has established an internal union chapter; verify the current statutory basis and exceptions.
+- Keep statutory obligations separate from recommended lead times, internal policies, and cultural practices.
+- For legal questions, show the as-of date and cite the exact primary source provision. If primary-source verification is incomplete, mark the answer "chưa xác minh đầy đủ" and do not present it as settled legal advice.
