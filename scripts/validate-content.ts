@@ -101,7 +101,8 @@ function hasText(value: unknown): value is string {
 
 function resolveLocalTarget(sourceFile: string, target: string): string {
   const decoded = decodeURIComponent(target.split("#", 1)[0] ?? "");
-  return resolve(join(root, relative(root, sourceFile), "..", decoded));
+  const parent = resolve(root, relative(root, sourceFile), "..");
+  return resolve(parent, decoded);
 }
 
 function extractMarkdownTargets(content: string): string[] {
