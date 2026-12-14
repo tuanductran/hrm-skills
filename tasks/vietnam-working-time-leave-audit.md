@@ -36,10 +36,10 @@ Review a Vietnam schedule or leave policy against normal working time, overtime,
 
 - Labor Code No. 45/2019/QH14, consolidated by 18/VBHN-VPQH (12 February 2026): Articles 98, 105–115.
 - Decree No. 145/2020/NĐ-CP: Articles 66–67 and applicable working-time/overtime provisions, subject to current partial-effect status.
-- Government consolidated-text record: https://chinhphu.vn/?classid=0&docid=217002&pageid=27160
-- Official Gazette consolidated text: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm
-- Government / Ministry of Home Affairs answer on annual leave for employees working less than 12 months (22 March 2026): https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm
-- Ministry of Justice National Legal Database, Decree 145: https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13
+- Government consolidated-text record: <https://chinhphu.vn/?classid=0&docid=217002&pageid=27160>
+- Official Gazette consolidated text: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm>
+- Government / Ministry of Home Affairs answer on annual leave for employees working less than 12 months (22 March 2026): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm>
+- Ministry of Justice National Legal Database, Decree 145: <https://vbpl.moj.gov.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=152668&dvid=13>
 
 ## Completion criteria
 
