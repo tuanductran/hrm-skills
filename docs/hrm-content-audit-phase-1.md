@@ -9,8 +9,11 @@
 The recursive Git tree on `main` contained 330 entries, including:
 
 - 127 Skill directories with a root `SKILL.md`
+
 - 20 Work documents
+
 - 19 Task documents
+
 - 177 Markdown files in total
 
 The Claude marketplace manifest advertises 127 Skills and lists the same Skill directory set observed in the repository tree.
@@ -22,18 +25,26 @@ The Claude marketplace manifest advertises 127 Skills and lists the same Skill d
 **Affected file:** `skills/hr-vietnam-context/SKILL.md`
 
 The file contains time-sensitive, categorical instructions, including:
+
 - A general 30-day deadline combining social insurance, health insurance, unemployment insurance, and personal income tax registrations.
+
 - A categorical five-working-day advance notice statement for labor discipline under Article 122.
+
 - A generic 15-day prior job-announcement requirement for foreign-worker work permits and a 60–90 day planning estimate.
+
 - References to Decree 13/2023/ND-CP as the data protection framework.
 
 These claims were not verified provision-by-provision in this audit and must not be treated as current legal advice. Official source leads were identified for the Social Insurance Law No. 41/2024/QH15, Personal Data Protection Law No. 91/2025/QH15, Decree No. 356/2025/ND-CP, and Government Portal coverage of Decree No. 219/2025/ND-CP. A complete amendment, effective-date, transitional, and article-level review remains required before rewriting operational rules.
 
 Source leads:
-- https://vanban.chinhphu.vn/?pageid=27160&docid=211199
-- https://vanban.chinhphu.vn/?pageid=27160&docid=214590&classid=1&typegroupid=3
-- https://vanban.chinhphu.vn/?pageid=27160&docid=216387
-- https://en.baochinhphu.vn/fresh-regulations-on-work-permit-issuance-to-foreign-workers-111250808104813884.htm
+
+- <https://vanban.chinhphu.vn/?pageid=27160&docid=211199>
+
+- <https://vanban.chinhphu.vn/?pageid=27160&docid=214590&classid=1&typegroupid=3>
+
+- <https://vanban.chinhphu.vn/?pageid=27160&docid=216387>
+
+- <https://en.baochinhphu.vn/fresh-regulations-on-work-permit-issuance-to-foreign-workers-111250808104813884.htm>
 
 ### Medium — Skill descriptions and content quality require full-corpus validation
 
@@ -50,17 +61,25 @@ The examples demonstrate workflows but often use high-level stages or expected s
 ## Completed in this PR
 
 - Added `docs/hrm-content-quality-and-governance.md`, a repeatable audit standard for Skills, Works, Tasks, manifest drift, legal freshness, severity classification, and remediation.
+
 - Kept the established top-level taxonomy and Markdown-first model.
+
 - Added verified official-source entry points without claiming that every legal provision has been reviewed.
+
 - Did not change Vietnam legal instructions or make unverified regulatory claims in production guidance.
 
 ## Validation still required before merge
 
 - [ ] Run `bun install --frozen-lockfile` and `bun run check` in an environment with repository access.
+
 - [ ] Parse frontmatter for all Skills, Works, and Tasks.
+
 - [ ] Resolve every local Markdown link and `source_skill` reference.
+
 - [ ] Compare marketplace entries to the full Skill directory list.
+
 - [ ] Complete article-level Vietnam legal review before changing legal instructions.
+
 - [ ] Review final diff and confirm CI success.
 
 ## Audit limitations
