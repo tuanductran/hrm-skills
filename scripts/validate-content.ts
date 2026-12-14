@@ -51,7 +51,7 @@ function parseFrontmatter(file: string, content: string): Record<string, unknown
     if (nested && currentSection) {
       const section = result[currentSection];
       if (section === null || typeof section !== "object" || Array.isArray(section)) {
-        add(file, \`Frontmatter line \${index + 1}: nested value must belong to a mapping.\`);
+        add(file, `Frontmatter line ${index + 1}: nested value must belong to a mapping.`);
         continue;
       }
       (section as Record<string, unknown>)[nested[1]!] = parseScalar(nested[2] ?? "");
@@ -60,14 +60,14 @@ function parseFrontmatter(file: string, content: string): Record<string, unknown
 
     const field = line.match(/^([A-Za-z0-9_-]+):(?:\s+(.*))?$/);
     if (!field) {
-      add(file, \`Unsupported frontmatter syntax on line \${index + 1}; expected a top-level scalar or one-level mapping.\`);
+      add(file, `Unsupported frontmatter syntax on line ${index + 1}; expected a top-level scalar or one-level mapping.`);
       currentSection = null;
       continue;
     }
 
     const key = field[1]!;
     if (Object.hasOwn(result, key)) {
-      add(file, \`Duplicate frontmatter key: \${key}\`);
+      add(file, `Duplicate frontmatter key: ${key}`);
       currentSection = null;
       continue;
     }
