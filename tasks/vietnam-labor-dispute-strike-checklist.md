@@ -49,10 +49,10 @@ Classify the labor dispute, identify mandatory mediation/arbitration/court route
 - Labor Code No. 45/2019/QH14, consolidated by 18/VBHN-VPQH (12 February 2026): Articles 179–202, 204, 208–209.
 - Decree No. 129/2025/NĐ-CP: Article 68, effective under the two-tier local-government framework from 1 July 2025.
 - Law No. 52/2026/QH16: Article 1(12), effective 1 March 2027, amending Labor Code Article 202(3).
-- Official Gazette, consolidated Labor Code: https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf
-- Official Gazette, Decree 129/2025/NĐ-CP: https://congbao.chinhphu.vn/tai-ve-van-ban-so-129-2025-nd-cp-45076-56755
-- Government legal record, Decree 129/2025/NĐ-CP: https://vanban.chinhphu.vn/?classid=1&docid=213920&pageid=27160&typegroupid=4
-- Government legal record, Law 52/2026/QH16: https://bcy.gov.vn/?p_steering=221140&pageid=27218
+- Official Gazette, consolidated Labor Code: <https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf>
+- Official Gazette, Decree 129/2025/NĐ-CP: <https://congbao.chinhphu.vn/tai-ve-van-ban-so-129-2025-nd-cp-45076-56755>
+- Government legal record, Decree 129/2025/NĐ-CP: <https://vanban.chinhphu.vn/?classid=1&docid=213920&pageid=27160&typegroupid=4>
+- Government legal record, Law 52/2026/QH16: <https://bcy.gov.vn/?p_steering=221140&pageid=27218>
 
 ## Completion criteria
 
