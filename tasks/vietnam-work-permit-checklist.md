@@ -64,12 +64,12 @@ Use `hr-vietnam-context` as the guidance source. Treat it as a research and exec
 - "Check the current manager, executive, expert or technical-worker criteria and map each requirement to the employee's evidence."
 - "Build an expatriate onboarding checklist covering work authorization, residence, payroll, tax, insurance and employee data."
 
-
 ## Phase 3 legal-source details — 14 December 2026
 
 Decree No. 393/2026/NĐ-CP contains five chapters and 37 articles. Article 8 and the exemption-certificate procedure in Articles 8–18 must be assessed separately from the work-permit path in Articles 19–30. Revocation is addressed in Articles 31–34 and implementation in Articles 35–37. The Government signed PDF confirms the role classifications, provincial authority and legalization requirements. Foreign documents other than passports generally require consular legalization unless a treaty or other stated exception applies; translation and authentication requirements must be checked against Article 6.
 
 Secondary source [LuatVietnam, 22 October 2026](https://english.luatvietnam.vn/legal-updates/decree-no-393-2026-nd-cp-on-foreign-workers-working-in-vietnam-issued-892-114284-article.html) attributes the following to the decree:
+
 - Article 23: the employer submits a permit dossier no earlier than 60 days and no later than 10 working days before the expected start date, with a 10-working-day handling period after a complete dossier.
 - Article 22: a permit validity period not exceeding two years.
 - Article 30: extension not exceeding two years.
