@@ -100,15 +100,15 @@ Government cross-check:
 - Article 46 severance generally equals half a month's wage for each qualified working year for employees with at least 12 months' regular service and an eligible Article 34 termination route, subject to statutory exceptions. The qualified period deducts unemployment-insurance participation and periods already compensated. The wage basis is the average contractual wage of the 6 consecutive months before termination.
 - Article 47 job-loss allowance generally equals one month's wage per qualified working year, with a minimum of 2 months' wage, for qualifying job loss under Article 34(11). Use Article 47's own service and wage-base rules.
 - Article 48 settlement is due within 14 working days after termination, extendable to no more than 30 days only in listed exceptional cases. The employer must complete statutory insurance confirmation, return original documents held and provide copies of work-related records on request.
-- Article 113(3) requires payment for unused annual leave when employment ends or the employee loses work.
+- Article 113(3) requires payment for unused annual leave when employment ends or the employee loses work. Decree 145 Article 67(3) sets the payment basis at the contractual wage for the month immediately preceding the month of termination or job loss. The termination checklist now captures that reference month as a required payroll input.
 
 ## 4. Working time, overtime, rest and annual leave
 
 - Article 105 normal hours: up to 8 hours per day and 48 hours per week; where arranged by week, up to 10 hours per day while retaining the 48-hour weekly cap. A 40-hour week is encouraged, not the general statutory maximum.
 - Article 106 night work runs from 22:00 to 06:00.
-- Article 107 generally requires employee consent for overtime. The daily overtime cap is 50% of normal daily hours; under a weekly schedule, normal plus overtime cannot exceed 12 hours per day; the general monthly cap is 40 hours and annual cap 200 hours. The 300-hour annual exception is limited to listed sectors/cases and requires written notice to the competent provincial authority. Article 108 is a separate, narrow emergency/special-case rule, not a routine exception.
+- Article 107 generally requires employee consent for overtime. The daily overtime cap is 50% of normal daily hours; under a weekly schedule, normal plus overtime cannot exceed 12 hours per day; the general monthly cap is 40 hours and annual cap 200 hours. The 300-hour annual exception is limited to listed sectors/cases and requires written notice to the competent provincial authority. For the high-tech-park case in which the employer has its head office there or organizes more than 200 and up to 300 overtime hours in a year there, Decree 10/2024 Article 49(3) inserts Decree 145 Article 62(4), requiring notice also to the high-tech park management board under the timing/form in Article 62(2)–(3). Article 108 is a separate, narrow emergency/special-case rule, not a routine exception.
 - Article 98 minimum overtime rates: 150% on normal working days, 200% on weekly rest days, 300% on paid public holidays (excluding holiday pay already due to daily-paid employees); night work adds at least 30%, and night overtime has an additional 20% component. Calculate using the applicable wage base and schedule.
-- Article 111 weekly rest is at least 24 consecutive hours; where the work cycle prevents that, the average must be at least 4 days per month. Article 112 contains the public-holiday schedule; foreign employees also receive one traditional national day and one national day of their country.
+- Article 111 weekly rest is at least 24 consecutive hours; where the work cycle prevents that, the average must be at least 4 days per month. Article 112 governs public holidays. The 24 November 2026 paid holiday already follows from Article 2(1) of Resolution 28/2026/QH16, effective 1 July 2026; the Ministry of Home Affairs Employment Department also confirmed the 2026 date in Letter 2625/CVL-ĐKLĐ dated 6 November 2026. Law 52/2026/QH16, passed on 21 November 2026 and effective 1 March 2027, adds 27 July and 24 November to Article 112. The 24 November provision is therefore not first created for 2026 by Law 52. Foreign employees also receive one traditional national day and one national day of their country.
 - Article 113 annual leave after 12 months: 12 working days in normal conditions; 14 for listed minors, disabled employees and arduous/hazardous categories; 16 for listed particularly arduous/toxic/dangerous work. Article 114 adds one day for every 5 years with the same employer.
 - Decree 145 Article 66 sets pro-rated annual leave for employees working less than 12 months in a year: (annual entitlement plus seniority days, if any) / 12 × actual months worked. A partial month counts as one month where working days plus paid leave equal at least 50% of the month's normal working days.
 
@@ -116,6 +116,37 @@ Government/Ministry of Home Affairs interpretation:
 
 - On 22 March 2026, the Government portal published the Ministry's answer that the Article 66(1) formula applies to all cases where an employee works less than 12 months in the year, without distinguishing the reason for the shorter period (e.g. joining or leaving): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm>
 - The 21 August 2025 Government answer explains the 50% partial-month rule under Article 66(2): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-phep-the-nao-102250819114245382.htm>
+
+## Subsequent statutory changes and review findings verified — 14 December 2026
+
+### Law 52/2026/QH16 — future Labor Code amendments
+
+The official legal record identifies Law No. 52/2026/QH16 as issued on 21 November 2026 and effective on **1 March 2027**. Its Labor Code amendments already enacted include:
+
+- **Article 73(4):** the Minister of Home Affairs will prescribe procedures for establishment, functions, duties and operation of multi-enterprise collective bargaining councils.
+- **Article 112:** the Labor Code holiday list will include 27 July (National Gratitude Day and War Invalids and Martyrs Day) and 24 November (Vietnam Culture Day).
+- **Article 119(5):** depending on conditions, the head of the provincial-level agency responsible for labor may authorize commune-level People's Committee chairpersons to register internal labor regulations. This is a power to delegate; it does not mean every commune automatically becomes the registration authority on 1 March 2027.
+
+Do not apply these Law 52 amendments before 1 March 2027. Confirm the relevant implementing instruments and whether a delegation has actually been made in the employer's province before choosing the receiving authority.
+
+**Distinguish the 2026 and 2027 legal bases for 24 November:** Resolution 28/2026/QH16, Article 2(1), established 24 November as a paid day off from 1 July 2026. Ministry of Home Affairs Employment Department Letter 2625/CVL-ĐKLĐ dated 6 November 2026 confirmed the paid day off on Tuesday, 24 November 2026. Law 52 subsequently codifies that holiday in Labor Code Article 112 from 1 March 2027, alongside the new 27 July holiday.
+
+### Decree 10/2024/NĐ-CP — high-tech-park overtime notice
+
+The Government record identifies Decree 10/2024/NĐ-CP as issued 1 February 2024 and effective 25 March 2024. Article 49(3) inserts Clause 4 into Decree 145 Article 62. Where the employer's head office is in a high-tech park, or the employer organizes more than 200 and up to 300 overtime hours in a year in a high-tech park, it must notify the high-tech park management board of the overtime arrangement using the timing and form requirements in Article 62(2)–(3). This is an additional destination to check alongside the provincial labor-authority notice under Labor Code Article 107(4); do not treat one notification as automatically replacing the other.
+
+### Decree 145 Article 67(3) — unused annual-leave payment basis
+
+For unused annual leave payable under Labor Code Article 113(3), Decree 145 Article 67(3) specifies the wage basis as the contractual wage of the month immediately preceding the month the employee terminates employment or loses their job. The termination checklist now captures that reference month as a required payroll input.
+
+Official/primary references:
+- Law 52/2026/QH16 legal record: <https://bcy.gov.vn/?p_steering=221140&pageid=27218>
+- Government explanation of Law 52/2026/QH16: <https://xaydungchinhsach.chinhphu.vn/nhung-diem-moi-cua-04-luat-thuoc-linh-vuc-noi-vu-da-duoc-quoc-hoi-thong-qua-119261212075049128.htm>
+- Official Decree 10/2024/NĐ-CP record: <https://vanban.chinhphu.vn/?docid=209657&pageid=27160>
+- Official Gazette PDF containing Decree 10 Article 49(3): <https://congbao.chinhphu.vn/tai-ve-van-ban-so-10-2024-nd-cp-41263-48856?format=pdf>
+- Government Decree 145/2020/NĐ-CP record: <https://vanban.chinhphu.vn/default.aspx?docid=201967&pageid=27160>
+- Resolution 28/2026/QH16, Article 2(1): <https://vanban.org/van-ban/nghi-quyet-28-2026-qh16-phat-trien-van-hoa-viet-nam>
+- Ministry of Home Affairs Employment Department Letter 2625/CVL-ĐKLĐ, 6 November 2026: <https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/11/18/cong-van-2625-cvl-dkld-ngay-van-hoa-viet-nam-nam-2026.pdf>
 
 ## Repository artifacts updated in Phase 5
 
