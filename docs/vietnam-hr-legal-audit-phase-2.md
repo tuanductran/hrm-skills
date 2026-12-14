@@ -47,7 +47,7 @@ The former onboarding statement that SI and PIT registration were both universal
 
 **Updated:**
 
-- `skills/hr-vietnam-context/SKILL.md` version 1.0.4
+ `skills/hr-vietnam-context/SKILL.md` version 1.0.4
 - `skills/hr-onboarding/SKILL.md` version 1.0.3
 - `skills/hr-payroll/SKILL.md` version 1.0.2
 
