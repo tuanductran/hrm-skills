@@ -274,7 +274,6 @@ Do not add a single combined SHUI percentage or one salary cap as an unqualified
 
 Law No. 53/2026/QH16 amending the Social Insurance Law takes effect 1 March 2027, not 14 December 2026. Do not apply its new provisions to payroll or benefit decisions before the effective date. Its Article 2(2) contains a transition for benefit applications already received but unresolved before 1 March 2027. The source text used in this audit was obtained from a third-party legal repository and corroborated by a Government policy summary; an official standalone Government legal-record URL was not resolved, so confirm official publication metadata before using it in a live legal opinion.
 
-
 ## Vietnam statutory contribution matrix — ordinary covered employees
 
 Use this only as a starting matrix for an ordinary employee with a covered employment relationship. Confirm the statutory coverage test, wage base, ceiling, exceptions and payroll month before calculating a specific payslip.
@@ -297,4 +296,3 @@ The decree was issued on 27 November 2026 and takes effect on 1 February 2027. A
 ### Contribution deadlines are separate from rates
 
 Article 28 of Law 41/2024/QH15 provides a 30-day period for the SI registration obligations covered by that article. Do not apply this as a universal HI/UI/PIT filing deadline. Determine each registration, declaration, remittance and finalization obligation from its own current instrument and trigger event.
-
