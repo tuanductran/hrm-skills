@@ -213,4 +213,3 @@ Decree No. 393/2026/NĐ-CP has five chapters and 37 articles: Articles 8–18 de
 ### Payroll rate and salary-base boundary
 
 This phase did not complete primary-text verification of the full current SI/HI/UI rate and salary-base matrix for every worker category. Some secondary sources disagree in their breakdowns, and UI under Law No. 74/2025/QH15 allows rates up to 1% for employees and employers, with the actual rate governed by implementing rules. Keep hard-coded rate/cap tables out of the skill until the applicable current provisions for nationality, worker category, salary component and payroll period are checked. The 30-day period in Article 28 of Law 41/2024/QH15 remains specific to the SI registration obligation governed by that article; it is not a universal HI/UI/PIT deadline.
-
