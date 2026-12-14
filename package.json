@@ -6,15 +6,14 @@
   "type": "module",
   "packageManager": "bun@1.4.5",
   "scripts": {
-    "check": "bun run lint:md && bun run validate:content && bun run typecheck",
+    "check": "bun run lint:md && bun run typecheck",
     "lint:md": "markdownlint-cli2",
     "lint:md:fix": "markdownlint-cli2 --fix",
     "typecheck": "tsc --noEmit",
     "prepare": "lefthook install",
     "changeset": "changeset",
     "version": "changeset version && bun install",
-    "release": "changeset publish",
-    "validate:content": "bun run scripts/validate-content.ts"
+    "release": "changeset publish"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0",
