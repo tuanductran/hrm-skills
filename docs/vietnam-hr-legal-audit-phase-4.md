@@ -22,6 +22,7 @@
 The Government's legal record identifies [Decree 393/2026/NĐ-CP](https://vanban.chinhphu.vn/?docid=220059&pageid=27160), issued 20 October 2026 and effective 5 December 2026. It replaces Decree 219/2025/NĐ-CP for new work-permit actions from the effective date.
 
 The decree's structure:
+
 - Articles 8–18: exemption categories and the certificate of exemption from work permit.
 - Articles 19–30: work permits, re-grant, and extension.
 - Articles 31–34: revocation.
@@ -44,6 +45,7 @@ The article-level text was read from an English translation of the decree hosted
 | Extend work permit | 10–90 days before expiry | 5 working days | Article 29 |
 
 Further controls:
+
 - Exemption certificate extension is only permitted once, for up to 2 years (Article 17/18).
 - A work permit can be valid for up to 2 years (Article 22); extension is only once and up to 2 years (Article 30).
 - An exemption certificate is generally valid up to 2 years under Article 11, with a longer maximum for specifically defined exemption categories.
@@ -52,6 +54,7 @@ Further controls:
 - Do not convert “10–60 days” to “10–60 working days”. Do not reuse the old Decree 219 timing in a Decree 393 case.
 
 **Sources:**
+
 - [Government legal record — Decree 393/2026/NĐ-CP](https://vanban.chinhphu.vn/?docid=220059&pageid=27160)
 - [Government signed PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/393_2026_nd-cp_20102026-signed.signed.pdf)
 - [Article-level English translation of Decree 393](https://apolatlegal.com/wp-content/uploads/2026/12/decree-393-2026-nd-cp.pdf)
@@ -61,6 +64,7 @@ Further controls:
 ### Article 35 transition rules
 
 Article 35 requires a date-based workflow rather than a blanket switch:
+
 1. Work permits and exemption certificates granted, re-granted or extended under Decree 219/2025/NĐ-CP (and the earlier instruments listed in the transition article) continue until the document expires.
 2. Applications for grant, re-grant or extension filed before 5 December 2026 continue under Decree 219/2025/NĐ-CP.
 3. New/re-grant/extension action after the prior document expires generally follows Decree 393, subject to the specific exceptions in Article 35.
@@ -71,6 +75,7 @@ Article 35 requires a date-based workflow rather than a blanket switch:
 ## 2. Social insurance — 2027 amendment and transition
 
 [Law 53/2026/QH16](https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/12/11/luat-so-53-2026-qh16.pdf) amends the Social Insurance Law and takes effect on **1 March 2027**. Article 2(2) contains a transition for qualifying Social Insurance benefit dossiers received but not resolved before that date. The prior-law reference must account for amendments to Law 41/2024 made by:
+
 - Law 73/2025/QH15;
 - Law 84/2025/QH15;
 - Law 113/2025/QH15; and
@@ -114,12 +119,14 @@ For a foreign worker who meets the compulsory-SI test in Article 2(2) of Law 41/
 ## 4. Decree 424/2026/NĐ-CP — upcoming occupational accident fund change
 
 Decree No. 424/2026/NĐ-CP was issued on 27 November 2026 and takes effect on **1 February 2027**. Article 3 sets the employer contribution to the OAI/OD fund:
+
 - **0.3%** of the wage fund used as the compulsory-SI base from 1 February to 31 December 2027;
 - **0.5%** from 1 January 2028.
 
 Article 3 also provides narrow relief at 0% for 12 months to qualifying enterprises newly established from cooperatives or converted from household businesses, with 1–10 employees subject to compulsory SI, when establishment/conversion falls within the specified period ending 31 December 2030. If employee count exceeds 10 during the relief period, the standard contribution applies from that month. This is not a general small-business exemption and does not waive SI, HI, UI or trade-union contributions.
 
 **Sources:**
+
 - [Government legal record — Decree 424/2026/NĐ-CP](https://vanban.chinhphu.vn/?classid=1&docid=220428&pageid=27160)
 - [Official Gazette record](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-424-2026-nd-cp-472055.htm)
 - [Vietnam Social Security explainer](https://vss.gov.vn/english/news/Pages/external-information.aspx?CateID=0&ItemID=13210)
@@ -130,6 +137,7 @@ Article 3 also provides narrow relief at 0% for 12 months to qualifying enterpri
 ## 5. Source list and cross-check trail
 
 ### Primary and official operational sources
+
 - [Law 41/2024/QH15 — Government full text](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-so-41-2024-qh15-bao-hiem-xa-hoi-119240723163650489.htm)
 - [Decree 158/2025/NĐ-CP — signed text](https://static3.luatvietnam.vn/uploaded/vietlawfile/2025/7/158_2025_nd_cp_incom_050725104532.pdf)
 - [Law 51/2024/QH15 — Health Insurance amendment text](https://static3.luatvietnam.vn/uploaded/vietlawfile/2025/3/law_51_2024_qh15_ttx_250325151238.pdf)
@@ -142,6 +150,7 @@ Article 3 also provides narrow relief at 0% for 12 months to qualifying enterpri
 - [Government policy explanation — base salary from July 2026](https://en.baochinhphu.vn/new-policies-take-effect-in-july-2026-111260629075746181.htm)
 
 ### Independent cross-checks (secondary, not controlling law)
+
 - [KPMG — 2026 Vietnam tax facts](https://kpmg.com/vn/en/home/insights/2026/01/vietnam-tax-facts.html)
 - [EY — Vietnam tax and social-insurance update](https://www.ey.com/en_vn/technical/tax-alerts)
 - [LuatVietnam — Decree 393 article overview](https://english.luatvietnam.vn/legal-updates/decree-no-393-2026-nd-cp-on-foreign-workers-working-in-vietnam-issued-892-114284-article.html)
