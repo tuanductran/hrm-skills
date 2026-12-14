@@ -55,6 +55,7 @@ Collect only the minimum personal and sensitive data necessary. Restrict access 
 ## Vietnam insurance payroll gates
 
 For ordinary covered employees, the contribution split is separate by fund:
+
 - SI: employer 17%, employee 8%, under Law 41/2024.
 - HI: employer 3%, employee 1.5%, 4.5% total under Decree 188/2025.
 - UI: employer 1%, employee 1% for covered Vietnamese employees under Law 74/2025 and current operational guidance; Law 74 defines insured workers as Vietnamese citizens.
@@ -111,7 +112,6 @@ Use the current instrument chain: [Law 109/2025/QH15](https://vanban.chinhphu.vn
 
 Do not publish a combined contribution rate or a one-size-fits-all salary ceiling from secondary summaries. The full SI/HI/UI contribution matrix, salary components, foreign-worker exceptions, effective-period ceilings and current UI implementing rate were not verified article-by-article in this phase. Keep these items as a mandatory case-level legal check. Article 28 of Law 41/2024/QH15 remains a 30-day SI registration provision for the obligation it covers; it does not create a generic registration deadline for HI, UI or PIT.
 
-
 ## Phase 4: foreign-worker transition and insurance changes
 
 ### Decree 393/2026/NĐ-CP
@@ -129,4 +129,3 @@ Decree 188/2025/NĐ-CP sets the ordinary HI rate at 4.5% of the relevant monthly
 ### Social Insurance Law amendment watch
 
 Law 53/2026/QH16 is scheduled to take effect 1 March 2027. Article 2(2) transition references the Social Insurance Law as amended by Laws 73/2025, 84/2025, 113/2025 and 142/2025 for qualifying unresolved dossiers. The law text was obtained from a third-party legal repository and cross-checked with Government reporting; official standalone legal record resolution remains an open issue.
-
