@@ -140,6 +140,7 @@ The Government record identifies Decree 10/2024/NĐ-CP as issued 1 February 2024
 For unused annual leave payable under Labor Code Article 113(3), Decree 145 Article 67(3) specifies the wage basis as the contractual wage of the month immediately preceding the month the employee terminates employment or loses their job. The termination checklist now captures that reference month as a required payroll input.
 
 Official/primary references:
+
 - Law 52/2026/QH16 legal record: <https://bcy.gov.vn/?p_steering=221140&pageid=27218>
 - Government explanation of Law 52/2026/QH16: <https://xaydungchinhsach.chinhphu.vn/nhung-diem-moi-cua-04-luat-thuoc-linh-vuc-noi-vu-da-duoc-quoc-hoi-thong-qua-119261212075049128.htm>
 - Official Decree 10/2024/NĐ-CP record: <https://vanban.chinhphu.vn/?docid=209657&pageid=27160>
