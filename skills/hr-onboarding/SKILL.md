@@ -3,7 +3,7 @@ name: hr-onboarding
 description: "Help HR managers with employee onboarding and offboarding. Use when asked to create an onboarding plan, design orientation programs, build a buddy system, write onboarding checklists, conduct exit interviews, manage knowledge transfer, create offboarding processes, or any employee onboarding or offboarding task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # HR onboarding and offboarding
@@ -32,7 +32,7 @@ Comprehensive onboarding and offboarding support — from designing onboarding p
 3. "What should an onboarding checklist for new hires in [role/department] include?"
 4. "How can I design a personalized onboarding experience that addresses each new hire's specific role and needs?"
 5. "What are the best practices for creating a structured new employee orientation for [in-person/remote/hybrid]?"
-6. "How can technology be useed to streamline and enhance the onboarding process?"
+6. "How can technology be used to streamline and enhance the onboarding process?"
 
 ### Pre-boarding
 
@@ -79,9 +79,10 @@ Comprehensive onboarding and offboarding support — from designing onboarding p
 
 ## Tips
 
-- Start onboarding before day one — strong pre-boarding dramatically reduces first-day anxiety and accelerates ramp-up.
-- Extend onboarding beyond the first week — the most effective onboarding programs span 3-6 months.
-- Assign a buddy/mentor to every new hire — peer connection is one of the strongest predictors of early retention.
+- Start onboarding before day one — strong pre-boarding can reduce first-day anxiety and accelerate ramp-up.
+- Extend onboarding beyond the first week — effective onboarding programs often span 3-6 months, depending on role complexity.
+- Assign a buddy or mentor where appropriate to support peer connection and early integration.
 - Gather feedback at 30, 60, and 90 days to continuously improve the onboarding experience.
-- Treat offboarding as seriously as onboarding — positive exits create alumni advocates and protect your employer brand.
-- In Vietnam, social insurance enrollment and personal income tax registration must be completed within 30 days of the hire date — delays can result in regulatory penalties
+- Treat offboarding as seriously as onboarding — positive exits can create alumni advocates and protect the employer brand.
+- For Vietnam, do not apply one universal 30-day deadline to social insurance, health insurance, unemployment insurance, and personal income tax registration. Verify each obligation separately against the law and implementing instrument in force on the employment and filing dates, including worker-category exceptions. Record the source provision and deadline in the checklist; mark it unverified where primary sources have not been checked.
+- For employee personal data in Vietnam, use Law No. 91/2025/QH15 and current implementing instruments from 1 January 2026; apply the express transition rules for qualifying pre-effective-date processing rather than treating Decree No. 13/2023/ND-CP as the sole current framework.
