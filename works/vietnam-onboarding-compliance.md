@@ -130,7 +130,6 @@ Decree 188/2025/NĐ-CP sets the ordinary HI rate at 4.5% of the relevant monthly
 
 Law 53/2026/QH16 is scheduled to take effect 1 March 2027. Article 2(2) transition references the Social Insurance Law as amended by Laws 73/2025, 84/2025, 113/2025 and 142/2025 for qualifying unresolved dossiers. The law text was obtained from a third-party legal repository and cross-checked with Government reporting; official standalone legal record resolution remains an open issue.
 
-
 ## Phase 5 — employee-relations and working-condition controls
 
 Use the Vietnam-specific procedures for actions that go beyond onboarding:
