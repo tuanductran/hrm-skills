@@ -29,6 +29,7 @@ Article 29(2) delegates the method, timing and handling of non-payment/late paym
 - business suspension causing inability to pay: consideration of suspension for no more than 12 months, followed by resumption and catch-up payment within the statutory period.
 
 **Independent Government cross-checks:**
+
 - [Law 50/2024/QH15 official record](https://vanban.chinhphu.vn/?pageid=27160&docid=212478)
 - [Government full text of Trade Union Law](https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm)
 - [Government explanation of exemption, reduction and suspension](https://xaydungchinhsach.chinhphu.vn/quy-dinh-moi-ve-mien-giam-tam-dung-dong-kinh-phi-cong-doan-119241216121905197.htm)
@@ -52,6 +53,7 @@ The signed Decree 253 and Circular 87 texts cite Law 109 as amended by Law No. 0
 ### 3. Law 53/2026/QH16 — upcoming Social Insurance amendment
 
 The full text [Law No. 53/2026/QH16](https://cdn.thuvienphapluat.vn/uploads/phapluat/2022-2/NVP/Luat-53-2026-QH16.pdf) states:
+
 - passed by the 16th National Assembly on 21 November 2026;
 - Article 2(1): effective 1 March 2027;
 - Article 2(2): a transition for Social Insurance benefit applications already received but unresolved before 1 March 2027, with the prior amended Law 41/2024 framework continuing unless another legal rule is more beneficial to the beneficiary.
@@ -65,6 +67,7 @@ A Government policy explanation was published on 12 December 2026: [Government p
 ### 4. Foreign workers — Decree 393 chapter/article routing
 
 Official primary sources:
+
 - [Government record, Decree 393/2026/NĐ-CP](https://chinhphu.vn/?pageid=27160&docid=220059&classid=0)
 - [Signed PDF](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/393_2026_nd-cp_20102026-signed.signed.pdf)
 
