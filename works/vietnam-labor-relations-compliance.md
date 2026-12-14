@@ -101,6 +101,16 @@ Collect only minimum necessary personal data. Restrict access to medical, pregna
 - Calendar days and working days are not conflated.
 - Unverified authority names, provincial filing routes and sector exceptions are escalated, not invented.
 
+## Phase 6 collective labor-relations procedures
+
+- [Vietnam workplace-dialogue checklist](../tasks/vietnam-workplace-dialogue-checklist.md)
+- [Vietnam collective-bargaining checklist](../tasks/vietnam-collective-bargaining-checklist.md)
+- [Vietnam labor-dispute and strike checklist](../tasks/vietnam-labor-dispute-strike-checklist.md)
+- [Vietnam collective labor-relations workflow](vietnam-collective-labor-relations-compliance.md)
+- [Phase 6 legal audit](../docs/vietnam-hr-legal-audit-phase-6.md)
+
+When dialogue, consultation or dispute-resolution obligations apply, use the dedicated Vietnam procedures. Do not treat a routine employee-relations case conversation as a substitute for statutory workplace dialogue or collective bargaining.
+
 ## Task references
 
 - [Vietnam labor-discipline checklist](../tasks/vietnam-labor-discipline-checklist.md)
