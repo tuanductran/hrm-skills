@@ -32,7 +32,7 @@ The decree distinguishes a category that is exempt from requiring a work permit 
 
 ### Verified filing and handling windows
 
-The article-level text was read. The most important distinction is between calendar days (“days”) and working days.
+The article-level text was read from an English translation of the decree hosted by a legal publisher and cross-checked against the Government legal record and independent legal commentary. The most important distinction is between calendar days (“days”) and working days. The official Government PDF endpoint and browser screenshot route were not successfully rendered in this environment, so use the Vietnamese signed text for a final authority-level check on an individual filing.
 
 | Procedure | Filing window | Decision period after complete dossier | Primary article |
 |---|---|---|---|
