@@ -36,6 +36,7 @@ Collect only the minimum personal and sensitive information necessary. Store pas
 ## Output
 
 Provide a case-specific checklist with:
+
 - legal basis and the as-of date for each item;
 - permit or exemption route and role classification;
 - evidence/document list and responsibility owner;
