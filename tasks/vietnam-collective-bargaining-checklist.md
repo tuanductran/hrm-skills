@@ -40,10 +40,10 @@ Determine the correct bargaining parties and authority to request bargaining, pr
 - Labor Code No. 45/2019/QH14, consolidated by 18/VBHN-VPQH (12 February 2026): Articles 65–83.
 - Law on Trade Unions No. 50/2024/QH15: Articles 5–6.
 - Law No. 52/2026/QH16: effective 1 March 2027; Article 1(6) amends Labor Code Article 73(4) on multi-enterprise bargaining councils.
-- Official Gazette, consolidated Labor Code: https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf
-- Government full text of the Trade Union Law: https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm
-- Government legal record for Law 52/2026/QH16: https://bcy.gov.vn/?p_steering=221140&pageid=27218
-- ILO, *Collective Bargaining in Viet Nam* (15 August 2019), background only: https://www.ilo.org/publications/collective-bargaining-viet-nam
+- Official Gazette, consolidated Labor Code: <https://congbao.cdnchinhphu.vn/180507251028987904/2026/3/5/468971-1772684381_v1_1772690833_signed.pdf>
+- Government full text of the Trade Union Law: <https://xaydungchinhsach.chinhphu.vn/toan-van-luat-cong-doan-119241217155547243.htm>
+- Government legal record for Law 52/2026/QH16: <https://bcy.gov.vn/?p_steering=221140&pageid=27218>
+- ILO, *Collective Bargaining in Viet Nam* (15 August 2019), background only: <https://www.ilo.org/publications/collective-bargaining-viet-nam>
 
 ## Completion criteria
 
