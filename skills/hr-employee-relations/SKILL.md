@@ -3,7 +3,7 @@ name: hr-employee-relations
 description: "Help HR managers with employee relations matters. Use when asked to handle a grievance, conduct an exit interview, manage workplace investigations, create a remote work policy, write employee contracts, manage accommodations, conduct satisfaction surveys, or any employee relations task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # HR employee relations
@@ -83,3 +83,14 @@ Comprehensive employee relations support — from managing workplace investigati
 - Use exit interview data systematically — aggregate themes quarterly to identify systemic issues.
 - Proactively conduct stay interviews to address retention risks before employees decide to leave.
 - In Vietnam, the Labor Code requires specific documentation for disciplinary actions and termination — ensure all steps follow the correct legal procedures to avoid disputes
+
+## Vietnam collective labor-relations workflows
+
+For Vietnam-specific workplace dialogue, collective bargaining, collective agreements, labor disputes or strikes, use the jurisdiction-specific legal framework rather than relying on generic employee-relations practice:
+
+- [Vietnam workplace-dialogue checklist](../../tasks/vietnam-workplace-dialogue-checklist.md)
+- [Vietnam collective-bargaining checklist](../../tasks/vietnam-collective-bargaining-checklist.md)
+- [Vietnam labor-dispute and strike checklist](../../tasks/vietnam-labor-dispute-strike-checklist.md)
+- [Vietnam collective labor-relations workflow](../../works/vietnam-collective-labor-relations-compliance.md)
+
+Use `hr-vietnam-context` for the current Vietnamese-law framework and date-sensitive authority routes. Verify the applicable representative organization's legal status and authority; do not assume that a grassroots trade union, an internal employee organization and an employee dialogue group are interchangeable. Do not invent the minimum membership threshold under Labor Code Article 68: verify its current Government implementing rule before deciding whether an organization may formally request collective bargaining.
