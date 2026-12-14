@@ -3,7 +3,7 @@ name: hr-payroll
 description: "Help HR operations specialists, payroll administrators, and compensation teams understand, design, and run payroll processing, compliance, and payroll-related HR operations. Use when asked to set up a payroll process, run a payroll compliance audit, design a payroll calendar, handle a payroll discrepancy, build a payroll onboarding checklist, calculate overtime and statutory deductions, design a multi-country payroll process, or any payroll administration, compliance, and operations task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # HR payroll
@@ -22,109 +22,43 @@ Comprehensive payroll knowledge for HR operations specialists, payroll administr
 - Using AI tools to draft payroll policy documentation and audit reports
 - Writing payroll process proposals, compliance briefings, and employee communications
 
-## What payroll management means in 2026
+## Jurisdiction and period control
 
-Modern payroll management is no longer:
+Before calculating Vietnam payroll, record:
+- Payroll period and actual payment date.
+- Employee category, nationality, contract type and contract duration.
+- Work location and work-permit/exemption status where relevant.
+- Tax residency facts and the applicable tax year.
+- Each applicable contribution and deduction as a separate line item.
 
-- "a manual spreadsheet reconciled once a month before pay day"
-- "a back-office function disconnected from HR and finance systems"
-- "compliance handled reactively after an audit or penalty notice"
+Do not apply a current rule retroactively merely because payroll is processed today. For each period, identify the governing instrument, effective date, relevant article and any transition rule.
 
-In 2026, modern payroll management increasingly includes:
+## Vietnam statutory framework to check
 
-- continuous payroll accuracy checks integrated into HRIS and time-tracking systems
-- automated statutory compliance updates across multiple jurisdictions
-- real-time payroll error detection using AI-assisted anomaly checks
-- self-service payslip and tax document access for employees
-- unified global payroll platforms replacing fragmented local vendors
-- proactive audit trails for every payroll change and approval
-- integration between payroll, benefits, and total rewards data
+- Social insurance: Law No. 41/2024/QH15, effective 1 July 2025, and Decree No. 158/2025/NĐ-CP, effective 1 July 2025.
+- Unemployment insurance: Law No. 74/2025/QH15, effective 1 January 2026, plus current implementing instruments.
+- Personal income tax: Law No. 109/2025/QH15, effective 1 July 2026, plus current implementing instruments.
+- Trade-union funding: Law No. 50/2024/QH15, effective 1 July 2025, and current instruments. Verify the precise liable entity, base, rate and exceptions before calculation.
+- Foreign-worker social-insurance coverage: check Article 2 of Law No. 41/2024/QH15 and its exceptions for foreign workers. Do not infer it solely from work-permit status.
+- Health insurance and other employment-related contributions: verify their own governing law and effective version. Do not assume they share the same registration period or contribution rules as social insurance.
 
-Modern payroll teams are increasingly expected to support:
+## Vietnam registration and filing safeguards
 
-- accurate, on-time payroll across multiple countries and entities
-- compliance that is explainable and defensible during external audits
-- payroll error rates measured and reduced through automation, not just rework
-- secure handling of sensitive compensation and tax data
-- close collaboration between HR, finance, and legal on payroll policy
-- a clear connection between payroll accuracy and employee trust
+- Article 28 of Law No. 41/2024/QH15 provides a 30-day period for the social-insurance registration obligations governed by that article. Confirm the exact trigger date, responsible party and worker category from the full text.
+- This 30-day period must not be presented as a blanket deadline for health insurance, unemployment insurance or PIT. Identify and cite each separate obligation.
+- From 1 January 2026, use Law No. 74/2025/QH15 for unemployment-insurance questions and verify current implementing rules.
+- From 1 July 2026, use Law No. 109/2025/QH15 for personal-income-tax questions and verify current implementing rules. For earlier periods, use the rules applicable to the earlier tax period.
+- Do not calculate contribution rates, caps or salary bases from memory. Cite the dated primary provision and state each employer and employee component separately.
 
-AI-assisted payroll anomaly detection and unified global payroll platforms are becoming major industry trends in 2026.
+## Payroll processing and calendars
 
-## Payroll ecosystem (2026)
-
-### Payroll processing platforms
-
-- ADP Workforce Now / ADP GlobalView
-- Workday Payroll
-- Deel / Remote (global contractor and EOR payroll)
-- Gusto
-- Paychex
-
-### Time, attendance, and overtime tracking
-
-- Kronos / UKG
-- Deputy
-- When I Work
-- BambooHR Time Tracking
-
-### Tax and statutory compliance tools
-
-- Vertex / Avalara for tax compliance
-- Local statutory filing portals (varies by country)
-- PEO/EOR providers for cross-border compliance
-
-### Benefits and total rewards integration
-
-- Workday HCM
-- SAP SuccessFactors
-- Rippling
-
-### AI-assisted payroll analytics and anomaly detection
-
-- ADP DataCloud
-- Visier
-- ChatGPT / Claude for payroll policy drafting and audit narrative analysis
-
-AI-assisted anomaly detection is rapidly changing how payroll teams catch errors before pay day rather than after.
-
-## Types of payroll roles
-
-### Payroll Specialist / Administrator
-
-Focuses on:
-
-- processing payroll cycles accurately and on time
-- handling employee payroll inquiries and corrections
-- maintaining payroll data accuracy in the HRIS
-- preparing payroll reports for finance reconciliation
-
-### Payroll Compliance Analyst
-
-Focuses on:
-
-- monitoring statutory and regulatory changes across jurisdictions
-- conducting payroll compliance audits
-- ensuring correct tax withholding and statutory contributions
-- preparing documentation for external audits and inspections
-
-### Payroll Manager / HR Operations Manager (Payroll Focus)
-
-Focuses on:
-
-- leading end-to-end payroll cycle management
-- managing relationships with payroll vendors and EOR partners
-- overseeing payroll system implementations and migrations
-- partnering with finance on payroll budgeting and reconciliation
-
-### Director / Head of Payroll
-
-Focuses on:
-
-- setting organization-wide payroll strategy and platform decisions
-- leading global payroll consolidation and standardization initiatives
-- advising the executive team on payroll risk and compliance exposure
-- building internal payroll capability and audit readiness across regions
+1. Establish input and approval cutoffs.
+2. Validate employee master data, attendance, leave, overtime, variable pay and one-off adjustments.
+3. Calculate each statutory contribution and tax item using the correct jurisdiction and period.
+4. Reconcile gross-to-net, employer liability, deductions and payment files.
+5. Obtain authorized approvals and preserve a change/audit trail.
+6. Reconcile payment confirmations and statutory filings.
+7. Review discrepancies and document corrective actions.
 
 ## Key prompts
 
@@ -138,7 +72,7 @@ Focuses on:
 
 ### Compliance and statutory calculations
 
-1. "Build a [payroll compliance checklist] for [running payroll in Vietnam] covering [social insurance, health insurance, unemployment insurance, and personal income tax]."
+1. "Build a [payroll compliance checklist] for [running payroll in Vietnam] covering social insurance, health insurance, unemployment insurance, personal income tax and trade-union funding, with a separate legal citation for each."
 2. "Design a [statutory deduction calculation guide] for [overtime pay] under [local labor law requirements]."
 3. "What are the most common [payroll compliance risks] during [rapid headcount growth], and how do I address them before an audit?"
 4. "Help me design a [payroll compliance audit plan] with [the right scope, sample size, and timeline] for [a year-end review]."
@@ -165,7 +99,6 @@ Focuses on:
 ### Payroll is highly detail- and compliance-sensitive
 
 Strong payroll professionals often need:
-
 - precision and attention to detail under recurring deadlines
 - working knowledge of local labor and tax law
 - comfort reconciling data across HRIS, time-tracking, and finance systems
@@ -175,7 +108,6 @@ Strong payroll professionals often need:
 ### An accurate pay run on paper ≠ a sustainable payroll process
 
 A candidate may:
-
 - process a single pay cycle correctly under close supervision
 - but still lack:
   - the compliance awareness to catch jurisdiction-specific statutory changes
@@ -186,7 +118,6 @@ A candidate may:
 ### Payroll compliance is not a one-time setup
 
 Strong payroll professionals understand that:
-
 - statutory rates and rules change and require ongoing monitoring
 - a clean audit once does not guarantee compliance going forward
 - payroll processes need reinforcement and periodic review, not a single setup
