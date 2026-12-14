@@ -271,4 +271,3 @@ Do not add a single combined SHUI percentage or one salary cap as an unqualified
 ### Social-insurance amendment watch
 
 Law No. 53/2026/QH16 amending the Social Insurance Law takes effect 1 March 2027, not 14 December 2026. Do not apply its new provisions to payroll or benefit decisions before the effective date. Its Article 2(2) contains a transition for benefit applications already received but unresolved before 1 March 2027. The source text used in this audit was obtained from a third-party legal repository and corroborated by a Government policy summary; an official standalone Government legal-record URL was not resolved, so confirm official publication metadata before using it in a live legal opinion.
-
