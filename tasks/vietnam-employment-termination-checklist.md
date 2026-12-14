@@ -41,10 +41,10 @@ Select the legally correct termination route and verify grounds, notice, employe
 
 - Labor Code No. 45/2019/QH14, consolidated by 18/VBHN-VPQH (12 February 2026): Articles 34–48, 113 and 169.
 - Decree No. 145/2020/NĐ-CP: Article 7, subject to current partial-effect status.
-- Government consolidated-text record: https://chinhphu.vn/?classid=0&docid=217002&pageid=27160
-- Official Gazette consolidated text: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm
-- Government / Ministry of Home Affairs answer on annual leave calculation (22 March 2026): https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm
-- Government / Ministry of Home Affairs answer on special notice periods (16 November 2026): https://baochinhphu.vn/thoi-han-bao-truoc-khi-don-phuong-cham-dut-hop-dong-lao-dong-102261113112235632.htm
+- Government consolidated-text record: <https://chinhphu.vn/?classid=0&docid=217002&pageid=27160>
+- Official Gazette consolidated text: <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm>
+- Government / Ministry of Home Affairs answer on annual leave calculation (22 March 2026): <https://baochinhphu.vn/lam-viec-chua-du-12-thang-tinh-ngay-nghi-phep-the-nao-102260319095651248.htm>
+- Government / Ministry of Home Affairs answer on special notice periods (16 November 2026): <https://baochinhphu.vn/thoi-han-bao-truoc-khi-don-phuong-cham-dut-hop-dong-lao-dong-102261113112235632.htm>
 
 ## Completion criteria
 
