@@ -45,6 +45,7 @@ Law 41/2024/QH15, Article 28, provides a 30-day period for the social-insurance 
 The former onboarding statement that SI and PIT registration were both universally due within 30 days was therefore unsafe. The 30-day SI period does not automatically create the same deadline for HI, UI or PIT.
 
 **Updated:**
+
 - `skills/hr-vietnam-context/SKILL.md` version 1.0.4
 - `skills/hr-onboarding/SKILL.md` version 1.0.3
 - `skills/hr-payroll/SKILL.md` version 1.0.2
@@ -62,6 +63,7 @@ Law 109/2025/QH15 was issued on 10 December 2025 and took effect on 1 July 2026.
 ### 4. Foreign-worker rules changed on 5 December 2026
 
 Government legal records and the official signed PDF establish that Decree 393/2026/NĐ-CP:
+
 - was issued on 20 October 2026;
 - took effect on 5 December 2026;
 - regulates foreign workers working in Vietnam; and
@@ -93,6 +95,7 @@ Independent legal sources and a published legal article continue to identify Art
 ## Cross-source research notes
 
 The review used:
+
 - Government legal records and signed PDFs as primary sources.
 - Vietnam Law Magazine and a peer-reviewed university law-journal commentary on discipline procedure.
 - LuatVietnam, ThuVienPhapLuat, expert accounting/legal advisories and law-firm analyses as independent secondary sources.
