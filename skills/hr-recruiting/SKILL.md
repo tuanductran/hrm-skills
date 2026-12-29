@@ -3,7 +3,7 @@ name: hr-recruiting
 description: "Help HR managers with end-to-end recruiting and talent acquisition. Use when asked to write or improve a job description for a role, create interview questions, screen resumes, develop employer branding, send offer letters, conduct reference checks, or any other recruiting and hiring task, or handle day-to-day recruiting tasks for a role."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR recruiting and talent acquisition
@@ -83,3 +83,9 @@ Comprehensive recruiting and talent acquisition support — from writing job des
 - Automate repetitive administrative tasks (scheduling, screening, basic emails) so recruiters can focus on candidate relationships.
 - In Vietnam, salary structures typically comprise base salary, allowances, and bonuses — candidates expect a transparent breakdown of each component during the offer stage.
 - Reference checking in Vietnam is often limited to formal employer references — supplement with informal network checks and always verify through at least two direct managers.
+
+## Sources & References
+
+- **ISO/TC 260 — ISO 30405:2023** (*Human resource management — Guidelines on recruitment*, replacing ISO 30405:2016): <https://committee.iso.org/sites/tc260/home/projects.html> and <https://cdn.standards.iteh.ai/samples/79488/828a632c373348139407d3eb227ddfe6/ISO-30405-2023.pdf> — covers planning, attraction, sourcing, assessment, selection, pre-boarding, data protection, and AI use in recruitment.
+- **CIPD** — *Recruitment process factsheet* (updated May 2026): <https://www.cipd.org/en/knowledge/factsheets/recruitment-factsheet/> — practical guidance on defining roles, attracting applicants, selection, and making appointments.
+- **Jurisdiction note:** Employment, privacy, anti-discrimination, and AI-screening rules vary by country and change over time. Verify local requirements (for Vietnam, also load [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md)).

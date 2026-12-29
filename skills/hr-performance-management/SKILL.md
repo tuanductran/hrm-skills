@@ -3,7 +3,7 @@ name: hr-performance-management
 description: "Help HR managers design, execute, and refine performance management systems. Use when asked to write performance reviews, create PIPs, design appraisal forms, set employee goals or OKRs, conduct 360-degree feedback, or build recognition and succession frameworks."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.2"
+  version: "1.1.0"
 ---
 
 # HR performance management
@@ -85,3 +85,9 @@ End-to-end performance management support — from goal setting and performance 
 - Calibrate across teams before finalizing ratings. Conduct calibration sessions with peer managers to align rating standards across departments, mitigate lenient or harsh grading tendencies, and maintain organizational fairness.
 - Establish clear, time-bound PIP milestones. Performance Improvement Plans must detail specific gap areas, expected outcomes, support resources, and 30/60/90-day evaluation checkpoints to provide genuinely supportive remediation.
 - Maintain comprehensive documentation across all performance stages — informal feedback and verbal warnings lack legal standing in strict labor law jurisdictions like Vietnam.
+
+## Sources & References
+
+- **CIPD** — *Performance management factsheet* (updated January 2026): <https://www.cipd.org/en/knowledge/factsheets/performance-factsheet/> — covers holistic performance management, objective setting, appraisals, feedback, learning, and performance-related pay.
+- **CIPD** — *Effective performance management: Guide for HR professionals* (published January 2025): <https://www.cipd.org/en/knowledge/guides/effective-performance-management/> — practical guide for line managers and HR practitioners.
+- **Safeguard note:** Document objective, job-related evidence for performance ratings and PIPs; obtain HR/Legal review before adverse employment actions.

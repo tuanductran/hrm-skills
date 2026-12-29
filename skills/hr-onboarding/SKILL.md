@@ -3,7 +3,7 @@ name: hr-onboarding
 description: "Help HR managers with employee onboarding and offboarding. Use when asked to create an onboarding plan, design orientation programs, build a buddy system, write onboarding checklists, conduct exit interviews, manage knowledge transfer, create offboarding processes, or any employee onboarding or offboarding task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.3"
+  version: "1.1.0"
 ---
 
 # HR onboarding and offboarding
@@ -89,3 +89,9 @@ Comprehensive onboarding and offboarding support — from designing onboarding p
 - For Vietnam personal income tax, apply Law No. 109/2025/QH15 from 1 July 2026 and check its implementing instruments. For earlier tax periods, identify the former rules and transition provisions.
 - For employee personal data in Vietnam, use Law No. 91/2025/QH15 and Decree No. 356/2025/NĐ-CP from 1 January 2026; apply the limited transition rules for qualifying pre-effective-date processing.
 - For foreign-worker onboarding actions from 5 December 2026, use Decree No. 393/2026/NĐ-CP, not the replaced Decree No. 219/2025/NĐ-CP. Check transition rules for applications and permits from before that date.
+
+## Sources & References
+
+- **CIPD** — *Employee induction guide* (published April 2025): <https://www.cipd.org/en/knowledge/guides/employee-induction/> — covers structured welcoming, settling in, role clarity, and early retention practices.
+- **ISO/TC 260 — ISO 30405:2023** (*Human resource management — Guidelines on recruitment*, pre-boarding phase): <https://committee.iso.org/sites/tc260/home/projects.html> — international guidance linking hiring decisions to pre-boarding.
+- **Jurisdiction note:** Statutory onboarding filings (contracts, social/health/unemployment insurance, tax registration, work permits) are country-specific. For Vietnam, pair with [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md).
