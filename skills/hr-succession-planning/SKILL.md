@@ -3,7 +3,7 @@ name: hr-succession-planning
 description: "Help HR business partners, talent management specialists, and people leaders understand, design, and run succession planning, leadership pipeline development, and critical role continuity programs. Use when asked to build a succession plan or bench strength framework, identify high-potential talent, assess leadership readiness, map critical roles, design a talent review or succession review process, run a 9-box calibration, build a leadership pipeline, create a development plan for a successor, or any succession planning, leadership continuity, and pipeline development task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR succession planning
@@ -208,3 +208,8 @@ The talent review is the diagnostic. The development plan, the stretch assignmen
 - Development conversations with high-potential employees should begin as early as reasonably possible after identification; an employee who is in the pipeline but never told or developed will likely leave before the opportunity arrives.
 - Succession data is most useful when paired with retention risk signals — a strong successor with low engagement and no development investment is a flight risk, not an asset.
 - The period immediately following a leadership transition deserves a dedicated post-transition stabilization plan; without one, newly promoted successors often struggle silently while the organization assumes the succession was a success because the role was filled.
+
+## Sources & References
+
+- **CIPD** — *Succession Planning factsheet* (updated December 2025): <https://www.cipd.org/en/knowledge/factsheets/succession-planning-factsheet/> — covers individual key-position planning, talent-pool approaches, development experiences, and alignment with future business strategy.
+- **CIPD** — *Talent management factsheet*: <https://www.cipd.org/en/knowledge/factsheets/talent-factsheet/> — contextualizes succession planning within broader talent governance.
