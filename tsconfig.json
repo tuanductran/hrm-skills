@@ -10,6 +10,6 @@
     "skipLibCheck": true,
     "types": ["bun"]
   },
-  "include": ["scripts/**/*.ts"],
+  "include": ["tools/**/*.ts"],
   "exclude": ["node_modules"]
 }
