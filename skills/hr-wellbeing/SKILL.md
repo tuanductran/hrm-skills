@@ -3,7 +3,7 @@ name: hr-wellbeing
 description: "Help HR business partners, wellbeing program managers, and people leaders understand, design, and run employee wellbeing, mental health, and work-life balance initiatives. Use when asked to design a wellbeing program, run a burnout risk assessment, build a mental health support plan, design a flexible work policy, respond to a wellbeing crisis, measure employee wellbeing, design a return-to-work plan after burnout leave, or any employee wellbeing, mental health, and work-life balance task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR employee wellbeing
@@ -212,3 +212,8 @@ The period immediately following a return from burnout or mental health leave is
 - Manager training should begin alongside program design, not after rollout; managers are most often the first to see early burnout signals, and waiting to train them until after a crisis reduces the program's effectiveness significantly.
 - Wellbeing measurement is most useful when paired with workload data — a disengagement or burnout signal often traces back to a structural workload issue, not a personal resilience problem alone.
 - The first 90 days after any return-to-work transition deserve a dedicated check-in cadence; without one, workload often quietly creeps back to pre-leave levels and increases relapse risk.
+
+## Sources & References
+
+- **ISO/TC 283 — ISO 45003:2021** (*Occupational health and safety management — Psychological health and safety at work — Guidelines for managing psychosocial risks*): <https://www.bsigroup.com/en-VN/products-and-services/standards/iso-45003-psychological-health-and-safety-at-work/> — global guidance for identifying, assessing, and controlling psychosocial risks (workload, role clarity, stress, isolation, harassment) alongside ISO 45001.
+- **Privacy note:** Health and mental-wellbeing disclosures are highly sensitive personal data. Limit access to authorized personnel and follow applicable data-protection law.

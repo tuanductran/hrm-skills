@@ -3,7 +3,7 @@ name: hr-diversity-inclusion
 description: "Help HR managers with diversity, equity, and inclusion initiatives. Use when asked to develop a diversity and inclusion strategy, create inclusive job descriptions, conduct unconscious bias training, build employee resource groups, measure diversity metrics, develop a DEI scorecard, or any diversity and inclusion task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR diversity, equity and inclusion
@@ -86,3 +86,8 @@ Comprehensive DEI support — from building diversity and inclusion strategies a
 - Address bias in systems and processes, not just in individuals — systemic changes create more durable equity.
 - Create psychological safety for diversity, equity, and inclusion conversations — employees need to feel safe to discuss these topics openly.
 - Set specific, measurable diversity, equity, and inclusion goals with accountability — what gets measured gets done.
+
+## Sources & References
+
+- **ISO/TC 260 — ISO 30415:2021** (*Human resource management — Diversity and inclusion*): <https://cdn.standards.iteh.ai/samples/71164/35c4bb5654bd45498a432e76ae73ca7c/ISO-30415-2021.pdf> — international guidance for embedding D&I into governance, culture, HR lifecycle processes, and accountability.
+- **Jurisdiction note:** Protected characteristics, affirmative action, and pay-transparency rules differ by country. Avoid unlawful quotas or inferences about sensitive traits; verify local law before acting.
