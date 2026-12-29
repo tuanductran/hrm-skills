@@ -3,7 +3,7 @@ name: hr-employee-engagement
 description: "Help HR managers with employee engagement strategies. Use when asked to improve employee engagement, design recognition programs, conduct engagement surveys, boost employee morale, reduce burnout, develop a culture strategy, create team-building activities, or any employee engagement task, or run an employee engagement survey or improve scores."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR employee engagement
@@ -86,3 +86,8 @@ Comprehensive employee engagement support — from designing engagement surveys 
 - Recognize frequently and specifically — general praise is less effective than timely, behavior-specific recognition.
 - Personalize engagement approaches — different employees are motivated by different things; one size does not fit all.
 - Measure engagement as a business metric alongside productivity and retention — it's a leading indicator of performance.
+
+## Sources & References
+
+- **CIPD** — *Employee Engagement & Motivation factsheet* (updated July 2025): <https://www.cipd.org/en/knowledge/factsheets/engagement-factsheet/> — examines drivers of engagement, job quality, management practice, and organizational outcomes.
+- **CIPD** — *Employee Voice factsheet* (updated November 2026): <https://www.cipd.org/en/knowledge/factsheets/voice-factsheet/> — covers individual and collective voice mechanisms supporting engagement.
