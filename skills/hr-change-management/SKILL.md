@@ -3,7 +3,7 @@ name: hr-change-management
 description: "Help HR leaders, change managers, and business partners design, lead, and sustain organizational change initiatives. Use when asked to design a change management plan, advise leadership on change communication, build a stakeholder engagement strategy, create a change readiness assessment, design training and enablement for change adoption, measure change success, or any task where HR needs to guide leaders and employees through organizational change."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR change management
@@ -187,3 +187,8 @@ The period immediately after launch is when adoption risk is highest. Effective 
 - Manager coaching should begin before launch, not after resistance surfaces; managers most likely to need support are often the least likely to ask for it proactively.
 - Change documentation is most useful when it is contemporaneous and specific — vague or after-the-fact documentation undermines credibility.
 - Stabilization is most effective when treated as a continuous process with leadership reinforcement, not a one-time checkpoint.
+
+## Sources & References
+
+- **CIPD** — *Change management factsheet* (updated October 2026): <https://www.cipd.org/en/knowledge/factsheets/change-management-factsheet/> — covers managing incremental and transformational change, risks of poorly managed change, and techniques to embed adoption.
+- **CIPD** — *Change management resources*: <https://www.cipd.org/en/topics/change-management/> — guides, case studies, and tools for people professionals supporting organizational change.

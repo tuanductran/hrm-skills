@@ -3,7 +3,7 @@ name: hr-workforce-planning
 description: "Help HR managers with workforce planning and strategy. Use when asked to create a workforce plan, conduct a skills gap analysis, develop a succession plan, build workforce models, analyze headcount, forecast long-term workforce needs, develop workforce diversity strategies, or any workforce planning task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR workforce planning
@@ -82,3 +82,8 @@ Comprehensive workforce planning support — from skills gap analyses, headcount
 - Build scenario plans for multiple futures (growth, flat, contraction) to stay agile.
 - Engage line managers actively in workforce planning — they hold the most critical information about team needs.
 - In high-turnover markets like Vietnam — particularly in IT, manufacturing, and hospitality — build rolling 90-day replacement pipelines and track flight risk indicators monthly rather than waiting for annual workforce reviews
+
+## Sources & References
+
+- **CIPD** — *Workforce planning factsheet*: <https://www.cipd.org/en/knowledge/factsheets/workforce-planning-factsheet/> — aligns organizational strategy with people strategy, scenario planning, "build/borrow/buy/bot" gap closure, and iterative evaluation.
+- **CIPD** — *Workforce planning resources*: <https://www.cipd.org/en/topics/workforce-planning/> — practical guides and tools for contingency and capacity planning.

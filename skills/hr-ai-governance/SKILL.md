@@ -3,7 +3,7 @@ name: hr-ai-governance
 description: "Help HR and compliance teams govern the responsible use of AI in HR processes, including hiring algorithms, monitoring tools, and policy design. Use when asked to design an AI governance policy for HR, assess bias risk in a hiring algorithm, write an AI use policy for HR, audit an HR AI tool, or similar HR AI governance tasks."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR AI governance
@@ -64,3 +64,9 @@ Helps HR and compliance teams govern the responsible, compliant use of AI tools 
 - Treating AI output as final without a meaningful human review step.
 - Failing to notify candidates or employees that an AI tool is involved in a decision affecting them.
 - Assuming one-time bias testing is sufficient without ongoing monitoring.
+
+## Sources & References
+
+- **NIST — Artificial Intelligence Risk Management Framework (AI RMF 1.0 & SI RMF 2.0 draft)**: <https://www.nist.gov/itl/ai-risk-management-framework> and <https://nvlpubs.nist.gov/nistpubs/ai/nist.ai.100-1.pdf> — risk-management framework for trustworthy AI (Note: NIST released the draft SI RMF 2.0 update in December 2026).
+- **European Commission — EU AI Act**: <https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai> — binding regulatory framework classifying AI systems used in employment, recruiting, and worker evaluation as high-risk with strict conformity, transparency, and human-oversight duties.
+- **Safeguard note:** Treat AI-assisted hiring, performance, and termination decisions as high-impact; require human oversight, bias testing, and Legal/Privacy sign-off before deployment.
