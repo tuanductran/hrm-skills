@@ -234,6 +234,26 @@ async function main(): Promise<void> {
     process.exitCode = 1;
     return;
   }
+  const referencedSkills = new Set<string>();
+  for (const file of [...works, ...tasks]) {
+    const content = await readFile(file, "utf8");
+    for (const match of content.matchAll(/skills\/(hr-[a-z0-9-]+)\/SKILL\.md/g)) {
+      if (match[1]) referencedSkills.add(match[1]);
+    }
+  }
+
+  let skillsWithUrls = 0;
+  let shortSkills = 0;
+  for (const [, skillFile] of skillFiles) {
+    const content = await readFile(skillFile, "utf8");
+    if (/https?:\/\//.test(content)) skillsWithUrls += 1;
+    if (content.split("\n").length < 80) shortSkills += 1;
+  }
+
+  console.log(`Quality summary (informational):`);
+  console.log(`- Skills with HTTP(S) citations: ${skillsWithUrls}/${skills.length}`);
+  console.log(`- Skills referenced by Works/Tasks: ${referencedSkills.size}/${skills.length}`);
+  console.log(`- Skills shorter than 80 lines: ${shortSkills}/${skills.length}`);
   console.log("Structural validation passed.");
 }
 
