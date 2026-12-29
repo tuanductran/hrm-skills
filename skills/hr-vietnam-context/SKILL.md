@@ -3,7 +3,7 @@ name: hr-vietnam-context
 description: "Vietnam-specific HR guidance covering the Labor Code, social insurance, health insurance, unemployment insurance, personal income tax, foreign-worker management, trade-union obligations, employee data protection, and workplace practices. Use for Vietnam employment contracts, onboarding, discipline, termination, statutory benefits, payroll compliance, work permits, and employee data handling. Verify the legal instruments in force on the relevant action date before giving conclusions."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.6"
+  version: "1.0.7"
 ---
 
 # HR Vietnam context
@@ -28,7 +28,7 @@ Vietnam-specific HR guidance for employment relationships, statutory insurance, 
 
 ## Core legal framework verified for this skill
 
-- Labor Code: Law No. 45/2019/QH14 and current implementing instruments. Check subsequent amendments and current decrees before using procedural details.
+- Labor Code: use the latest official consolidated text located for this review, No. 18/VBHN-VPQH dated 12 February 2026, consolidating Law No. 45/2019/QH14 and amendments listed in that instrument. This is a consolidation, not a replacement Code. Check for later amendments and the exact action date. The Government record and Official Gazette No. 131 confirm the consolidated document. For discipline, review Articles 117–128 and applicable Decree 145 provisions; for termination, Articles 34–48; for working time and leave, Articles 98 and 105–115.
 
 - Social Insurance: Law No. 41/2024/QH15, effective 1 July 2025; Decree No. 158/2025/NĐ-CP; and Law No. 53/2026/QH16 amending the Social Insurance Law, effective 1 March 2027. Law 53 Article 2(2) preserves the prior amended-law framework for benefit dossiers received but unresolved before that date, including amendments under Laws 73/2025, 84/2025, 113/2025 and 142/2025. Its standalone official legal-portal record was not conclusively resolved in this research; verify promulgation metadata before relying on it in a live case.
 
@@ -200,7 +200,7 @@ Official primary references:
 
 - Never state that SI/HI/UI/PIT registration universally shares a single 30-day deadline. Article 28 of Law 41/2024/QH15 supports the social-insurance registration deadline; separately verify the other obligations.
 
-- Never attribute the five-working-day disciplinary notice rule to Article 122. Verify Article 70 of Decree 145/2020/NĐ-CP and check later amendments.
+- Do not attribute the five-working-day disciplinary-hearing notice to Labor Code Article 122. Decree 145/2020/NĐ-CP Article 70(2)(a) states notice at least 05 working days before the meeting, and the employer must ensure the mandatory participants receive it. Decree 145 is partially effective; check the current status of each cited article and the competent provincial authority.
 
 - Do not use Decree 219/2025/NĐ-CP as the default current foreign-worker decree for actions from 5 December 2026. Check Decree 393/2026/NĐ-CP and transition rules.
 
@@ -235,6 +235,63 @@ Decree No. 393/2026/NĐ-CP has five chapters and 37 articles: Articles 8–18 de
 ### Payroll rate and salary-base boundary
 
 This phase did not complete primary-text verification of the full current SI/HI/UI rate and salary-base matrix for every worker category. Some secondary sources disagree in their breakdowns, and UI under Law No. 74/2025/QH15 allows rates up to 1% for employees and employers, with the actual rate governed by implementing rules. Keep hard-coded rate/cap tables out of the skill until the applicable current provisions for nationality, worker category, salary component and payroll period are checked. The 30-day period in Article 28 of Law 41/2024/QH15 remains specific to the SI registration obligation governed by that article; it is not a universal HI/UI/PIT deadline.
+
+## Phase 5 Labor Code and employee-relations controls — 14 December 2026
+
+### Consolidated Labor Code reference
+
+Use [18/VBHN-VPQH dated 12 February 2026](https://chinhphu.vn/?classid=0&docid=217002&pageid=27160), the official consolidated Labor Code text located for this review. Its Official Gazette record is [No. 18/VBHN-VPQH](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-468971.htm), Gazette No. 131 dated 28 February 2026. It is a consolidation of Law No. 45/2019/QH14 and amendments listed in its preamble, not a new replacement Code. Do not assume it is the latest text for a future-dated decision without checking later amendments.
+
+### Internal labor regulations and discipline
+
+- Every employer must issue internal labor regulations. Employers with 10 or more employees must have written rules and register them. Under Labor Code Articles 119–121, the registration dossier is due within 10 days of issuance; the competent authority has 7 working days to notify unlawful contents; registered rules generally take effect 15 days after the authority receives a complete dossier.
+- Under Decree 145/2020/NĐ-CP Article 69, employers with fewer than 10 employees are not required to issue written rules, but discipline and material-liability provisions must be agreed in employment contracts. Before issuing or amending rules, consult the grassroots employee representative organization where one exists; after issue, send them to that organization where applicable, notify all employees and display principal contents at necessary workplace locations.
+- Labor Code Article 122: the employer bears the burden of proving fault; the employee must be present and may defend themselves or use a lawyer/employee representative; the grassroots employee representative organization participates where the employee is a member; a legal representative participates for an employee under 15. Record the hearing in minutes. Apply protected-period restrictions and the prohibition on discipline where the employee lacked mental capacity or ability to control conduct.
+- Article 123: the general limitation is 6 months from the violation, or 12 months for violations directly related to employer finance, assets, technological secrets or business secrets. If the Article 122(4) protected period ends when the limitation has expired or has less than 60 days remaining, the limited extension under Article 123(2) may apply, but cannot exceed 60 days from the end of that protected period.
+- Article 124 permits reprimand, deferment of pay rise for up to 6 months, demotion and dismissal. Dismissal is limited to Article 125 grounds. Unauthorized absence for disciplinary dismissal is 5 cumulative days within 30 days or 20 cumulative days within 365 days without a legitimate reason. This is distinct from Article 36(1)(e), which permits employer unilateral termination after 5 consecutive working days of unjustified absence.
+- Article 127 prohibits bodily/dignitary abuse, fines or wage deductions as a substitute for discipline, and discipline for conduct not prescribed in valid internal regulations, the employment contract where applicable, or labor law.
+- Decree 145 Article 70(2)(a) requires the employer to notify all mandatory hearing participants at least 5 working days before the meeting, stating the meeting content, time, place, employee name and alleged violation, and ensuring receipt. Article 70(2)(b)–(c) covers confirmation and non-attendance; Article 70(3) governs minutes; Article 70(4) governs the decision and service. The five-working-day notice is in Decree 145 Article 70, not Labor Code Article 122.
+- Decree 145/2020/NĐ-CP is marked partially effective in the national legal database. This review specifically checked Articles 7, 66, 69 and 70; do not assume the whole decree is unchanged. Verify the current applicability of the provision and provincial competent authority at the filing/action date.
+
+### Termination and workforce reduction
+
+- Classify the legal route before drafting: Article 34 termination event, mutual agreement, employee unilateral termination (Article 35), employer unilateral termination (Article 36), disciplinary dismissal (Article 125), or workforce reduction (Articles 42–44). These routes have different grounds, notice and payment consequences.
+- Employee notice under Article 35 is generally 45 days for an indefinite-term contract, 30 days for a fixed-term contract from 12 to 36 months, or 3 working days for a fixed-term contract under 12 months. Article 35(2) contains immediate-termination exceptions; verify the exact fact pattern rather than assuming notice is always required.
+- For employer unilateral termination, verify an Article 36(1) ground. For cases at points a, b, c, đ and g of Article 36(1), the employer must give the notice prescribed in Article 36(2): 45 days (indefinite-term), 30 days (fixed-term 12–36 months), or 3 working days (fixed-term under 12 months and the specified illness/injury case). Article 36(3) removes advance notice for the cases at points d and e of Article 36(1). Article 37 restricts unilateral termination during specified medical treatment, approved leave, pregnancy, maternity and child-under-12-month periods.
+- Decree 145 Article 7 has special notice for listed special occupations and work: 120 days for indefinite-term or fixed-term contracts of at least 12 months, or at least one-quarter of the contract term for fixed-term contracts under 12 months. The list includes flight crew, certain aircraft maintenance/repair/flight-operations personnel, enterprise managers as legally defined, and specified seafarers. Do not infer that every manager or aviation employee is covered; verify the precise Article 7 category.
+- For restructuring, technological change or economic reasons affecting employees, apply Articles 42–44: genuine grounds, a labor-utilization plan, consultation with the employee representative organization where required, priority for retraining where suitable work exists, public notice of the approved plan within 15 days, and the 30-day notices specified by Article 42(6). Verify the current provincial authority.
+- Severance (Article 46) and job-loss allowance (Article 47) have different eligibility, service-period deductions and wage bases. The general severance rate is one-half month's wage per qualified working year; the general job-loss allowance rate is one month's wage per qualified working year with a minimum of two months' wage. Calculate only after checking the qualifying termination route, 12-month service threshold, UI participation and previously paid allowances, and the relevant average contract wage over the last 6 consecutive months.
+- Article 48 requires settlement within 14 working days after termination, extended to no more than 30 days only in listed exceptional circumstances. Complete insurance confirmation, return originals retained by the employer, and provide work-related document copies upon employee request. Pay unused annual leave when Article 113(3) applies; under Decree 145 Article 67(3), calculate that payment using the contractual wage of the month immediately preceding the month of termination or job loss.
+
+### Working time, overtime and leave
+
+- Normal working time under Article 105 is at most 8 hours per day and 48 hours per week. Where weekly scheduling applies, the daily maximum is 10 hours and the weekly maximum remains 48 hours. The State encourages a 40-hour week; this is not the general statutory maximum.
+- Night work is 22:00–06:00 under Article 106. Overtime generally requires employee consent. Article 107 sets the usual limit at 50% of normal daily hours; where normal hours are arranged by week, normal plus overtime must not exceed 12 hours per day; overtime must not exceed 40 hours per month and 200 hours per year. The 300-hour annual exception is only for the listed sectors/cases and requires written notice to the competent provincial labor authority under Article 107(4). For the high-tech-park cases stated in Decree 145 Article 62(4), inserted by Decree 10/2024 Article 49(3), the employer must also notify the high-tech park management board using the timing/form requirements in Article 62(2)–(3). Verify both notice routes and the actual authority before filing. Article 108 is a narrow special-case provision, not a routine overtime exemption.
+- Article 98 minimum overtime pay is 150% on normal working days, 200% on weekly rest days and 300% on paid public holidays (excluding the holiday pay already due to daily-paid employees). Night work adds at least 30%; night overtime also has an additional 20% component. Calculate the correct wage basis and cumulative components for the actual schedule.
+- Weekly rest under Article 111 is generally at least 24 consecutive hours; where the work cycle prevents weekly rest, the average must be at least 4 days off per month. For the as-of-2026 holiday position, 24 November is already a paid day off under Article 2(1) of Resolution 28/2026/QH16, effective 1 July 2026. Law 52/2026/QH16 takes effect on 1 March 2027 and amends Labor Code Article 112 to include 27 July and 24 November; do not apply that amendment before its effective date. Foreign employees also receive one traditional national day and one national day of their country.
+- Annual leave after 12 months under Article 113 is 12 working days in normal conditions, 14 for listed employee/work categories and 16 for the listed particularly arduous/toxic/dangerous work. Article 114 adds one day per 5 years with the same employer.
+- Under Decree 145 Article 66, annual leave for employees working less than 12 months in a year is calculated as (annual entitlement plus seniority leave, if any) / 12 × actual months worked in that year. A partial month counts as one month when working days plus paid leave reach at least 50% of the month's normal working days. The Government / Ministry of Home Affairs confirmed on 22 March 2026 that the formula applies to all cases of less than 12 months in the year, without distinguishing whether the reason is joining or leaving.
+- Pay unused annual leave on termination/job loss where Article 113(3) applies; preserve the leave ledger and calculation evidence.
+
+### Subsequent statutory changes already enacted — effective 1 March 2027
+
+Law No. 52/2026/QH16 was passed on 21 November 2026 and takes effect on 1 March 2027. Its Labor Code amendments include:
+
+- Article 73(4): the Minister of Home Affairs prescribes the procedures for establishing, functions, duties and operation of multi-enterprise collective bargaining councils.
+- Article 112: adds 27 July (National Gratitude Day and War Invalids and Martyrs Day) and 24 November (Vietnam Culture Day) as paid holidays. Note that 24 November 2026 is already a paid holiday under Resolution 28/2026/QH16, effective 1 July 2026; Law 52 adds the rule to Article 112 from 1 March 2027.
+- Article 119(5): the head of the provincial-level specialist agency responsible for labor may, depending on conditions, authorize commune-level People's Committee chairpersons to register internal labor regulations. This is a power to delegate, not an automatic nationwide transfer of every registration to commune level.
+
+Do not apply these Law 52 amendments before 1 March 2027. Confirm the relevant implementing instruments and whether a delegation has actually been made in the employer's province before choosing the receiving authority.
+
+Sources: [Official legal record for Law 52/2026/QH16](https://bcy.gov.vn/?p_steering=221140&pageid=27218), [Government explanation of the 2026 legal changes](https://xaydungchinhsach.chinhphu.vn/nhung-diem-moi-cua-04-luat-thuoc-linh-vuc-noi-vu-da-duoc-quoc-hoi-thong-qua-119261212075049128.htm), [Resolution 28/2026/QH16 status and text](https://vanban.org/van-ban/nghi-quyet-28-2026-qh16-phat-trien-van-hoa-viet-nam), and [Ministry of Home Affairs Employment Department Letter 2625/CVL-ĐKLĐ (6 November 2026)](https://cdn.thuvienphapluat.vn/uploads/tintuc/2026/11/18/cong-van-2625-cvl-dkld-ngay-van-hoa-viet-nam-nam-2026.pdf).
+
+### Phase 5 work products
+
+- [Vietnam labor-discipline checklist](../../tasks/vietnam-labor-discipline-checklist.md)
+- [Vietnam employment-termination checklist](../../tasks/vietnam-employment-termination-checklist.md)
+- [Vietnam working-time and leave audit](../../tasks/vietnam-working-time-leave-audit.md)
+- [Vietnam labor-relations compliance workflow](../../works/vietnam-labor-relations-compliance.md)
+- [Phase 5 legal audit](../../docs/vietnam-hr-legal-audit-phase-5.md)
 
 ## Phase 4 statutory change watch — 14 December 2026
 
