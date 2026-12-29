@@ -3,7 +3,7 @@ name: hr-payroll
 description: "Help HR operations specialists, payroll administrators, and compensation teams understand, design, and run payroll processing, compliance, and payroll-related HR operations. Use when asked to set up a payroll process, run a payroll compliance audit, design a payroll calendar, handle a payroll discrepancy, build a payroll onboarding checklist, calculate overtime and statutory deductions, design a multi-country payroll process, or any payroll administration, compliance, and operations task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.4"
+  version: "1.1.0"
 ---
 
 # HR payroll
@@ -296,3 +296,9 @@ The decree was issued on 27 November 2026 and takes effect on 1 February 2027. A
 ### Contribution deadlines are separate from rates
 
 Article 28 of Law 41/2024/QH15 provides a 30-day period for the SI registration obligations covered by that article. Do not apply this as a universal HI/UI/PIT filing deadline. Determine each registration, declaration, remittance and finalization obligation from its own current instrument and trigger event.
+
+## Sources & References
+
+- **International Labour Organization (ILO)** — *International Labour Standards on Wages*: <https://www.ilo.org/international-labour-standards/international-labour-standards-wages> — covers Protection of Wages Convention, 1949 (No. 95), Minimum Wage Fixing Convention, 1970 (No. 131), Equal Remuneration Convention, 1951 (No. 100), and Protection of Workers' Claims (Employer's Insolvency) Convention, 1992 (No. 173).
+- **International Labour Organization (ILO)** — *Wages topic hub*: <https://www.ilo.org/topics-and-sectors/wages> — global evidence-based guidance on minimum wages, wage bargaining, and pay gaps.
+- **Jurisdiction note:** Payroll taxes, social insurance ceilings, overtime multipliers, and payslip rules are strictly jurisdiction-specific and time-sensitive. For Vietnam payroll compliance, also load [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md) and confirm current statutory rates.

@@ -3,7 +3,7 @@ name: hr-interviewing
 description: "Help HR managers, recruiters, hiring managers, and interview panels design structured, competency-based interview questions, interview guides, and evaluation scorecards for any role. Use when asked to design structured interview questions or scoring rubrics, design a structured interview, generate behavioral questions, build an interview scorecard, evaluate candidates consistently, reduce interview bias, or any interview planning and assessment task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR interviewing
@@ -258,3 +258,9 @@ Also avoid:
 - Use follow-up questions to explore depth, ownership, and decision-making — a well-placed 'what was your specific role in that?' or 'what would you do differently?' reveals far more than the initial answer.
 - Evaluate the quality and specificity of evidence candidates provide, not their confidence or presentation style — articulate candidates can mask thin experience, and quieter candidates may have stronger track records.
 - Focus on behaviors, reasoning, and observable evidence, and score responses independently before interviewer calibration meetings.
+
+## Sources & References
+
+- **ISO/TC 260 — ISO 30405:2023** (*Human resource management — Guidelines on recruitment*, assessment and selection phases): <https://cdn.standards.iteh.ai/samples/79488/828a632c373348139407d3eb227ddfe6/ISO-30405-2023.pdf> — defines assessment as measuring work-related knowledge, skills, abilities, and other relevant characteristics fairly and consistently.
+- **CIPD** — *Recruitment process factsheet* (updated May 2026): <https://www.cipd.org/en/knowledge/factsheets/recruitment-factsheet/> — outlines structured selection and appointment practices.
+- **Safeguard note:** Avoid questions regarding protected or sensitive characteristics unless legally permitted and strictly job-related. Confirm local employment-law limits with HR/Legal before finalizing interview guides.

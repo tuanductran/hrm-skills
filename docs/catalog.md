@@ -1,6 +1,6 @@
 # HRM Skills Library Catalog
 
-Generated index of **127 Skills**, **20 Works**, and **19 Tasks** in `hrm-skills`.
+Generated index of **127 Skills**, **21 Works**, and **22 Tasks** in `hrm-skills`.
 
 ## Quick navigation
 
@@ -152,7 +152,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-mergers-acquisitions`](../skills/hr-mergers-acquisitions/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-post-merger-integration`](../skills/hr-post-merger-integration/SKILL.md) | `1.0.1` | 65 | No | 0 |
 | [`hr-risk-management`](../skills/hr-risk-management/SKILL.md) | `1.0.1` | 68 | No | 0 |
-| [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | `1.0.6` | 257 | Yes | 2 |
+| [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | `1.0.7` | 314 | Yes | 6 |
 
 ### HR Analytics, Technology & AI (20)
 
@@ -202,7 +202,8 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [Work: Governing an AI-assisted screening rollout](../works/responsible-ai-screening.md) | `ai-governance` | [`hr-ai-governance`](../skills/hr-ai-governance/SKILL.md) | 60 |
 | [Work: Turning a skills gap into a reskilling plan](../works/skills-gap-reskilling-plan.md) | `skills-intelligence` | [`hr-skills-intelligence`](../skills/hr-skills-intelligence/SKILL.md) | 60 |
 | [Work: Building a structured and bias-aware interview panel](../works/structured-interview-panel.md) | `interviewing` | [`hr-interviewing`](../skills/hr-interviewing/SKILL.md) | 276 |
-| [Work: Onboarding employees in Vietnam with compliance gates](../works/vietnam-onboarding-compliance.md) | `vietnam-context` | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | 132 |
+| [Work: Vietnam labor-relations compliance](../works/vietnam-labor-relations-compliance.md) | `vietnam-context` | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | 118 |
+| [Work: Onboarding employees in Vietnam with compliance gates](../works/vietnam-onboarding-compliance.md) | `vietnam-context` | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | 143 |
 
 ## Tasks
 
@@ -226,4 +227,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [Task: Run a skills gap analysis](../tasks/skills-gap-analysis.md) | `skills-taxonomy` | [`hr-skills-taxonomy`](../skills/hr-skills-taxonomy/SKILL.md) | 52 |
 | [Task: Create structured interview questions](../tasks/structured-interview-questions.md) | `interviewing` | [`hr-interviewing`](../skills/hr-interviewing/SKILL.md) | 52 |
 | [Task: Assess succession readiness for a critical role](../tasks/succession-readiness-review.md) | `succession-planning` | [`hr-succession-planning`](../skills/hr-succession-planning/SKILL.md) | 52 |
+| [Task: Review a Vietnam employment termination](../tasks/vietnam-employment-termination-checklist.md) | `vietnam-context` | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | 58 |
+| [Task: Review a Vietnam labor-discipline case](../tasks/vietnam-labor-discipline-checklist.md) | `vietnam-context` | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | 57 |
 | [Task: Prepare a Vietnam foreign-worker checklist](../tasks/vietnam-work-permit-checklist.md) | `vietnam-context` | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | 97 |
+| [Task: Audit working time, overtime and leave in Vietnam](../tasks/vietnam-working-time-leave-audit.md) | `vietnam-context` | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | 58 |
