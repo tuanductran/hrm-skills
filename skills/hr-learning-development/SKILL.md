@@ -3,7 +3,7 @@ name: hr-learning-development
 description: "Help HR business partners, L&D managers, and people development leaders understand, design, and run learning and development programs, skills gap analyses, career development frameworks, leadership development tracks, onboarding programs, and learning culture initiatives. Use when asked to design a learning program, run a skills gap analysis for learning program design, build a career development framework, design a leadership development track, build an onboarding program, respond to a capability gap crisis, measure L&D effectiveness, design a learning culture strategy, or any employee learning, skills development, or talent capability task, or design an L&D strategy or program."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR learning and development
@@ -214,3 +214,8 @@ The period immediately following initial onboarding is when capability gaps and 
 - Manager reinforcement should begin alongside program design, not after rollout; managers are most often the critical link between formal learning and on-the-job application, and waiting to engage them until after launch reduces program effectiveness significantly.
 - L&D measurement is most useful when paired with business outcome data — a capability gap or engagement signal often traces back to a structural workload or role clarity issue, not a learning motivation problem alone.
 - The first 90 days after any learning program or onboarding launch deserve a dedicated check-in cadence; without one, new skills often quietly fail to transfer as day-to-day workload pressure returns.
+
+## Sources & References
+
+- **CIPD** — *Learning and development strategy and policy factsheet* (updated August 2025): <https://www.cipd.org/en/knowledge/factsheets/strategy-development-factsheet/> — aligns L&D strategy, policy, and capability building with organizational goals.
+- **CIPD** — *Learning and development topic hub*: <https://www.cipd.org/en/topics/learning-development/> — evidence-based resources and practice guides for L&D professionals.

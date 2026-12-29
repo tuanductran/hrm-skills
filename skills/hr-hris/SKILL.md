@@ -3,7 +3,7 @@ name: hr-hris
 description: "Help HR managers, HR operations teams, and recruiters understand HRIS (Human Resource Information Systems), including HRIS platforms, implementation and migration, system integrations, employee data management, HR automation, and HRIS-related hiring. Use when asked to explain HRIS, choose an HRIS platform, implement or migrate an HRIS, screen HRIS analysts or managers, understand HR system integrations, configure HRIS to automate HR workflows, evaluate HRIS vendors, or any HR technology and systems task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR information systems
@@ -337,3 +337,8 @@ rather than choosing a platform based on brand recognition alone.
 - Vendor demos are optimized to look impressive — always ask for a reference customer of similar size and complexity to your company.
 - Native HRIS reporting is often sufficient for smaller companies; dedicated people analytics platforms usually only pay off once headcount and reporting complexity grow significantly.
 - Treat data governance (who can see and edit what) as a first-class requirement from day one of implementation, not an afterthought added after go-live.
+
+## Sources & References
+
+- **ISO/TC 260 — ISO 30414:2025** (*Human resource management — Requirements and recommendations for human capital reporting and disclosure*, 2nd edition, published August 2025, replacing ISO 30414:2018): <https://committee.iso.org/sites/tc260/home/news/content-left-area/news-and-updates/iso-30414-2025-strengthening-hum.html> and <https://cdn.standards.iteh.ai/samples/iso/iso-30414-2025/706f3a1a4a354a5788dd795b95207385/iso-30414-2025.pdf> — covers human capital reporting areas, data governance, and core metrics that HRIS data models should support.
+- **Privacy note:** HRIS systems process sensitive personal data. Apply jurisdiction-specific data-protection controls (for Vietnam, verify current rules via [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md)).

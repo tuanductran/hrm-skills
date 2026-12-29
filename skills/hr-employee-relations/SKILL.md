@@ -3,7 +3,7 @@ name: hr-employee-relations
 description: "Help HR managers with employee relations matters. Use when asked to handle a grievance, conduct an exit interview, manage workplace investigations, create a remote work policy, write employee contracts, manage accommodations, conduct satisfaction surveys, or any employee relations task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR employee relations
@@ -83,3 +83,9 @@ Comprehensive employee relations support — from managing workplace investigati
 - Use exit interview data systematically — aggregate themes quarterly to identify systemic issues.
 - Proactively conduct stay interviews to address retention risks before employees decide to leave.
 - In Vietnam, the Labor Code requires specific documentation for disciplinary actions and termination — ensure all steps follow the correct legal procedures to avoid disputes
+
+## Sources & References
+
+- **CIPD** — *Employee Relations factsheet* (updated July 2025): <https://www.cipd.org/en/knowledge/factsheets/relations-employees-factsheet/> — addresses individual and collective employment relationships, workplace conflict resolution, and consultation.
+- **CIPD** — *Employee Voice factsheet* (updated November 2026): <https://www.cipd.org/en/knowledge/factsheets/voice-factsheet/> — guidance on informing and consulting workers through representative and direct channels.
+- **Jurisdiction note:** Labor relations, trade unions, collective bargaining, and disciplinary procedures are strictly jurisdiction-specific. For Vietnam, load [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md) and escalate formal disputes to Legal.

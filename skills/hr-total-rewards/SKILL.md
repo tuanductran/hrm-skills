@@ -3,7 +3,7 @@ name: hr-total-rewards
 description: "Help HR managers, compensation analysts, benefits specialists, and total rewards leaders understand, design, and communicate total rewards programs. Use when asked to design a compensation structure, build a salary band, run a pay equity analysis, design a benefits package, create a total rewards statement, benchmark compensation against market, design an incentive plan, build a job leveling framework for total rewards and pay equity, calculate compa-ratio, or any compensation, benefits, and total rewards task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR total rewards
@@ -340,3 +340,9 @@ A benefits package with excessive choice can create decision fatigue and lower p
 - When designing incentive plans, model the plan against multiple performance scenarios before launch — a commission structure that looks reasonable on paper can create unintended behavior or budget overruns under real performance distributions.
 - Pay transparency regulation is expanding rapidly across jurisdictions; total rewards teams that build defensible, well-documented pay structures proactively are far better positioned than those reacting after a law takes effect.
 - Avoid designing compensation philosophy in isolation from Finance and Legal — total rewards decisions carry budget and regulatory implications that require their input from the earliest stages, not just final sign-off.
+
+## Sources & References
+
+- **CIPD** — *Strategic & Total Reward factsheet* (updated July 2026): <https://www.cipd.org/en/knowledge/factsheets/strategic-total-factsheet/> — defines total reward across tangible and intangible work elements within an integrated reward strategy.
+- **CIPD** — *Reward factsheet* (updated December 2026): <https://www.cipd.org/en/knowledge/factsheets/reward-factsheet/> — covers pay structures, variable pay, benefits, non-financial rewards, and total reward governance.
+- **Jurisdiction note:** Statutory pay, tax treatment of benefits, and equal-pay obligations vary by country. For Vietnam, pair with [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md).
