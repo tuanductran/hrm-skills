@@ -3,7 +3,7 @@ name: hr-compliance
 description: "Help HR managers with HR compliance and workplace policies. Use when asked to write an employee handbook, develop OSHA compliance, manage EEO compliance, handle FMLA, conduct a compliance audit, create background check policies, develop immigration compliance strategies, or any HR compliance task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR compliance and workplace policies
@@ -87,3 +87,9 @@ Comprehensive HR compliance support — from OSHA, EEO, FMLA, and HIPAA complian
 - Conduct periodic self-audits of I-9s, pay practices, and accommodation files before regulatory audits.
 - Keep current on regulatory changes — employment law evolves rapidly and non-compliance can be costly.
 - In Vietnam, the Labor Code and Social Insurance Law mandate employer contributions to social insurance, health insurance, and unemployment insurance — ensure these obligations are met accurately and on time.
+
+## Sources & References
+
+- **International Labour Organization (ILO)** — *Fundamental Principles and Rights at Work* (1998 Declaration, amended 2022): <https://www.ilo.org/topics-and-sectors/fundamental-principles-and-rights-work> — covers freedom of association and collective bargaining, elimination of forced/child labour, non-discrimination, and safe/healthy working environments.
+- **International Labour Organization (ILO)** — *Conventions, Protocols and Recommendations*: <https://www.ilo.org/international-labour-standards/conventions-protocols-and-recommendations> — reference guide to fundamental, governance, and technical labour standards (searchable via NORMLEX: <https://www.ilo.org/international-labour-standards>).
+- **Jurisdiction note:** International labour standards are implemented through national law. Always verify current domestic statutes and obtain qualified legal review (for Vietnam, load [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md)).

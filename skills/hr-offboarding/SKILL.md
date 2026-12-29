@@ -3,7 +3,7 @@ name: hr-offboarding
 description: "Help HR teams design and execute effective offboarding processes for voluntary and involuntary departures. Use when asked to create an offboarding checklist, conduct exit interviews, manage employee separations, handle involuntary terminations, build an alumni program, or similar departure management tasks."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR offboarding
@@ -64,3 +64,9 @@ Design and execute offboarding programs that protect the organization, support d
 - Systematically analyze exit data quarterly to connect departure patterns to retention strategy.
 - For involuntary separations, prepare the manager thoroughly—the conversation itself affects team morale beyond the individual.
 - Build knowledge transfer into the offboarding timeline from day one of the notice period.
+
+## Sources & References
+
+- **CIPD** — *Redundancy factsheet* (updated April 2026): <https://www.cipd.org/uk/knowledge/factsheets/redundancy-factsheet/> — outlines planning, consultation, fair selection, alternative employment, appeals, and redundancy pay principles.
+- **CIPD** — *Managing the redundancy process guide* (updated April 2026): <https://www.cipd.org/uk/knowledge/guides/managing-the-redundancy-process/> — step-by-step process guidance for compassionate and compliant exits.
+- **Jurisdiction note:** Notice periods, severance, termination grounds, and final-pay deadlines are strictly jurisdiction-specific. For Vietnam, also load [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md) and escalate contested terminations to Legal.

@@ -3,7 +3,7 @@ name: hr-compensation-benefits
 description: "Help HR managers with compensation and benefits programs. Use when asked to analyze compensation data, design a bonus plan, create benefits programs, conduct a job evaluation, write a compensation philosophy, calculate pay rates, develop retention strategies, or any compensation and benefits task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR compensation and benefits
@@ -84,3 +84,9 @@ Comprehensive compensation and benefits support — from pay analysis, salary su
 - Ensure all compensation decisions are documented and defensible against pay equity claims.
 - Design incentive plans with clear, measurable metrics that employees can directly influence.
 - Tailor benefits offerings to the demographics and preferences of your workforce through annual surveys.
+
+## Sources & References
+
+- **CIPD** — *Employee Benefits factsheet* (updated November 2025): <https://www.cipd.org/en/knowledge/factsheets/benefits-factsheet/> — practical guidance on designing and implementing employee benefits as part of an integrated reward strategy.
+- **CIPD** — *Reward factsheet* (updated December 2026): <https://www.cipd.org/en/knowledge/factsheets/reward-factsheet/> — covers pay structures, variable pay, benefits, and non-financial rewards.
+- **Jurisdiction note:** Statutory benefit mandates and tax treatments vary by country. For Vietnam, pair with [`hr-vietnam-context`](../hr-vietnam-context/SKILL.md).

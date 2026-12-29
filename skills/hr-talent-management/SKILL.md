@@ -3,7 +3,7 @@ name: hr-talent-management
 description: "Help HR managers, HRBPs, L&D leads, and people operations teams understand, design, and execute talent management systems. Use when asked to build a succession planning component within talent management, design a performance management framework, identify high potential employees, create a career path, build a competency model, improve internal mobility, design a talent management review and calibration process, measure employee engagement, develop a retention strategy, run a 9-box assessment, or any talent development and workforce planning task."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR talent management
@@ -363,3 +363,8 @@ Competency models with 30+ competencies create confusion rather than clarity. Ef
 - Internal mobility is one of the highest-ROI retention tools available — employees who make one internal move in their first two years are significantly more likely to stay long-term.
 - Engagement survey results should always be shared with employees alongside a clear action commitment from leadership — running surveys without visible follow-through consistently lowers future participation and trust.
 - Avoid building talent programs that only HR understands and uses — effective talent management systems are designed so that managers and employees can navigate them independently.
+
+## Sources & References
+
+- **CIPD** — *Talent management factsheet* (updated November 2025): <https://www.cipd.org/en/knowledge/factsheets/talent-factsheet/> — covers the six-stage talent management loop (attraction, identification, development, engagement, retention, and deployment) aligned to business strategy.
+- **CIPD** — *Succession Planning factsheet*: <https://www.cipd.org/en/knowledge/factsheets/succession-planning-factsheet/> — links talent pools and career development to business-critical role continuity.
