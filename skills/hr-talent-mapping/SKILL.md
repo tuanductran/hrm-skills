@@ -3,7 +3,7 @@ name: hr-talent-mapping
 description: "Help TA leaders and workforce planners build individual-level talent maps that track named candidates, internal successors, and external targets against current and future roles. Use when asked to map talent against future roles, build a bench for [role], track external talent for succession, create a talent pipeline map, or identify named candidates for a future opening."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Talent mapping
@@ -55,3 +55,20 @@ Track named individuals — internal successors and external targets — against
 - Coordinate closely with succession planning so internal and external maps use the same readiness language and don't create conflicting signals.
 - Respect candidate relationships — repeated informal check-ins without a real opportunity can feel exploitative; be transparent about intent when engaging mapped candidates.
 - Prioritize mapping effort on roles with real business risk (critical, hard-to-fill, or single point of failure) rather than mapping everything equally.
+
+## Operational checklist
+
+- Align target companies, adjacent industries, and geographic scope with hiring-manager priorities.
+- Record role title, core capabilities, seniority proxy, and public source date (avoid stale unverified profiles).
+- Segment maps into immediate pipeline, future succession, and competitive-benchmark views.
+- Review maps quarterly to refresh market shifts, layoffs, expansions, and compensation signals.
+
+## Limitations and escalation
+
+- Never infer or store protected characteristics, health data, or private financial information in talent maps.
+- Escalate cross-border data collection or scraping questions to Privacy/Legal before storing profiles in a CRM/ATS.
+
+## Sources & References
+
+- **ISO/TC 260 — ISO 30405:2023** (*Human resource management — Guidelines on recruitment*, planning and sourcing): <https://committee.iso.org/sites/tc260/home/projects.html>
+- **CIPD** — *Recruitment process factsheet* (updated May 2026): <https://www.cipd.org/en/knowledge/factsheets/recruitment-factsheet/>

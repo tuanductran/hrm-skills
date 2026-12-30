@@ -3,7 +3,7 @@ name: hr-accessibility-accommodation
 description: "Help HR and people ops teams design and manage workplace accessibility and disability accommodation as a first-class, proactive practice, not just an ADA compliance checklist. Use when asked to design an accommodation request process, handle a disability accommodation request, make our hiring process more accessible, audit our workplace for accessibility, or train managers on supporting accommodations."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Accessibility & disability accommodation
@@ -62,3 +62,20 @@ Design and manage workplace accessibility and disability accommodation as a proa
 - Respond to accommodation requests promptly; delay itself can create legal risk and signals the request isn't being taken seriously.
 - Involve legal or occupational health for complex or ambiguous cases, but don't default every request to a formal legal process — most accommodations are straightforward and shouldn't feel like a legal proceeding to the employee.
 - Review accommodation decisions periodically for consistency across similar situations, since inconsistent handling is a common source of both unfairness and legal exposure.
+
+## Operational checklist
+
+- Distinguish universal accessibility (removing barriers for all) from individualized reasonable accommodation.
+- Focus interactive discussions on essential job functions and functional adjustments—not intrusive medical details.
+- Document request date, agreed adjustment, implementation owner, target date, and review cadence.
+- Re-evaluate accommodations after role changes, tool upgrades, or relocation.
+
+## Limitations and escalation
+
+- Keep medical or disability documentation strictly confidential and separated from general personnel files.
+- Escalate undue-burden assessments or contested denials to HRBP and qualified Legal counsel.
+
+## Sources & References
+
+- **International Labour Organization (ILO)** — *Disability and work*: <https://www.ilo.org/topics-and-sectors/disability-and-work> — clarifies Universal Design vs. reasonable accommodation.
+- **International Labour Organization (ILO)** — *Promoting diversity and inclusion through workplace adjustments: A practical guide*: <https://www.ilo.org/publications/promoting-diversity-and-inclusion-through-workplace-adjustments-practical>
