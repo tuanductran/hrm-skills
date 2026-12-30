@@ -26,17 +26,17 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-job-description`](../skills/hr-job-description/SKILL.md) | `1.0.1` | 240 | No | 1 |
 | [`hr-market-mapping`](../skills/hr-market-mapping/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-offer-management`](../skills/hr-offer-management/SKILL.md) | `1.0.1` | 65 | No | 1 |
-| [`hr-passive-candidate-engagement`](../skills/hr-passive-candidate-engagement/SKILL.md) | `1.0.1` | 58 | No | 1 |
+| [`hr-passive-candidate-engagement`](../skills/hr-passive-candidate-engagement/SKILL.md) | `1.1.0` | 75 | Yes | 1 |
 | [`hr-recruiting`](../skills/hr-recruiting/SKILL.md) | `1.1.0` | 92 | Yes | 2 |
 | [`hr-recruitment-marketing`](../skills/hr-recruitment-marketing/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-recruitment-operations`](../skills/hr-recruitment-operations/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-reference-checking`](../skills/hr-reference-checking/SKILL.md) | `1.0.1` | 65 | No | 1 |
-| [`hr-retained-search`](../skills/hr-retained-search/SKILL.md) | `1.0.1` | 58 | No | 1 |
+| [`hr-retained-search`](../skills/hr-retained-search/SKILL.md) | `1.1.0` | 75 | Yes | 1 |
 | [`hr-search-strategy`](../skills/hr-search-strategy/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-social-recruiting`](../skills/hr-social-recruiting/SKILL.md) | `1.0.1` | 256 | No | 1 |
 | [`hr-talent-acquisition`](../skills/hr-talent-acquisition/SKILL.md) | `1.0.2` | 80 | No | 1 |
 | [`hr-talent-crm`](../skills/hr-talent-crm/SKILL.md) | `1.0.1` | 65 | No | 1 |
-| [`hr-talent-mapping`](../skills/hr-talent-mapping/SKILL.md) | `1.0.1` | 58 | No | 1 |
+| [`hr-talent-mapping`](../skills/hr-talent-mapping/SKILL.md) | `1.1.0` | 75 | Yes | 1 |
 
 ### Onboarding, Lifecycle & People Operations (11)
 
@@ -94,7 +94,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 
 | Skill | Version | Lines | URLs | Refs |
 | --- | --- | ---: | :---: | ---: |
-| [`hr-accessibility-accommodation`](../skills/hr-accessibility-accommodation/SKILL.md) | `1.0.1` | 65 | No | 1 |
+| [`hr-accessibility-accommodation`](../skills/hr-accessibility-accommodation/SKILL.md) | `1.1.0` | 82 | Yes | 1 |
 | [`hr-conflict-resolution`](../skills/hr-conflict-resolution/SKILL.md) | `1.0.1` | 87 | No | 1 |
 | [`hr-culture`](../skills/hr-culture/SKILL.md) | `1.0.1` | 324 | No | 1 |
 | [`hr-diversity-inclusion`](../skills/hr-diversity-inclusion/SKILL.md) | `1.1.0` | 94 | Yes | 1 |
@@ -115,7 +115,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-change-management`](../skills/hr-change-management/SKILL.md) | `1.1.0` | 195 | Yes | 2 |
 | [`hr-consulting`](../skills/hr-consulting/SKILL.md) | `1.0.1` | 78 | No | 1 |
 | [`hr-contingent-workforce`](../skills/hr-contingent-workforce/SKILL.md) | `1.0.1` | 67 | No | 1 |
-| [`hr-crisis-management`](../skills/hr-crisis-management/SKILL.md) | `1.0.1` | 65 | No | 1 |
+| [`hr-crisis-management`](../skills/hr-crisis-management/SKILL.md) | `1.1.0` | 81 | Yes | 1 |
 | [`hr-demand-planning`](../skills/hr-demand-planning/SKILL.md) | `1.0.1` | 75 | No | 1 |
 | [`hr-design-thinking`](../skills/hr-design-thinking/SKILL.md) | `1.0.1` | 76 | No | 1 |
 | [`hr-future-of-work`](../skills/hr-future-of-work/SKILL.md) | `1.0.1` | 67 | No | 1 |

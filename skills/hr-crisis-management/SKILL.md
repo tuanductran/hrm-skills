@@ -3,7 +3,7 @@ name: hr-crisis-management
 description: "Help HR and business leaders plan for and respond to workforce crises — layoffs handled poorly, safety incidents, natural disasters, leadership scandals, or sudden business disruption. Use when asked to build a crisis response plan for HR, respond to a workplace incident, communicate during a crisis, plan for business continuity from an HR perspective, or handle a sudden leadership departure crisis."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # HR crisis management
@@ -62,3 +62,19 @@ Plan for and respond to workforce crises — safety incidents, natural disasters
 - Prioritize employee safety and wellbeing visibly and first — how leadership responds to a crisis becomes a defining, long-remembered moment for culture and trust.
 - Coordinate tightly with legal and communications so HR messaging doesn't create legal exposure or contradict the broader organizational response.
 - Run a post-crisis review every time, even when the response went reasonably well — crises reveal playbook gaps that are hard to see in calm conditions.
+
+## Operational checklist
+
+- Verify employee safety first using approved emergency contact trees and status check-ins.
+- Establish a single incident command channel, decision log, and approved internal/external spokespersons.
+- Coordinate temporary work arrangements, payroll continuity, and employee-assistance referrals.
+- Run a blameless post-incident review updating contact lists, playbooks, and escalation SLAs.
+
+## Limitations and escalation
+
+- Do not release unverified casualty, legal, or financial details externally.
+- Escalate immediate life-safety, regulatory reporting, or media-crisis matters to Executive Leadership, EHS, Communications, and Legal.
+
+## Sources & References
+
+- **BSI — ISO 22301** (*Security and resilience — Business continuity management systems*): <https://www.bsigroup.com/en-VN/products-and-services/standards/iso-22301-business-continuity-management/>

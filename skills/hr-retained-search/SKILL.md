@@ -3,7 +3,7 @@ name: hr-retained-search
 description: "Help executive search consultants and internal TA leaders run retained search engagements — client agreements, milestone-based delivery, confidential search process, and candidate slates. Use when asked to structure a retained search engagement, write a retained search agreement, build a candidate slate for a retained search, or manage a retained search timeline."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Retained search
@@ -55,3 +55,20 @@ Manage retained search engagements end-to-end — from client agreement and sear
 - Present slates with comparative context, not just individual profiles — clients decide faster when candidates are positioned against each other on the criteria that matter.
 - Protect confidentiality rigorously in sensitive searches; a leak can end the search and damage the client relationship permanently.
 - Don't treat placement as the finish line — the guarantee period and early check-ins are part of the deliverable, not an afterthought.
+
+## Operational checklist
+
+- Confirm written scope, fee structure, milestone payments, replacement guarantee, and off-limits terms before kickoff.
+- Require weekly pipeline updates covering contacted, interested, qualified, and withdrawn candidates.
+- Keep diversity slates grounded in objective, job-related criteria and structured scorecards.
+- Retain ownership of final candidate data and debrief notes per contract and privacy policy.
+
+## Limitations and escalation
+
+- Avoid exclusivity clauses or fee triggers that conflict with internal referral or direct-sourcing policies.
+- Escalate contract disputes, conflict-of-interest concerns, or unauthorized candidate sharing to Procurement and Legal.
+
+## Sources & References
+
+- **ISO/TC 260 — ISO 30405:2023** (*Human resource management — Guidelines on recruitment*, including external agency governance): <https://committee.iso.org/sites/tc260/home/projects.html>
+- **CIPD** — *Recruitment process factsheet* (updated May 2026): <https://www.cipd.org/en/knowledge/factsheets/recruitment-factsheet/>

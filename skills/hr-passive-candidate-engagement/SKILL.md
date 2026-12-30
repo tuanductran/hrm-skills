@@ -3,7 +3,7 @@ name: hr-passive-candidate-engagement
 description: "Help recruiters and sourcers engage passive candidates who aren't actively job-hunting through personalized, low-pressure outreach and relationship-building. Use when asked to write an outreach message to a passive candidate, engage someone who isn't looking, build a nurture sequence, re-engage a cold lead, or start a conversation without pitching a job first."
 metadata:
   author: Tuan Duc Tran
-  version: "1.0.1"
+  version: "1.1.0"
 ---
 
 # Passive candidate engagement
@@ -55,3 +55,20 @@ Start and sustain conversations with people who aren't actively job-searching �
 - Respect a "no" or "not now" — log it, ask permission to check back later, and don't turn nurture into pestering.
 - Match channel to persona: senior technical and executive candidates often respond better to concise, direct messages than long pitches.
 - Track what specific phrasing or hooks get responses so messaging improves over time rather than staying static.
+
+## Operational checklist
+
+- Define target persona, value proposition, and non-negotiable role outcomes before outreach.
+- Keep outreach personalized, concise, respectful of time, and clear about opt-out preferences.
+- Track reply rate, qualified-conversation rate, conversion to active interview, and candidate sentiment.
+- Store only job-relevant notes and honor candidate deletion or opt-out requests promptly.
+
+## Limitations and escalation
+
+- Do not use scraped personal contact data in jurisdictions where consent or legitimate-interest rules restrict cold outreach.
+- Escalate privacy complaints or do-not-contact disputes to HR Operations or Legal.
+
+## Sources & References
+
+- **ISO/TC 260 — ISO 30405:2023** (*Human resource management — Guidelines on recruitment*, sourcing and candidate experience): <https://committee.iso.org/sites/tc260/home/projects.html>
+- **CIPD** — *Recruitment process factsheet* (updated May 2026): <https://www.cipd.org/en/knowledge/factsheets/recruitment-factsheet/>
