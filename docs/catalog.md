@@ -1,6 +1,6 @@
 # HRM Skills Library Catalog
 
-Generated index of **127 Skills**, **25 Works**, and **26 Tasks** in `hrm-skills`.
+Generated index of **127 Skills**, **27 Works**, and **28 Tasks** in `hrm-skills`.
 
 ## Quick navigation
 
@@ -18,7 +18,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | --- | --- | ---: | :---: | ---: |
 | [`hr-candidate-assessment`](../skills/hr-candidate-assessment/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-candidate-experience`](../skills/hr-candidate-experience/SKILL.md) | `1.0.1` | 78 | No | 1 |
-| [`hr-candidate-sourcing`](../skills/hr-candidate-sourcing/SKILL.md) | `1.0.1` | 68 | No | 0 |
+| [`hr-candidate-sourcing`](../skills/hr-candidate-sourcing/SKILL.md) | `1.0.1` | 68 | No | 1 |
 | [`hr-employer-branding`](../skills/hr-employer-branding/SKILL.md) | `1.0.1` | 214 | No | 1 |
 | [`hr-executive-assessment`](../skills/hr-executive-assessment/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-executive-search`](../skills/hr-executive-search/SKILL.md) | `1.0.1` | 67 | No | 1 |
@@ -26,17 +26,17 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-job-description`](../skills/hr-job-description/SKILL.md) | `1.0.1` | 240 | No | 0 |
 | [`hr-market-mapping`](../skills/hr-market-mapping/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-offer-management`](../skills/hr-offer-management/SKILL.md) | `1.0.1` | 65 | No | 0 |
-| [`hr-passive-candidate-engagement`](../skills/hr-passive-candidate-engagement/SKILL.md) | `1.0.1` | 58 | No | 0 |
+| [`hr-passive-candidate-engagement`](../skills/hr-passive-candidate-engagement/SKILL.md) | `1.0.1` | 58 | No | 1 |
 | [`hr-recruiting`](../skills/hr-recruiting/SKILL.md) | `1.1.0` | 92 | Yes | 2 |
 | [`hr-recruitment-marketing`](../skills/hr-recruitment-marketing/SKILL.md) | `1.0.1` | 65 | No | 1 |
-| [`hr-recruitment-operations`](../skills/hr-recruitment-operations/SKILL.md) | `1.0.1` | 65 | No | 0 |
+| [`hr-recruitment-operations`](../skills/hr-recruitment-operations/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-reference-checking`](../skills/hr-reference-checking/SKILL.md) | `1.0.1` | 65 | No | 0 |
 | [`hr-retained-search`](../skills/hr-retained-search/SKILL.md) | `1.0.1` | 58 | No | 1 |
-| [`hr-search-strategy`](../skills/hr-search-strategy/SKILL.md) | `1.0.1` | 65 | No | 0 |
+| [`hr-search-strategy`](../skills/hr-search-strategy/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-social-recruiting`](../skills/hr-social-recruiting/SKILL.md) | `1.0.1` | 256 | No | 1 |
 | [`hr-talent-acquisition`](../skills/hr-talent-acquisition/SKILL.md) | `1.0.2` | 80 | No | 0 |
-| [`hr-talent-crm`](../skills/hr-talent-crm/SKILL.md) | `1.0.1` | 65 | No | 0 |
-| [`hr-talent-mapping`](../skills/hr-talent-mapping/SKILL.md) | `1.0.1` | 58 | No | 0 |
+| [`hr-talent-crm`](../skills/hr-talent-crm/SKILL.md) | `1.0.1` | 65 | No | 1 |
+| [`hr-talent-mapping`](../skills/hr-talent-mapping/SKILL.md) | `1.0.1` | 58 | No | 1 |
 
 ### Onboarding, Lifecycle & People Operations (11)
 
@@ -44,15 +44,15 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | --- | --- | ---: | :---: | ---: |
 | [`hr-coordination`](../skills/hr-coordination/SKILL.md) | `1.0.1` | 76 | No | 0 |
 | [`hr-employee-lifecycle`](../skills/hr-employee-lifecycle/SKILL.md) | `1.0.1` | 67 | No | 0 |
-| [`hr-employee-self-service`](../skills/hr-employee-self-service/SKILL.md) | `1.0.1` | 77 | No | 0 |
+| [`hr-employee-self-service`](../skills/hr-employee-self-service/SKILL.md) | `1.0.1` | 77 | No | 1 |
 | [`hr-offboarding`](../skills/hr-offboarding/SKILL.md) | `1.1.0` | 73 | Yes | 2 |
 | [`hr-onboarding`](../skills/hr-onboarding/SKILL.md) | `1.1.0` | 98 | Yes | 2 |
 | [`hr-people-operations`](../skills/hr-people-operations/SKILL.md) | `1.0.1` | 337 | No | 0 |
 | [`hr-policy-management`](../skills/hr-policy-management/SKILL.md) | `1.0.1` | 68 | No | 3 |
-| [`hr-service-delivery`](../skills/hr-service-delivery/SKILL.md) | `1.0.1` | 67 | No | 0 |
-| [`hr-shared-services`](../skills/hr-shared-services/SKILL.md) | `1.0.1` | 67 | No | 0 |
+| [`hr-service-delivery`](../skills/hr-service-delivery/SKILL.md) | `1.0.1` | 67 | No | 1 |
+| [`hr-shared-services`](../skills/hr-shared-services/SKILL.md) | `1.0.1` | 67 | No | 1 |
 | [`hr-time-attendance`](../skills/hr-time-attendance/SKILL.md) | `1.0.1` | 67 | No | 0 |
-| [`hr-vendor-management`](../skills/hr-vendor-management/SKILL.md) | `1.0.1` | 65 | No | 0 |
+| [`hr-vendor-management`](../skills/hr-vendor-management/SKILL.md) | `1.0.1` | 65 | No | 1 |
 
 ### Compensation, Benefits & Total Rewards (8)
 
@@ -114,7 +114,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-change-communication`](../skills/hr-change-communication/SKILL.md) | `1.0.1` | 76 | No | 0 |
 | [`hr-change-management`](../skills/hr-change-management/SKILL.md) | `1.1.0` | 195 | Yes | 2 |
 | [`hr-consulting`](../skills/hr-consulting/SKILL.md) | `1.0.1` | 78 | No | 0 |
-| [`hr-contingent-workforce`](../skills/hr-contingent-workforce/SKILL.md) | `1.0.1` | 67 | No | 0 |
+| [`hr-contingent-workforce`](../skills/hr-contingent-workforce/SKILL.md) | `1.0.1` | 67 | No | 1 |
 | [`hr-crisis-management`](../skills/hr-crisis-management/SKILL.md) | `1.0.1` | 65 | No | 0 |
 | [`hr-demand-planning`](../skills/hr-demand-planning/SKILL.md) | `1.0.1` | 75 | No | 1 |
 | [`hr-design-thinking`](../skills/hr-design-thinking/SKILL.md) | `1.0.1` | 76 | No | 0 |
@@ -123,10 +123,10 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-job-architecture`](../skills/hr-job-architecture/SKILL.md) | `1.0.1` | 218 | No | 0 |
 | [`hr-knowledge-management`](../skills/hr-knowledge-management/SKILL.md) | `1.0.1` | 297 | No | 0 |
 | [`hr-management`](../skills/hr-management/SKILL.md) | `1.0.1` | 77 | No | 0 |
-| [`hr-operating-model`](../skills/hr-operating-model/SKILL.md) | `1.0.1` | 78 | No | 0 |
-| [`hr-organization-effectiveness`](../skills/hr-organization-effectiveness/SKILL.md) | `1.0.1` | 76 | No | 0 |
-| [`hr-organizational-design`](../skills/hr-organizational-design/SKILL.md) | `1.0.1` | 68 | No | 0 |
-| [`hr-organizational-development`](../skills/hr-organizational-development/SKILL.md) | `1.0.1` | 223 | No | 0 |
+| [`hr-operating-model`](../skills/hr-operating-model/SKILL.md) | `1.0.1` | 78 | No | 1 |
+| [`hr-organization-effectiveness`](../skills/hr-organization-effectiveness/SKILL.md) | `1.0.1` | 76 | No | 1 |
+| [`hr-organizational-design`](../skills/hr-organizational-design/SKILL.md) | `1.0.1` | 68 | No | 1 |
+| [`hr-organizational-development`](../skills/hr-organizational-development/SKILL.md) | `1.0.1` | 223 | No | 1 |
 | [`hr-project-management`](../skills/hr-project-management/SKILL.md) | `1.0.1` | 67 | No | 0 |
 | [`hr-strategic-planning`](../skills/hr-strategic-planning/SKILL.md) | `1.0.1` | 67 | No | 0 |
 | [`hr-strategic-workforce-planning`](../skills/hr-strategic-workforce-planning/SKILL.md) | `1.0.1` | 65 | No | 1 |
@@ -145,12 +145,12 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | --- | --- | ---: | :---: | ---: |
 | [`hr-audit`](../skills/hr-audit/SKILL.md) | `1.0.1` | 67 | No | 1 |
 | [`hr-compliance`](../skills/hr-compliance/SKILL.md) | `1.1.0` | 96 | Yes | 1 |
-| [`hr-global-expansion`](../skills/hr-global-expansion/SKILL.md) | `1.0.1` | 65 | No | 0 |
-| [`hr-global-hr`](../skills/hr-global-hr/SKILL.md) | `1.0.1` | 68 | No | 0 |
-| [`hr-immigration`](../skills/hr-immigration/SKILL.md) | `1.0.1` | 67 | No | 0 |
-| [`hr-ma-integration-by-country`](../skills/hr-ma-integration-by-country/SKILL.md) | `1.0.1` | 65 | No | 0 |
+| [`hr-global-expansion`](../skills/hr-global-expansion/SKILL.md) | `1.0.1` | 65 | No | 1 |
+| [`hr-global-hr`](../skills/hr-global-hr/SKILL.md) | `1.0.1` | 68 | No | 1 |
+| [`hr-immigration`](../skills/hr-immigration/SKILL.md) | `1.0.1` | 67 | No | 1 |
+| [`hr-ma-integration-by-country`](../skills/hr-ma-integration-by-country/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-mergers-acquisitions`](../skills/hr-mergers-acquisitions/SKILL.md) | `1.0.1` | 65 | No | 1 |
-| [`hr-post-merger-integration`](../skills/hr-post-merger-integration/SKILL.md) | `1.0.1` | 65 | No | 0 |
+| [`hr-post-merger-integration`](../skills/hr-post-merger-integration/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-risk-management`](../skills/hr-risk-management/SKILL.md) | `1.0.1` | 68 | No | 1 |
 | [`hr-vietnam-context`](../skills/hr-vietnam-context/SKILL.md) | `1.0.7` | 314 | Yes | 6 |
 
@@ -166,9 +166,9 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-ai-governance`](../skills/hr-ai-governance/SKILL.md) | `1.1.0` | 73 | Yes | 2 |
 | [`hr-ai-privacy`](../skills/hr-ai-privacy/SKILL.md) | `1.0.1` | 76 | No | 1 |
 | [`hr-analytics`](../skills/hr-analytics/SKILL.md) | `1.0.1` | 85 | No | 1 |
-| [`hr-automation`](../skills/hr-automation/SKILL.md) | `1.0.1` | 68 | No | 0 |
-| [`hr-chatbot-design`](../skills/hr-chatbot-design/SKILL.md) | `1.0.1` | 65 | No | 0 |
-| [`hr-digital-hr`](../skills/hr-digital-hr/SKILL.md) | `1.0.1` | 79 | No | 0 |
+| [`hr-automation`](../skills/hr-automation/SKILL.md) | `1.0.1` | 68 | No | 1 |
+| [`hr-chatbot-design`](../skills/hr-chatbot-design/SKILL.md) | `1.0.1` | 65 | No | 1 |
+| [`hr-digital-hr`](../skills/hr-digital-hr/SKILL.md) | `1.0.1` | 79 | No | 1 |
 | [`hr-genai`](../skills/hr-genai/SKILL.md) | `1.0.1` | 78 | No | 0 |
 | [`hr-hris`](../skills/hr-hris/SKILL.md) | `1.1.0` | 345 | Yes | 1 |
 | [`hr-kpi`](../skills/hr-kpi/SKILL.md) | `1.0.1` | 363 | No | 2 |
@@ -177,7 +177,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [`hr-prompt-engineering`](../skills/hr-prompt-engineering/SKILL.md) | `1.0.1` | 77 | No | 0 |
 | [`hr-system-integration`](../skills/hr-system-integration/SKILL.md) | `1.0.1` | 65 | No | 1 |
 | [`hr-talent-intelligence`](../skills/hr-talent-intelligence/SKILL.md) | `1.0.1` | 68 | No | 0 |
-| [`hr-technology`](../skills/hr-technology/SKILL.md) | `1.0.1` | 83 | No | 0 |
+| [`hr-technology`](../skills/hr-technology/SKILL.md) | `1.0.1` | 83 | No | 1 |
 
 ## Works
 
@@ -189,9 +189,11 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [Work: Offboarding with knowledge continuity](../works/employee-offboarding.md) | `offboarding` | [`hr-offboarding`](../skills/hr-offboarding/SKILL.md) | 60 |
 | [Work: Handling and documenting an employee-relations case](../works/employee-relations-case.md) | `employee-relations` | [`hr-employee-relations`](../skills/hr-employee-relations/SKILL.md) | 131 |
 | [Work: Running an end-to-end hiring process](../works/end-to-end-hiring-process.md) | `recruiting` | [`hr-recruiting`](../skills/hr-recruiting/SKILL.md) | 128 |
+| [Global Expansion HR Readiness](../works/global-expansion-hr-readiness.md) | `global-hr` | [`hr-global-expansion`](../skills/hr-global-expansion/SKILL.md) | 46 |
 | [Work: Building a decision-ready headcount plan](../works/headcount-planning.md) | `workforce-planning` | [`hr-workforce-planning`](../skills/hr-workforce-planning/SKILL.md) | 137 |
 | [Work: Conducting HR due diligence for an M&A transaction](../works/hr-due-diligence.md) | `mergers-acquisitions` | [`hr-mergers-acquisitions`](../skills/hr-mergers-acquisitions/SKILL.md) | 60 |
 | [Work: Building an HR KPI dashboard](../works/hr-kpi-dashboard.md) | `kpi` | [`hr-kpi`](../skills/hr-kpi/SKILL.md) | 439 |
+| [HR Operating Model Redesign](../works/hr-operating-model-redesign.md) | `operating-model` | [`hr-operating-model`](../skills/hr-operating-model/SKILL.md) | 45 |
 | [Work: Leading change for an HRIS implementation](../works/hris-change-adoption.md) | `change-management` | [`hr-change-management`](../skills/hr-change-management/SKILL.md) | 255 |
 | [Work: Implementing an HRIS with adoption controls](../works/hris-implementation.md) | `hris` | [`hr-hris`](../skills/hr-hris/SKILL.md) | 301 |
 | [Work: Building an internal mobility program](../works/internal-mobility-program.md) | `internal-mobility` | [`hr-internal-mobility`](../skills/hr-internal-mobility/SKILL.md) | 82 |
@@ -224,6 +226,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [HR Compliance Audit Checklist](../tasks/hr-compliance-audit-checklist.md) | `compliance` | [`hr-compliance`](../skills/hr-compliance/SKILL.md) | 44 |
 | [Task: Run an HR data quality audit](../tasks/hr-data-quality-audit.md) | `analytics` | [`hr-analytics`](../skills/hr-analytics/SKILL.md) | 51 |
 | [Task: Define HR KPIs for a decision](../tasks/hr-kpi-definition.md) | `kpi` | [`hr-kpi`](../skills/hr-kpi/SKILL.md) | 52 |
+| [HR Technology & Automation Plan](../tasks/hr-technology-automation-plan.md) | `hr-technology` | [`hr-digital-hr`](../skills/hr-digital-hr/SKILL.md) | 43 |
 | [Task: Map an HR system integration](../tasks/hris-integration-map.md) | `system-integration` | [`hr-system-integration`](../skills/hr-system-integration/SKILL.md) | 91 |
 | [Task: Review a leave policy](../tasks/leave-policy-review.md) | `policy-management` | [`hr-policy-management`](../skills/hr-policy-management/SKILL.md) | 56 |
 | [Task: Create an employee offboarding checklist](../tasks/offboarding-checklist.md) | `offboarding` | [`hr-offboarding`](../skills/hr-offboarding/SKILL.md) | 49 |
@@ -231,6 +234,7 @@ Legend: **Lines** = file length in lines; **URLs** = contains at least one HTTP(
 | [Task: Perform a payroll compliance check](../tasks/payroll-compliance-check.md) | `payroll` | [`hr-payroll`](../skills/hr-payroll/SKILL.md) | 52 |
 | [Task: Draft an evidence-based performance review](../tasks/performance-review-draft.md) | `performance-review` | [`hr-performance-review`](../skills/hr-performance-review/SKILL.md) | 52 |
 | [Task: Create a performance improvement plan](../tasks/pip-plan.md) | `performance-management` | [`hr-performance-management`](../skills/hr-performance-management/SKILL.md) | 51 |
+| [Recruiting Sourcing Strategy Brief](../tasks/recruiting-sourcing-strategy-brief.md) | `recruiting` | [`hr-candidate-sourcing`](../skills/hr-candidate-sourcing/SKILL.md) | 43 |
 | [Task: Benchmark compensation for a role](../tasks/salary-benchmark.md) | `salary-benchmarking` | [`hr-salary-benchmarking`](../skills/hr-salary-benchmarking/SKILL.md) | 49 |
 | [Task: Run a skills gap analysis](../tasks/skills-gap-analysis.md) | `skills-taxonomy` | [`hr-skills-taxonomy`](../skills/hr-skills-taxonomy/SKILL.md) | 52 |
 | [Task: Create structured interview questions](../tasks/structured-interview-questions.md) | `interviewing` | [`hr-interviewing`](../skills/hr-interviewing/SKILL.md) | 52 |
