@@ -7,8 +7,8 @@ A Markdown-first Agent Skills library for Human Resource Management (HRM), organ
 | Collection | Count | Purpose |
 | --- | ---: | --- |
 | [`skills/`](docs/catalog.md#skills-by-domain) | 127 | Reusable HRM capability packages (`skills/hr-*/SKILL.md`) |
-| [`works/`](docs/catalog.md#works) | 27 | End-to-end HR workflows with inputs, outputs, roles, and quality gates |
-| [`tasks/`](docs/catalog.md#tasks) | 28 | Bounded HR actions and deliverables with explicit completion criteria |
+| [`works/`](docs/catalog.md#works) | 29 | End-to-end HR workflows with inputs, outputs, roles, and quality gates |
+| [`tasks/`](docs/catalog.md#tasks) | 30 | Bounded HR actions and deliverables with explicit completion criteria |
 
 Browse the full index by domain in [`docs/catalog.md`](docs/catalog.md).
 
